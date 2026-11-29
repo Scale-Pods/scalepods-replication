@@ -1,14 +1,15 @@
 "use client";
 
 import { useEffect } from "react";
+import { scheduleOnInteractionOrLoad } from "@/lib/hooks";
 
 const GTM_ID = "GTM-5FFD5XBQ";
 const GA4_ID = "G-MKXW098PHJ";
 
 /**
  * Loads Google Tag Manager and Google Analytics 4 after first user interaction
- * or idle time post-load (matching ClarityProvider) so initial paint/TBT stays clean
- * while preserving full conversion & session analytics for all visitors.
+ * or idle time post-load so initial paint/TBT stays clean while preserving
+ * full conversion & session analytics for all visitors.
  */
 export default function AnalyticsLoader() {
   useEffect(() => {
@@ -27,14 +28,9 @@ export default function AnalyticsLoader() {
       };
     }
 
-    let idleId: number | undefined;
-    let fallbackTimer: ReturnType<typeof setTimeout> | undefined;
-    let loadHandler: (() => void) | undefined;
-
-    const loadTags = () => {
+    return scheduleOnInteractionOrLoad(() => {
       if (w.__analyticsLoaded) return;
       w.__analyticsLoaded = true;
-      cleanup();
 
       // GTM
       w.dataLayer!.push({ "gtm.start": Date.now(), event: "gtm.js" });
@@ -54,42 +50,7 @@ export default function AnalyticsLoader() {
         page_path: window.location.pathname,
         send_page_view: true,
       });
-    };
-
-    const scheduleIdle = () => {
-      fallbackTimer = setTimeout(() => {
-        if ("requestIdleCallback" in window) {
-          idleId = window.requestIdleCallback(loadTags, { timeout: 2000 });
-        } else {
-          loadTags();
-        }
-      }, 3000);
-    };
-
-    const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
-    const cleanup = () => {
-      for (const evt of events) {
-        window.removeEventListener(evt, loadTags);
-      }
-      if (loadHandler) window.removeEventListener("load", loadHandler);
-      if (fallbackTimer) clearTimeout(fallbackTimer);
-      if (idleId !== undefined && "cancelIdleCallback" in window) {
-        window.cancelIdleCallback(idleId);
-      }
-    };
-
-    for (const evt of events) {
-      window.addEventListener(evt, loadTags, { once: true, passive: true });
-    }
-
-    if (document.readyState === "complete") {
-      scheduleIdle();
-    } else {
-      loadHandler = () => scheduleIdle();
-      window.addEventListener("load", loadHandler, { once: true });
-    }
-
-    return cleanup;
+    }, 11000);
   }, []);
 
   return null;

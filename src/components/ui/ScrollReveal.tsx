@@ -31,7 +31,6 @@ export default function ScrollReveal({
   const start = delay;
   const end = Math.min(1, delay + 0.9);
 
-  const opacity = useTransform(scrollYProgress, [start, end], [0.2, 1]);
   const y = useTransform(scrollYProgress, [start, end], [14, 0]);
 
   return (
@@ -40,9 +39,8 @@ export default function ScrollReveal({
       data-framer-scroll-target
       style={{
         position: "relative",
-        opacity,
         y,
-        willChange: "opacity, transform",
+        willChange: "transform",
         ...style,
       }}
       className={cn("relative", className)}

@@ -1321,7 +1321,7 @@ export function Process() {
                   fontWeight: 600,
                   letterSpacing: "0.1em",
                   cursor: "pointer",
-                  transition: "all 0.3s ease",
+                  transition: "opacity 0.2s ease",
                   textAlign: "center"
                 }}
               >
@@ -1464,8 +1464,8 @@ export function Process() {
                         </div>
                         <div style={{ width: "100%", height: "4px", background: "var(--color-glass-bg)", backdropFilter: "blur(16px)", borderRadius: "2px", overflow: "hidden" }}>
                           <motion.div
-                            initial={{ width: "0%" }} animate={{ width: "84%" }} transition={{ duration: 1.5, delay: 0.5, ease: "easeOut" }}
-                            style={{ height: "100%", background: C.blueMid, borderRadius: "2px", boxShadow: "0 0 10px #6DB6FF" }}
+                            initial={{ scaleX: 0 }} animate={{ scaleX: 0.84 }} transition={{ duration: 1.5, delay: 0.5, ease: "easeOut" }}
+                            style={{ width: "100%", transformOrigin: "left", height: "100%", background: C.blueMid, borderRadius: "2px", boxShadow: "0 0 10px #6DB6FF" }}
                           />
                         </div>
                       </div>

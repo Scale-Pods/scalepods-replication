@@ -155,7 +155,7 @@ export default function Footer() {
                     color: "var(--color-text-bright)", 
                     background: resolvedTheme === 'dark' ? "rgba(15, 23, 42, 0.6)" : "var(--color-bg-card-alt)",
                     border: resolvedTheme === 'dark' ? "1px solid rgba(255, 255, 255, 0.16)" : "1px solid rgba(15, 23, 42, 0.12)",
-                    textDecoration: "none", transition: "all 0.3s ease",
+                    textDecoration: "none", transition: "border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease",
                     boxShadow: resolvedTheme === 'dark' ? "0 4px 12px rgba(0,0,0,0.2)" : "0 4px 12px rgba(15,23,42,0.02)",
                   }}
                   onMouseEnter={e => {
@@ -178,7 +178,7 @@ export default function Footer() {
           {/* Links Columns */}
           <div style={{ display: "grid", gridTemplateColumns: isMobile ? "repeat(2, 1fr)" : "repeat(auto-fit, minmax(140px, 1fr))", gap: isMobile ? "28px 16px" : "32px", flex: 2 }}>
             <div>
-              <h4 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "20px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Solutions</h4>
+              <h3 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "20px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Solutions</h3>
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                 {solutionLinks.map((link) => (
                   <Link
@@ -194,7 +194,7 @@ export default function Footer() {
               </div>
             </div>
             <div>
-              <h4 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "20px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Case Studies</h4>
+              <h3 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "20px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Case Studies</h3>
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                 {caseStudyLinks.map((link) => (
                   <Link
@@ -210,7 +210,7 @@ export default function Footer() {
               </div>
             </div>
             <div>
-              <h4 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "20px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Company</h4>
+              <h3 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "20px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Company</h3>
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                 {platformLinks.map((link) => (
                   <Link
@@ -226,7 +226,7 @@ export default function Footer() {
               </div>
             </div>
             <div>
-              <h4 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "20px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Legal &amp; AI</h4>
+              <h3 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "20px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Legal &amp; AI</h3>
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                 {legalLinks.map((link) => (
                   <Link
@@ -245,7 +245,7 @@ export default function Footer() {
 
           {/* Contact Column */}
           <div>
-            <h4 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "24px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Connect</h4>
+            <h3 style={{ color: "var(--color-text-bright)", fontSize: "14px", fontWeight: 700, marginBottom: "24px", textTransform: "uppercase", letterSpacing: "0.1em" }}>Connect</h3>
             <a
               href="mailto:info@scalepods.co"
               style={{ 

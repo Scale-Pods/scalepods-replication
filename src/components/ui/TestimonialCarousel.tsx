@@ -662,7 +662,7 @@ export default function TestimonialCarousel({ reviews }: { reviews?: ReviewItem[
 
       {/* Pagination dots */}
       <div 
-        className="flex gap-2.5 justify-center" 
+        className="flex gap-1 justify-center" 
         style={{ 
           marginTop: isMobile ? "20px" : "32px",
           width: "100%",
@@ -677,14 +677,18 @@ export default function TestimonialCarousel({ reviews }: { reviews?: ReviewItem[
               setActive(i);
               setIsCenterExpanded(false);
             }}
-            className="transition-opacity duration-300 rounded-full"
-            style={{
-              width: active === i ? "24px" : "8px",
-              height: "8px",
-              background: active === i ? "var(--sp-accent, #63A5E7)" : resolvedTheme === 'dark' ? "rgba(255,255,255,0.1)" : "rgba(0,0,0,0.1)",
-            }}
+            className="inline-flex items-center justify-center min-w-[24px] min-h-[24px] p-1 bg-transparent border-0 cursor-pointer"
             aria-label={`Go to slide ${i + 1}`}
-          />
+          >
+            <span
+              className="block rounded-full transition-opacity duration-300"
+              style={{
+                width: active === i ? "24px" : "8px",
+                height: "8px",
+                background: active === i ? "var(--sp-accent, #63A5E7)" : resolvedTheme === 'dark' ? "rgba(255,255,255,0.1)" : "rgba(0,0,0,0.1)",
+              }}
+            />
+          </button>
         ))}
       </div>
     </div>

@@ -1,28 +1,18 @@
 "use client";
 
 import { useEffect } from "react";
-import Clarity from "@microsoft/clarity";
+import { scheduleOnInteractionOrLoad } from "@/lib/hooks";
 
 export default function ClarityProvider() {
   useEffect(() => {
-    const initClarity = () => {
+    return scheduleOnInteractionOrLoad(async () => {
       try {
+        const { default: Clarity } = await import("@microsoft/clarity");
         Clarity.init("wlfzu32jnz");
       } catch (err) {
         console.warn("Clarity initialization deferred or blocked:", err);
       }
-    };
-
-    if (typeof window !== "undefined") {
-      // Defer Clarity execution until browser is idle to optimize mobile interactivity
-      if ("requestIdleCallback" in window) {
-        window.requestIdleCallback(() => {
-          setTimeout(initClarity, 3000);
-        });
-      } else {
-        setTimeout(initClarity, 4000);
-      }
-    }
+    }, 12000);
   }, []);
 
   return null;

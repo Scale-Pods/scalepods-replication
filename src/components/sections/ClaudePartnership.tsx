@@ -451,7 +451,7 @@ export default function ClaudePartnership() {
             <div className="pillar-icon-wrapper">
               <Shield size={18} />
             </div>
-            <h4 className="pillar-title">Built for Enterprise</h4>
+            <h3 className="pillar-title">Built for Enterprise</h3>
           </div>
           <p className="pillar-desc">
             Secure, scalable, and compliant AI solutions built for complex business environments.
@@ -464,7 +464,7 @@ export default function ClaudePartnership() {
             <div className="pillar-icon-wrapper">
               <Users size={18} />
             </div>
-            <h4 className="pillar-title">Certified Claude Expertise</h4>
+            <h3 className="pillar-title">Certified Claude Expertise</h3>
           </div>
           <p className="pillar-desc">
             Our team is certified to deliver Claude solutions with proven methodologies and best practices.
@@ -477,7 +477,7 @@ export default function ClaudePartnership() {
             <div className="pillar-icon-wrapper">
               <Layers size={18} />
             </div>
-            <h4 className="pillar-title">End-to-End Implementation</h4>
+            <h3 className="pillar-title">End-to-End Implementation</h3>
           </div>
           <p className="pillar-desc">
             From strategy and workflow design to deployment and optimization, our team manages the implementation end to end.
@@ -490,7 +490,7 @@ export default function ClaudePartnership() {
             <div className="pillar-icon-wrapper">
               <BarChart3 size={18} />
             </div>
-            <h4 className="pillar-title">Measurable Impact</h4>
+            <h3 className="pillar-title">Measurable Impact</h3>
           </div>
           <p className="pillar-desc">
             We focus on outcomes that matter: efficiency, productivity, and business growth through scalable automation.

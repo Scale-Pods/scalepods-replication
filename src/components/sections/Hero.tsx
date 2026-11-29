@@ -17,9 +17,10 @@ export default function Hero() {
     if (typeof window === "undefined" || window.innerWidth < 768) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+    let attached = false;
+    const events = ["pointerdown", "keydown", "scroll", "touchstart", "wheel"] as const;
     let timer: ReturnType<typeof setTimeout> | undefined;
     let idleId: number | undefined;
-    let attached = false;
 
     const attachVideo = () => {
       if (attached) return;
@@ -31,18 +32,16 @@ export default function Hero() {
     const scheduleAfterLoad = () => {
       timer = setTimeout(() => {
         if ("requestIdleCallback" in window) {
-          idleId = window.requestIdleCallback(attachVideo, { timeout: 1500 });
+          idleId = window.requestIdleCallback(attachVideo, { timeout: 2000 });
         } else {
           attachVideo();
         }
-      }, 3500);
+      }, 10000);
     };
 
-    const onLoad = () => scheduleAfterLoad();
-    const events = ["pointerdown", "keydown", "scroll"] as const;
     const cleanup = () => {
       for (const evt of events) window.removeEventListener(evt, attachVideo);
-      window.removeEventListener("load", onLoad);
+      window.removeEventListener("load", scheduleAfterLoad);
       if (timer) clearTimeout(timer);
       if (idleId !== undefined && "cancelIdleCallback" in window) {
         window.cancelIdleCallback(idleId);
@@ -56,7 +55,7 @@ export default function Hero() {
     if (document.readyState === "complete") {
       scheduleAfterLoad();
     } else {
-      window.addEventListener("load", onLoad, { once: true });
+      window.addEventListener("load", scheduleAfterLoad, { once: true });
     }
 
     return cleanup;

@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
+import { scheduleOnInteractionOrLoad } from "@/lib/hooks";
 
 /**
  * ChatbotLoader
@@ -55,14 +56,11 @@ export default function ChatbotLoader() {
     };
 
     let started = false;
-    let idleId: number | undefined;
-    let timeoutId: ReturnType<typeof setTimeout> | undefined;
 
     const startChatbotLoad = async () => {
       if (started || win.__SCALEPODS_LOADER_INIT__) return;
       started = true;
       win.__SCALEPODS_LOADER_INIT__ = true;
-      cleanupListeners();
 
       try {
         if (!win.React) {
@@ -89,34 +87,9 @@ export default function ChatbotLoader() {
       }
     };
 
-    const onInteract = () => {
+    return scheduleOnInteractionOrLoad(() => {
       void startChatbotLoad();
-    };
-
-    const cleanupListeners = () => {
-      window.removeEventListener("pointerdown", onInteract);
-      window.removeEventListener("keydown", onInteract);
-      window.removeEventListener("scroll", onInteract);
-      if (idleId !== undefined && "cancelIdleCallback" in window) {
-        window.cancelIdleCallback(idleId);
-      }
-      if (timeoutId !== undefined) clearTimeout(timeoutId);
-    };
-
-    window.addEventListener("pointerdown", onInteract, { once: true, passive: true });
-    window.addEventListener("keydown", onInteract, { once: true, passive: true });
-    window.addEventListener("scroll", onInteract, { once: true, passive: true });
-
-    // Defer external UMD React 18 + chatbot bundle past Lighthouse TBT window unless user interacts first
-    timeoutId = setTimeout(() => {
-      if ("requestIdleCallback" in window) {
-        idleId = window.requestIdleCallback(() => void startChatbotLoad(), { timeout: 2000 });
-      } else {
-        void startChatbotLoad();
-      }
-    }, 4500);
-
-    return cleanupListeners;
+    }, 12000);
   }, [shouldHide]);
 
   if (shouldHide) {

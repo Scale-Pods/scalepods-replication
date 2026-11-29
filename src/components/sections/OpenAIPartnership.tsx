@@ -416,7 +416,7 @@ export default function OpenAIPartnership() {
             <div className="openai-pillar-icon-wrapper">
               <Shield size={18} />
             </div>
-            <h4 className="openai-pillar-title">Built for Enterprise</h4>
+            <h3 className="openai-pillar-title">Built for Enterprise</h3>
           </div>
           <p className="openai-pillar-desc">
             Secure, scalable, and compliant AI solutions built for complex business environments.
@@ -429,7 +429,7 @@ export default function OpenAIPartnership() {
             <div className="openai-pillar-icon-wrapper">
               <Award size={18} />
             </div>
-            <h4 className="openai-pillar-title">Certified OpenAI Expertise</h4>
+            <h3 className="openai-pillar-title">Certified OpenAI Expertise</h3>
           </div>
           <p className="openai-pillar-desc">
             Our team is certified to deliver OpenAI solutions with proven methodologies and best practices.
@@ -442,7 +442,7 @@ export default function OpenAIPartnership() {
             <div className="openai-pillar-icon-wrapper">
               <Layers size={18} />
             </div>
-            <h4 className="openai-pillar-title">End-to-End Implementation</h4>
+            <h3 className="openai-pillar-title">End-to-End Implementation</h3>
           </div>
           <p className="openai-pillar-desc">
             From strategy and workflow design to deployment and optimization, our team manages the implementation end to end.
@@ -455,7 +455,7 @@ export default function OpenAIPartnership() {
             <div className="openai-pillar-icon-wrapper">
               <BarChart3 size={18} />
             </div>
-            <h4 className="openai-pillar-title">Measurable Impact</h4>
+            <h3 className="openai-pillar-title">Measurable Impact</h3>
           </div>
           <p className="openai-pillar-desc">
             We focus on outcomes that matter: efficiency, productivity, and business growth through scalable automation.
