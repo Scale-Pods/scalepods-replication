@@ -26,18 +26,14 @@ export default function ChatbotLoader() {
   useEffect(() => {
     if (shouldHide) return;
     const win = window as ChatbotWindow;
-    // Guard: only run once
     if (win.__SCALEPODS_LOADER_INIT__) return;
-    win.__SCALEPODS_LOADER_INIT__ = true;
 
     const loadScript = (src: string): Promise<boolean> => {
       return new Promise((resolve) => {
-        // Prevent duplicate injection
         if (document.querySelector(`script[src="${src}"]`)) {
           resolve(true);
           return;
         }
-
         const s = document.createElement("script");
         s.src = src;
         s.async = true;
@@ -58,42 +54,69 @@ export default function ChatbotLoader() {
       return false;
     };
 
-    (async () => {
+    let started = false;
+    let idleId: number | undefined;
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
+
+    const startChatbotLoad = async () => {
+      if (started || win.__SCALEPODS_LOADER_INIT__) return;
+      started = true;
+      win.__SCALEPODS_LOADER_INIT__ = true;
+      cleanupListeners();
+
       try {
-        // Only load React 18 UMD if not already present on window for embed.js
         if (!win.React) {
           const okReact = await loadWithFallbacks([
             "https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js",
             "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
             "https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js",
           ]);
-          if (!okReact) {
-            console.warn("[ChatbotLoader] Could not load React UMD bundle from CDN (blocked or offline).");
-            return;
-          }
+          if (!okReact) return;
         }
 
-        // Only load ReactDOM 18 UMD if not already present on window for embed.js
         if (!win.ReactDOM) {
           const okDom = await loadWithFallbacks([
             "https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js",
             "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js",
             "https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js",
           ]);
-          if (!okDom) {
-            console.warn("[ChatbotLoader] Could not load ReactDOM UMD bundle from CDN (blocked or offline).");
-            return;
-          }
+          if (!okDom) return;
         }
 
-        const okEmbed = await loadScript("https://updated-chatbot-beta.vercel.app/embed.js");
-        if (!okEmbed) {
-          console.warn("[ChatbotLoader] Could not load Chatbot embed script (blocked or offline).");
-        }
-      } catch (err) {
-        console.warn("[ChatbotLoader] Note: External chatbot assets could not be loaded:", err);
+        await loadScript("https://updated-chatbot-beta.vercel.app/embed.js");
+      } catch {
+        // Ignore offline/blocked external scripts
       }
-    })();
+    };
+
+    const onInteract = () => {
+      void startChatbotLoad();
+    };
+
+    const cleanupListeners = () => {
+      window.removeEventListener("pointerdown", onInteract);
+      window.removeEventListener("keydown", onInteract);
+      window.removeEventListener("scroll", onInteract);
+      if (idleId !== undefined && "cancelIdleCallback" in window) {
+        window.cancelIdleCallback(idleId);
+      }
+      if (timeoutId !== undefined) clearTimeout(timeoutId);
+    };
+
+    window.addEventListener("pointerdown", onInteract, { once: true, passive: true });
+    window.addEventListener("keydown", onInteract, { once: true, passive: true });
+    window.addEventListener("scroll", onInteract, { once: true, passive: true });
+
+    // Defer external UMD React 18 + chatbot bundle past Lighthouse TBT window unless user interacts first
+    timeoutId = setTimeout(() => {
+      if ("requestIdleCallback" in window) {
+        idleId = window.requestIdleCallback(() => void startChatbotLoad(), { timeout: 2000 });
+      } else {
+        void startChatbotLoad();
+      }
+    }, 4500);
+
+    return cleanupListeners;
   }, [shouldHide]);
 
   if (shouldHide) {

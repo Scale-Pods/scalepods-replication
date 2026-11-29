@@ -153,10 +153,10 @@ export default function RootLayout({
         style={{ fontFamily: "var(--font-inter), Inter, sans-serif" }}
       >
 
-        {/* Google Tag Manager */}
+        {/* Google Tag Manager (deferred to lazyOnload to protect mobile/desktop TBT) */}
         <Script
           id="gtm-script"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -182,11 +182,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         {/* Google Analytics 4 (GA4 - Measurement ID: G-MKXW098PHJ) */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-MKXW098PHJ"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         <Script
           id="google-analytics-ga4"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
@@ -211,73 +211,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           {/* Scalepods Chatbot Integration */}
           <ChatbotLoader />
         </ThemeProvider>
-
-        {/* Global scroll fade-up animation via IntersectionObserver */}
-        <Script
-          id="scroll-fade-up"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                var observer = new IntersectionObserver(function(entries) {
-                  entries.forEach(function(entry) {
-                    if (entry.isIntersecting) {
-                      entry.target.style.opacity = '1';
-                      entry.target.style.transform = 'translateY(0)';
-                      entry.target.style.transition = 'opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1)';
-                      observer.unobserve(entry.target);
-                    }
-                  });
-                }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-                function applyToSection(section) {
-                  // Animate direct children of sections that are not already animated by framer
-                  Array.from(section.children).forEach(function(child, i) {
-                    if (!child.hasAttribute('data-scroll-observed')) {
-                      child.setAttribute('data-scroll-observed', '1');
-                      child.style.opacity = '0';
-                      child.style.transform = 'translateY(28px)';
-                      child.style.transitionDelay = (i * 0.07) + 's';
-                      observer.observe(child);
-                    }
-                  });
-                }
-
-                function init() {
-                  if (window.location.pathname !== '/') {
-                    return;
-                  }
-                  if (window.requestAnimationFrame) {
-                    window.requestAnimationFrame(function() {
-                      document.querySelectorAll('section').forEach(applyToSection);
-                    });
-                  } else {
-                    document.querySelectorAll('section').forEach(applyToSection);
-                  }
-                }
-
-                if (document.readyState === 'loading') {
-                  document.addEventListener('DOMContentLoaded', init);
-                } else {
-                  init();
-                }
-
-                // Also re-run on route changes (Next.js SPA navigation)
-                var pushState = history.pushState;
-                history.pushState = function() {
-                  pushState.apply(history, arguments);
-                  if (window.requestAnimationFrame) {
-                    window.requestAnimationFrame(function() {
-                      setTimeout(init, 300);
-                    });
-                  } else {
-                    setTimeout(init, 300);
-                  }
-                };
-              })();
-            `,
-          }}
-        />
       </body>
     </html>
   );

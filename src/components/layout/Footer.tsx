@@ -89,7 +89,7 @@ export default function Footer() {
               {/* Cropped logo: 2193×377 ≈ 5.8:1 ratio */}
               <div style={{ position: "relative", width: isMobile ? "210px" : "260px", height: isMobile ? "36px" : "45px" }}>
                 <Image
-                  src="/scalepods-navbar-logo.png"
+                  src="/scalepods-navbar-logo.webp"
                   alt="ScalePods"
                   fill
                   sizes="260px"

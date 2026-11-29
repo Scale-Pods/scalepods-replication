@@ -27,6 +27,20 @@ const nextConfig: NextConfig = {
     ],
   },
 
+  async headers() {
+    return [
+      {
+        source: '/:path*.(webp|avif|svg|png|jpg|jpeg|mp4|woff2)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+    ];
+  },
+
   async redirects() {
     return [
       // ── Core & Landing Page Redirects ──────────────────────────────────────────

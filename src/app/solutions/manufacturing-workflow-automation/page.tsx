@@ -30,7 +30,7 @@ import dynamic from "next/dynamic";
 const DownloadModal = dynamic(() => import("@/components/ui/DownloadModal"), { ssr: false });
 const AuditModal = dynamic(() => import("@/components/ui/AuditModal"), { ssr: false });
 const TestimonialCarousel = dynamic(() => import("@/components/ui/TestimonialCarousel"), { ssr: false });
-import { BrandsMarquee } from "@/components/sections/Sections";
+import { BrandsMarquee } from "@/components/sections/BrandsMarquee";
 import ClaudePartnership from "@/components/sections/ClaudePartnership";
 import OpenAIPartnership from "@/components/sections/OpenAIPartnership";
 import { FloatingPreviewCarouselWrapper } from "@/components/ui/FloatingPreviewCarouselWrapper";

@@ -301,9 +301,10 @@ const Navbar = memo(() => {
     }
   }, [pathname]);
 
-  // Aggressively prefetch major routes after homepage hydration (production only)
+  // Defer secondary route prefetching past initial critical load
   useEffect(() => {
-    if (isProd) {
+    if (!isProd) return;
+    const prefetchRoutes = () => {
       router.prefetch("/global");
       router.prefetch("/solutions/sales-workflow-automation");
       router.prefetch("/solutions/hr-workflow-automation");
@@ -312,7 +313,15 @@ const Navbar = memo(() => {
       router.prefetch("/resources");
       router.prefetch("/resources/blog");
       router.prefetch("/contact");
-    }
+    };
+    const t = setTimeout(() => {
+      if ("requestIdleCallback" in window) {
+        window.requestIdleCallback(prefetchRoutes, { timeout: 2000 });
+      } else {
+        prefetchRoutes();
+      }
+    }, 3000);
+    return () => clearTimeout(t);
   }, [router, isProd]);
 
   // Close menu on ESC key
@@ -374,7 +383,7 @@ const Navbar = memo(() => {
             }}>
               <div style={{ position: "relative", width: "160px", height: "28px", flexShrink: 0 }}>
                 <Image
-                  src="/scalepods-navbar-logo.png"
+                  src="/scalepods-navbar-logo.webp"
                   alt="ScalePods"
                   fill
                   sizes="160px"
