@@ -28,6 +28,7 @@ const categoryColors: Record<string, { bg: string; text: string; border: string 
   "Sales Automation": { bg: "rgba(var(--color-blue-mid-rgb), 0.1)", text: "var(--color-blue-mid)", border: "rgba(var(--color-blue-mid-rgb), 0.2)" },
   "Marketing Automation": { bg: "rgba(var(--color-blue-mid-rgb), 0.1)", text: "var(--color-blue-mid)", border: "rgba(var(--color-blue-mid-rgb), 0.2)" },
   "Operations Automation": { bg: "rgba(var(--color-blue-mid-rgb), 0.1)", text: "var(--color-blue-mid)", border: "rgba(var(--color-blue-mid-rgb), 0.2)" },
+  "HR Automation": { bg: "rgba(var(--color-blue-mid-rgb), 0.1)", text: "var(--color-blue-mid)", border: "rgba(var(--color-blue-mid-rgb), 0.2)" },
   "AI Automation": { bg: "rgba(var(--color-blue-mid-rgb), 0.1)", text: "var(--color-blue-mid)", border: "rgba(var(--color-blue-mid-rgb), 0.2)" },
 };
 
@@ -70,6 +71,7 @@ export default async function BlogPage() {
     .filter(post => 
       post.category !== "Case Study" && (
         !post.date.includes("2026") || 
+        post.slug === "hr-operations-automation-10-repetitive-tasks" ||
         post.slug === "business-process-automation-ai-replace-manual-workflows" ||
         post.slug === "advertising-automation-ai-campaigns-budget-performance" ||
         post.slug === "best-sales-automation-software-2026" ||

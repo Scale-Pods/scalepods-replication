@@ -39,6 +39,7 @@ const caseStudyCoverImages: Record<string, string> = {
 };
 
 const staticArticleWhitelist = new Set([
+  "hr-operations-automation-10-repetitive-tasks",
   "business-process-automation-ai-replace-manual-workflows",
   "advertising-automation-ai-campaigns-budget-performance",
   "best-sales-automation-software-2026",
