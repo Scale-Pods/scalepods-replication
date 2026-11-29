@@ -672,11 +672,12 @@ export default function TestimonialCarousel({ reviews }: { reviews?: ReviewItem[
         {data.map((_, i) => (
           <button
             key={i}
+            type="button"
             onClick={() => {
               setActive(i);
               setIsCenterExpanded(false);
             }}
-            className="transition-all duration-300 rounded-full"
+            className="transition-opacity duration-300 rounded-full"
             style={{
               width: active === i ? "24px" : "8px",
               height: "8px",
@@ -695,6 +696,8 @@ function ArrowBtn({ dir, onClick }: { dir: 'left' | 'right', onClick: () => void
   const { resolvedTheme } = useTheme();
   return (
     <motion.button
+      type="button"
+      aria-label={dir === 'left' ? 'Previous review' : 'Next review'}
       whileHover={{ scale: 1.1, background: resolvedTheme === 'dark' ? "rgba(255,255,255,0.12)" : "rgba(0,0,0,0.08)" }}
       whileTap={{ scale: 0.95 }}
       onClick={onClick}

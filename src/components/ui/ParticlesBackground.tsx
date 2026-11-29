@@ -91,24 +91,31 @@ export default function ParticlesBackground() {
       rafRef.current = requestAnimationFrame(animate);
     };
 
+    // Delay canvas resize/animation past initial FCP & LCP (~1.5s) so it never
+    // triggers forced reflow or PaintTiming invalidation during initial load.
     let visibilityObserver: IntersectionObserver | null = null;
+    let sized = false;
     const startDelay = setTimeout(() => {
       if (stopped) return;
-      resize();
-      window.addEventListener("resize", resize);
 
       visibilityObserver = new IntersectionObserver(
         ([entry]) => {
           isVisibleRef.current = entry.isIntersecting;
-          if (entry.isIntersecting && rafRef.current === 0) {
-            rafRef.current = requestAnimationFrame(animate);
+          if (entry.isIntersecting) {
+            if (!sized) {
+              sized = true;
+              resize();
+              window.addEventListener("resize", resize);
+            }
+            if (rafRef.current === 0) {
+              rafRef.current = requestAnimationFrame(animate);
+            }
           }
         },
-        { threshold: 0 }
+        { rootMargin: "150px 0px", threshold: 0 }
       );
       visibilityObserver.observe(canvas);
-      rafRef.current = requestAnimationFrame(animate);
-    }, 350);
+    }, 1500);
 
     return () => {
       stopped = true;

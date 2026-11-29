@@ -88,7 +88,7 @@ function WordSpan({
   end: number;
   italicFontFamily?: string;
 }) {
-  const opacity = useTransform(scrollYProgress, [start, end], [0.25, 1]);
+  const opacity = useTransform(scrollYProgress, [start, end], [0.55, 1]);
 
   return (
     <>

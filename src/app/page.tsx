@@ -21,12 +21,6 @@ export default function Home() {
   return (
     <main style={{ position: "relative" }}>
       <Hero />
-      <style>{`
-        .claude-partnership-section {
-          --sp-accent: var(--color-green) !important;
-          --sp-accent-rgb: var(--color-green-rgb) !important;
-        }
-      `}</style>
       <ClaudePartnership />
       <OpenAIPartnership />
       <DataAnalysis />

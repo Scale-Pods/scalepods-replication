@@ -9,7 +9,7 @@ import ScrollRevealText from "@/components/ui/ScrollRevealText";
 import ActivityBarChart from "@/components/ui/ActivityBarChart";
 import FuturisticGauge from "@/components/ui/FuturisticGauge";
 import { useTheme } from "@/components/providers/ThemeProvider";
-import { useMobile } from "@/lib/hooks";
+import { useMobile, useInView } from "@/lib/hooks";
 import { BrandsMarquee } from "./BrandsMarquee";
 import { C, F, card, fup, Label, H2, Sub, GlowingButton, SectionGlow, Section } from "./SectionShared";
 
@@ -593,8 +593,6 @@ const BenefitCard = memo(function BenefitCard({ card, i }: { card: any, i: numbe
         minHeight: isMobile ? "auto" : "340px",
         boxShadow: resolvedTheme === 'dark' ? "0 15px 45px -10px rgba(0,0,0,0.6)" : "0 10px 30px -10px rgba(0,0,0,0.05)",
         cursor: "default",
-        transform: "translate3d(0,0,0)",
-        willChange: "transform"
       }}
     >
       <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "1px", background: "linear-gradient(90deg, transparent, var(--color-border), transparent)", zIndex: 2 }} />
@@ -632,23 +630,30 @@ const BenefitCard = memo(function BenefitCard({ card, i }: { card: any, i: numbe
 const AIStrategyGrowthGraph = memo(function AIStrategyGrowthGraph({ hovered, resolvedTheme }: { hovered: boolean; resolvedTheme?: string }) {
   const [phase, setPhase] = useState(0);
   const requestRef = useRef<number | null>(null);
-  
+  const svgRef = useRef<SVGSVGElement | null>(null);
+  const isVisible = useInView(svgRef);
+
   useEffect(() => {
+    if (!isVisible) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     let lastTime = performance.now();
+    let lastRender = lastTime;
     const animate = (time: number) => {
-      const delta = (time - lastTime) / 1000;
-      lastTime = time;
-      
-      // Auto-play infinite wave propagation, slightly accelerated on hover for kinetic feedback
-      setPhase((prev) => prev + (hovered ? 2.0 : 1.0) * delta);
+      if (time - lastRender >= 33) {
+        const delta = (time - lastTime) / 1000;
+        lastTime = time;
+        lastRender = time;
+        setPhase((prev) => prev + (hovered ? 2.0 : 1.0) * delta);
+      }
       requestRef.current = requestAnimationFrame(animate);
     };
-    
+
     requestRef.current = requestAnimationFrame(animate);
     return () => {
       if (requestRef.current) cancelAnimationFrame(requestRef.current);
     };
-  }, [hovered]);
+  }, [hovered, isVisible]);
 
   const startX = 10;
   const endX = 230;
@@ -685,6 +690,7 @@ const AIStrategyGrowthGraph = memo(function AIStrategyGrowthGraph({ hovered, res
 
   return (
     <svg 
+      ref={svgRef}
       width="100%" 
       height="100%" 
       viewBox="0 0 240 160" 
@@ -748,28 +754,21 @@ const AIStrategyGrowthGraph = memo(function AIStrategyGrowthGraph({ hovered, res
         }}
       />
 
-      {/* Multi-frequency pulsing data tracking nodes */}
-      {/* Node 1 (Low freq pulse) */}
+      {/* Node 1 */}
       <g transform={`translate(${node1[0]}, ${node1[1]})`}>
-        <circle r="7" fill={lineColor} opacity="0.3">
-          <animate attributeName="r" values="5;10;5" dur="3s" repeatCount="indefinite" />
-        </circle>
+        <circle r="7" fill={lineColor} opacity="0.3" />
         <circle r="4" fill="url(#chartLineGrad)" stroke={isDark ? "#04070D" : "#FFF"} strokeWidth="1.5" />
       </g>
 
-      {/* Node 2 (Medium freq pulse) */}
+      {/* Node 2 */}
       <g transform={`translate(${node2[0]}, ${node2[1]})`}>
-        <circle r="7" fill="#818CF8" opacity="0.3">
-          <animate attributeName="r" values="5;10;5" dur="2.5s" repeatCount="indefinite" />
-        </circle>
+        <circle r="7" fill="#818CF8" opacity="0.3" />
         <circle r="4" fill="url(#chartLineGrad)" stroke={isDark ? "#04070D" : "#FFF"} strokeWidth="1.5" />
       </g>
 
-      {/* Node 3 (High freq pulse at stable peak endpoint) */}
+      {/* Node 3 */}
       <g transform={`translate(${node3[0]}, ${node3[1]})`}>
-        <circle r="9" fill={accentColor} opacity="0.25">
-          <animate attributeName="r" values="5;13;5" dur="2s" repeatCount="indefinite" />
-        </circle>
+        <circle r="9" fill={accentColor} opacity="0.25" />
         <circle r="4" fill={accentColor} stroke={isDark ? "#04070D" : "#FFF"} strokeWidth="2" />
       </g>
     </svg>
@@ -781,100 +780,14 @@ const benefitCards = [
     title: "Real-Time Intelligence",
     desc: "Access accurate, real-time data to drive smarter decisions across connected workflows and business operations.",
     Icon: function RadarSweep({ hovered }: { hovered: boolean }) {
+      const radarRef = useRef<HTMLDivElement | null>(null);
+      const isVisible = useInView(radarRef);
       return (
-        <div className="w-full h-full flex items-center justify-center relative overflow-hidden">
-          <style>{`
-            .radar-panel {
-              position: relative;
-              width: 160px;
-              height: 160px;
-              border-radius: 50%;
-              border: 1px solid var(--color-border);
-              box-shadow: 
-                inset 0 0 0 26px transparent,
-                inset 0 0 0 27px var(--color-border),
-                inset 0 0 0 53px transparent,
-                inset 0 0 0 54px var(--color-border);
-              overflow: hidden;
-              animation: breathing 8s infinite ease-in-out;
-              will-change: transform, opacity;
-            }
-            
-            @keyframes breathing {
-              0%, 100% { transform: scale(0.96); opacity: 0.7; }
-              50% { transform: scale(1.02); opacity: 1; }
-            }
-            
-            .radar-panel:before {
-              content: '';
-              display: block;
-              position: absolute;
-              top: 0;
-              left: 50%;
-              width: 1px;
-              height: 100%;
-              background: var(--color-border);
-            }
-            
-            .radar-panel:after {
-              content: '';
-              display: block;
-              position: absolute;
-              top: 50%;
-              left: 0;
-              width: 100%;
-              height: 1px;
-              background: var(--color-border);
-            }
-            
-            .radar-scanner {
-              position: absolute;
-              top: 0;
-              left: 0;
-              width: 160px;
-              height: 160px;
-              background: conic-gradient(from 0deg, transparent 70%, rgba(var(--color-blue-mid-rgb), 0.2) 99%, var(--color-blue-mid) 100%);
-              border-radius: 50%;
-              transform-origin: center;
-              animation: scanning 4s infinite linear;
-              will-change: transform;
-            }
-            
-            .radar-targets {
-              list-style: none;
-              margin: 0;
-              padding: 0;
-            }
-            
-            .radar-target {
-              display: block;
-              position: absolute;
-              width: 6px;
-              height: 6px;
-              border-radius: 50%;
-              background: #6DB6FF;
-              box-shadow: 0 0 10px #6DB6FF;
-              opacity: 0;
-              animation: target-pulse 4s infinite linear;
-              will-change: opacity, transform;
-            }
-
-            @keyframes scanning {
-              100% { transform: rotate(360deg); }
-            }
-            
-            @keyframes target-pulse {
-              1% { opacity: 0.5; transform: scale(2.5); }
-              3% { opacity: 1; transform: scale(1.5); }
-              60% { opacity: 0; transform: scale(0.6); }
-            }
-          `}</style>
-
+        <div ref={radarRef} className={`w-full h-full flex items-center justify-center relative overflow-hidden ${isVisible ? "radar-inview" : ""}`}>
           <div className="radar-panel">
             <div 
               className="radar-scanner" 
               style={{ 
-                animationPlayState: 'running',
                 opacity: hovered ? 1 : 0.35,
                 transition: 'opacity 0.6s ease'
               }} 
@@ -903,18 +816,21 @@ const benefitCards = [
     title: "Custom AI Solutions",
     desc: "We develop custom AI solutions that integrate with your tools and extend your automation platform as your needs grow, from marketing automation to operational workflows.",
     Icon: function Nodes({ hovered }: { hovered: boolean }) {
+      const nodesRef = useRef<SVGSVGElement | null>(null);
+      const isVisible = useInView(nodesRef);
       return (
-        <svg width="200" height="160" viewBox="0 0 210 200">
+        <svg ref={nodesRef} width="200" height="160" viewBox="0 0 210 200">
           <motion.g
-            animate={{
-              rotate: 360,
-              scale: hovered ? 1.08 : 1
-            }}
+            animate={
+              isVisible
+                ? { rotate: 360, scale: hovered ? 1.08 : 1 }
+                : { rotate: 0, scale: 1 }
+            }
             transition={{
-              rotate: { duration: hovered ? 15 : 45, repeat: Infinity, ease: "linear" },
+              rotate: isVisible ? { duration: hovered ? 15 : 45, repeat: Infinity, ease: "linear" } : { duration: 0 },
               scale: { duration: 0.5, ease: "easeOut" }
             }}
-            style={{ transformOrigin: "105px 100px", willChange: "transform" }}
+            style={{ transformOrigin: "105px 100px" }}
           >
             <line x1="105" y1="100" x2="50" y2="50" stroke="var(--color-border)" strokeWidth="2" />
             <line x1="105" y1="100" x2="160" y2="45" stroke="var(--color-border)" strokeWidth="2" />
@@ -1231,15 +1147,22 @@ const processSteps = [
 const Step3WaveChart = memo(function Step3WaveChart() {
   const [phase, setPhase] = useState(0);
   const requestRef = useRef<number | null>(null);
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const isVisible = useInView(containerRef);
 
   useEffect(() => {
+    if (!isVisible) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     let lastTime = performance.now();
+    let lastRender = lastTime;
     const animate = (time: number) => {
-      const delta = (time - lastTime) / 1000;
-      lastTime = time;
-      
-      // Infinite propagation of wave phase shift
-      setPhase((prev) => prev + 1.2 * delta);
+      if (time - lastRender >= 33) {
+        const delta = (time - lastTime) / 1000;
+        lastTime = time;
+        lastRender = time;
+        setPhase((prev) => prev + 1.2 * delta);
+      }
       requestRef.current = requestAnimationFrame(animate);
     };
 
@@ -1247,7 +1170,7 @@ const Step3WaveChart = memo(function Step3WaveChart() {
     return () => {
       if (requestRef.current) cancelAnimationFrame(requestRef.current);
     };
-  }, []);
+  }, [isVisible]);
 
   const startX = 0;
   const endX = 200;
@@ -1270,7 +1193,7 @@ const Step3WaveChart = memo(function Step3WaveChart() {
   const areaPath = `${linePath} L ${endX},100 L ${startX},100 Z`;
 
   return (
-    <div style={{
+    <div ref={containerRef} style={{
       position: "relative",
       width: "100%",
       height: "100%",

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, memo } from "react";
+import { useState, useEffect, useRef, memo } from "react";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { motion, AnimatePresence } from "framer-motion";
@@ -9,7 +9,7 @@ import {
   ChevronLeft, ChevronRight, Sparkles, ChevronUp, ChevronDown, Users, MessageCircle
 } from "lucide-react";
 import { useTheme } from "@/components/providers/ThemeProvider";
-import { useMobile } from "@/lib/hooks";
+import { useMobile, useInView } from "@/lib/hooks";
 import ParticlesBackground from "@/components/ui/ParticlesBackground";
 import { C, F, fup, H2, Sub, GlowingButton, SectionGlow, Section } from "./SectionShared";
 
@@ -135,36 +135,43 @@ export function CaseStudies() {
   const [progress, setProgress] = useState(0);
   const { resolvedTheme } = useTheme();
   const isMobile = useMobile(1024);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const isVisible = useInView(sectionRef);
   const SLIDE_DURATION = 12000; // 12 seconds
 
   useEffect(() => {
-    if (isPaused) return;
-    
+    if (isPaused || !isVisible) return;
+
     let startTime = Date.now();
+    let lastUiUpdate = 0;
     let animationFrame: number;
 
-    const step = () => {
-      const elapsed = Date.now() - startTime;
-      const currentProgress = (elapsed / SLIDE_DURATION) * 100;
-      
-      if (currentProgress >= 100) {
-        setActiveIndex((prev) => (prev + 1) % caseStudiesData.length);
-        setProgress(0);
-        startTime = Date.now();
-      } else {
-        setProgress(currentProgress);
+    const step = (now: number) => {
+      if (now - lastUiUpdate >= 100) {
+        lastUiUpdate = now;
+        const elapsed = Date.now() - startTime;
+        const currentProgress = (elapsed / SLIDE_DURATION) * 100;
+
+        if (currentProgress >= 100) {
+          setActiveIndex((prev) => (prev + 1) % caseStudiesData.length);
+          setProgress(0);
+          startTime = Date.now();
+        } else {
+          setProgress(currentProgress);
+        }
       }
       animationFrame = requestAnimationFrame(step);
     };
 
     animationFrame = requestAnimationFrame(step);
     return () => cancelAnimationFrame(animationFrame);
-  }, [activeIndex, isPaused]);
+  }, [activeIndex, isPaused, isVisible]);
 
   const activeStudy = caseStudiesData[activeIndex];
 
   return (
     <section 
+      ref={sectionRef}
       id="clients" 
       className="mobile-section-spacing"
       style={{ 
@@ -432,25 +439,29 @@ export function CaseStudies() {
                 pointerEvents: "none"
               }}>
                 <button 
+                  type="button"
+                  aria-label="Previous case study"
                   onClick={() => setActiveIndex((prev) => (prev - 1 + caseStudiesData.length) % caseStudiesData.length)}
                   style={{
                     width: "40px", height: "40px", borderRadius: "50%",
                     background: "rgba(255,255,255,0.1)", backdropFilter: "blur(12px)",
                     border: "1px solid rgba(255,255,255,0.2)", color: "#fff",
                     display: "flex", alignItems: "center", justifyContent: "center",
-                    cursor: "pointer", transition: "all 0.3s ease", pointerEvents: "auto"
+                    cursor: "pointer", transition: "transform 0.2s ease", pointerEvents: "auto"
                   }}
                 >
                   <ChevronLeft size={18} />
                 </button>
                 <button 
+                  type="button"
+                  aria-label="Next case study"
                   onClick={() => setActiveIndex((prev) => (prev + 1) % caseStudiesData.length)}
                   style={{
                     width: "40px", height: "40px", borderRadius: "50%",
                     background: "rgba(255,255,255,0.1)", backdropFilter: "blur(12px)",
                     border: "1px solid rgba(255,255,255,0.2)", color: "#fff",
                     display: "flex", alignItems: "center", justifyContent: "center",
-                    cursor: "pointer", transition: "all 0.3s ease", pointerEvents: "auto"
+                    cursor: "pointer", transition: "transform 0.2s ease", pointerEvents: "auto"
                   }}
                 >
                   <ChevronRight size={18} />
@@ -476,6 +487,8 @@ export function CaseStudies() {
           {caseStudiesData.map((study, idx) => (
             <motion.button
               key={study.id}
+              type="button"
+              aria-label={`View case study: ${study.title}`}
               onClick={() => setActiveIndex(idx)}
               whileHover={{ y: -4 }}
               whileTap={{ scale: 0.95 }}
@@ -568,8 +581,11 @@ const row3 = ["hubspot", "twilio", "google", "notion", "hubspot", "twilio", "goo
 const MarqueeRow = memo(function MarqueeRow({ items, direction = 1, speed = 30 }: { items: string[], direction?: number, speed?: number }) {
   const { resolvedTheme } = useTheme();
   const isMobile = useMobile(768);
+  const rowRef = useRef<HTMLDivElement | null>(null);
+  const isVisible = useInView(rowRef);
   return (
     <div 
+      ref={rowRef}
       data-scroll-observed="1"
       style={{ 
         position: "relative",
@@ -577,7 +593,7 @@ const MarqueeRow = memo(function MarqueeRow({ items, direction = 1, speed = 30 }
         gap: isMobile ? "8px" : "16px", 
         width: "fit-content", 
         padding: "4px 0", 
-        willChange: "transform", 
+        willChange: isVisible ? "transform" : "auto", 
         zIndex: 10, 
         opacity: 1 
       }}
@@ -585,13 +601,13 @@ const MarqueeRow = memo(function MarqueeRow({ items, direction = 1, speed = 30 }
       <div style={{
         display: "flex",
         width: "max-content",
-        animationName: "marquee-int",
+        animationName: isVisible ? "marquee-int" : "none",
         animationDuration: `${speed}s`,
         animationTimingFunction: "linear",
         animationIterationCount: "infinite",
         animationDirection: direction === 1 ? 'normal' : 'reverse',
         transform: "translate3d(0,0,0)",
-        willChange: "transform"
+        willChange: isVisible ? "transform" : "auto"
       }}>
         {[...items, ...items].map((iconKey, i) => (
           <div key={i} style={{
@@ -950,18 +966,18 @@ export function FinalCTA() {
 
         {/* Social Line */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "24px", marginBottom: isMobile ? "24px" : "32px", color: "var(--color-blue-bright)" }}>
-          <a href="https://www.linkedin.com/company/scalepods-co" target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", color: "inherit", opacity: 0.8, transition: "opacity 0.2s" }} onMouseEnter={e => e.currentTarget.style.opacity = "1"} onMouseLeave={e => e.currentTarget.style.opacity = "0.8"}>
+          <a href="https://www.linkedin.com/company/scalepods-co" target="_blank" rel="noopener noreferrer" aria-label="ScalePods LinkedIn" style={{ display: "flex", alignItems: "center", color: "inherit", opacity: 0.8, transition: "opacity 0.2s" }} onMouseEnter={e => e.currentTarget.style.opacity = "1"} onMouseLeave={e => e.currentTarget.style.opacity = "0.8"}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
           </a>
           <span style={{ opacity: 0.15, fontSize: "16px", color: "var(--color-text-body)", userSelect: "none" }}>|</span>
-          <a href="https://wa.me/919867271848?text=Hi%20ScalePods!%20I'm%20interested%20in%20discussing%20custom%20workflow%20automation%20solutions%20for%20my%20business." target="_blank" rel="nofollow noopener noreferrer" style={{ display: "flex", alignItems: "center", color: "inherit", opacity: 0.8, transition: "opacity 0.2s" }} onMouseEnter={e => e.currentTarget.style.opacity = "1"} onMouseLeave={e => e.currentTarget.style.opacity = "0.8"}>
+          <a href="https://wa.me/919867271848?text=Hi%20ScalePods!%20I'm%20interested%20in%20discussing%20custom%20workflow%20automation%20solutions%20for%20my%20business." target="_blank" rel="nofollow noopener noreferrer" aria-label="Chat with ScalePods on WhatsApp" style={{ display: "flex", alignItems: "center", color: "inherit", opacity: 0.8, transition: "opacity 0.2s" }} onMouseEnter={e => e.currentTarget.style.opacity = "1"} onMouseLeave={e => e.currentTarget.style.opacity = "0.8"}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M22 11.5A8.5 8.5 0 0 1 13.5 20c-1.3 0-2.6-.3-3.8-.9L4 21l2-5.5A8.5 8.5 0 1 1 22 11.5z" />
               <path d="M9 8.5c.2-.4.6-.7 1.1-.5l1.5.6c.3.1.4.5.3.8l-.5.9c.7.8 1.4 1.5 2.2 2.2l.9-.5c.3-.1.7 0 .8.3l.6 1.5c.2.5-.1.9-.5 1.1-.9.4-2.1.2-3.3-.6S9 11.2 9 8.5z" />
             </svg>
           </a>
           <span style={{ opacity: 0.15, fontSize: "16px", color: "var(--color-text-body)", userSelect: "none" }}>|</span>
-          <a href="https://www.instagram.com/scalepods.co/" target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "center", color: "inherit", opacity: 0.8, transition: "opacity 0.2s" }} onMouseEnter={e => e.currentTarget.style.opacity = "1"} onMouseLeave={e => e.currentTarget.style.opacity = "0.8"}>
+          <a href="https://www.instagram.com/scalepods.co/" target="_blank" rel="noopener noreferrer" aria-label="ScalePods Instagram" style={{ display: "flex", alignItems: "center", color: "inherit", opacity: 0.8, transition: "opacity 0.2s" }} onMouseEnter={e => e.currentTarget.style.opacity = "1"} onMouseLeave={e => e.currentTarget.style.opacity = "0.8"}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg>
           </a>
         </div>

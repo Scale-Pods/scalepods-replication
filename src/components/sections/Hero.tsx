@@ -11,22 +11,55 @@ export default function Hero() {
   const { resolvedTheme } = useTheme();
   const [desktopVideoSrc, setDesktopVideoSrc] = useState<string | null>(null);
 
-  // Attach desktop background video only on viewports >= 768px after initial paint/idle
-  // so mobile never downloads the video and desktop LCP paints immediately from poster.
+  // Attach desktop background video only on viewports >= 768px after window load + idle/interaction
+  // so neither Mobile nor Desktop initial paint/payload includes the 993KB MP4 stream.
   useEffect(() => {
     if (typeof window === "undefined" || window.innerWidth < 768) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const attachVideo = () => setDesktopVideoSrc("/background.mp4");
-    const t = setTimeout(() => {
-      if ("requestIdleCallback" in window) {
-        window.requestIdleCallback(attachVideo, { timeout: 1500 });
-      } else {
-        attachVideo();
-      }
-    }, 300);
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    let idleId: number | undefined;
+    let attached = false;
 
-    return () => clearTimeout(t);
+    const attachVideo = () => {
+      if (attached) return;
+      attached = true;
+      cleanup();
+      setDesktopVideoSrc("/background.mp4");
+    };
+
+    const scheduleAfterLoad = () => {
+      timer = setTimeout(() => {
+        if ("requestIdleCallback" in window) {
+          idleId = window.requestIdleCallback(attachVideo, { timeout: 1500 });
+        } else {
+          attachVideo();
+        }
+      }, 3500);
+    };
+
+    const onLoad = () => scheduleAfterLoad();
+    const events = ["pointerdown", "keydown", "scroll"] as const;
+    const cleanup = () => {
+      for (const evt of events) window.removeEventListener(evt, attachVideo);
+      window.removeEventListener("load", onLoad);
+      if (timer) clearTimeout(timer);
+      if (idleId !== undefined && "cancelIdleCallback" in window) {
+        window.cancelIdleCallback(idleId);
+      }
+    };
+
+    for (const evt of events) {
+      window.addEventListener(evt, attachVideo, { once: true, passive: true });
+    }
+
+    if (document.readyState === "complete") {
+      scheduleAfterLoad();
+    } else {
+      window.addEventListener("load", onLoad, { once: true });
+    }
+
+    return cleanup;
   }, []);
 
   const isDark = resolvedTheme === "dark";
@@ -37,26 +70,13 @@ export default function Hero() {
       className="relative min-h-[100svh] flex flex-col items-center justify-center overflow-hidden"
       style={{ background: "var(--color-bg-page)" }}
     >
-      {/* ── MOBILE BACKGROUND POSTER (CSS-gated, zero CLS, zero video download) ── */}
+      {/* ── MOBILE BACKDROP (pure CSS gradient — zero low-entropy poster & zero filter repaint so <h1> is immediate LCP) ── */}
       <div
-        className="md:hidden absolute inset-0 w-full h-full z-0"
-        style={{
-          backgroundImage: "url('/background-poster.webp')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          filter: isDark
-            ? "saturate(0.8) brightness(0.55) contrast(1.05) hue-rotate(-8deg)"
-            : "saturate(0.35) brightness(1.08) contrast(0.88) hue-rotate(-12deg)",
-        }}
-      />
-
-      {/* ── MOBILE OVERLAY (alpha gradient without heavy full-screen backdrop blur) ── */}
-      <div
-        className="md:hidden mobile-video-overlay absolute inset-0 z-[1] pointer-events-none"
+        className="md:hidden absolute inset-0 w-full h-full z-0 pointer-events-none"
         style={{
           background: isDark
-            ? "linear-gradient(180deg, rgba(4, 8, 18, 0.84) 0%, rgba(4, 8, 18, 0.76) 35%, rgba(4, 8, 18, 0.8) 70%, rgba(4, 8, 18, 0.88) 100%)"
-            : "linear-gradient(180deg, rgba(245, 247, 250, 0.68) 0%, rgba(236, 239, 243, 0.58) 100%)",
+            ? "radial-gradient(ellipse 85% 60% at 50% 35%, rgba(16, 40, 78, 0.55) 0%, rgba(4, 7, 13, 0.96) 72%, #04070D 100%)"
+            : "radial-gradient(ellipse 85% 60% at 50% 35%, rgba(219, 234, 254, 0.55) 0%, rgba(248, 250, 247, 0.96) 72%, #F8FAF7 100%)",
         }}
       />
 
@@ -152,143 +172,6 @@ export default function Hero() {
 
         {/* Badges — Claude & OpenAI Partner Network */}
         <div style={{ marginBottom: "14px" }}>
-          <style>{`
-            .hero-badges-row {
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              flex-wrap: wrap;
-              gap: 10px;
-              width: 100%;
-              max-width: 100%;
-            }
-
-            .claude-hero-badge,
-            .official-hero-badge,
-            .openai-hero-badge {
-              display: inline-flex;
-              align-items: center;
-              gap: 8px;
-              padding: 6px 14px;
-              border-radius: 99px;
-              font-family: var(--font-inter), Inter, sans-serif;
-              font-size: 12px;
-              font-weight: 600;
-              letter-spacing: 0.18em;
-              text-transform: uppercase;
-              text-decoration: none;
-              color: var(--color-text-muted);
-              background: rgba(255, 255, 255, 0.04);
-              border: 1px solid rgba(255, 255, 255, 0.08);
-              transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
-              cursor: pointer;
-            }
-
-            @media (min-width: 768px) {
-              .claude-hero-badge,
-              .official-hero-badge,
-              .openai-hero-badge {
-                backdrop-filter: blur(8px);
-                -webkit-backdrop-filter: blur(8px);
-              }
-            }
-
-            [data-theme="light"] .claude-hero-badge,
-            [data-theme="light"] .official-hero-badge,
-            [data-theme="light"] .openai-hero-badge {
-              background: rgba(15, 23, 42, 0.03);
-              border: 1px solid rgba(15, 23, 42, 0.06);
-            }
-
-            .claude-hero-badge:hover {
-              transform: scale(1.04);
-              background: rgba(255, 255, 255, 0.06);
-              border-color: rgba(217, 119, 87, 0.35);
-            }
-
-            .official-hero-badge:hover {
-              transform: scale(1.04);
-              background: rgba(255, 255, 255, 0.06);
-              border-color: rgba(109, 182, 255, 0.35);
-            }
-
-            .openai-hero-badge:hover {
-              transform: scale(1.04);
-              background: rgba(255, 255, 255, 0.06);
-              border-color: rgba(16, 163, 127, 0.35);
-            }
-
-            .claude-badge-bloom-icon-container,
-            .openai-badge-bloom-icon-container {
-              display: inline-flex;
-              align-items: center;
-              justify-content: center;
-              width: 18px;
-              height: 18px;
-              flex-shrink: 0;
-            }
-
-            .claude-badge-bloom-svg {
-              width: 100%;
-              height: 100%;
-              overflow: visible;
-              transform-origin: center;
-              animation: badge-pulse 3.5s ease-in-out infinite;
-              fill: #D97757;
-            }
-
-            .openai-badge-bloom-svg {
-              width: 100%;
-              height: 100%;
-              overflow: visible;
-              transform-origin: center;
-              animation: badge-pulse 3.5s ease-in-out infinite;
-              fill: #10A37F;
-            }
-
-            @keyframes badge-pulse {
-              0%, 100% { transform: scale(0.88); opacity: 0.85; }
-              40%, 70% { transform: scale(1.05); opacity: 1; }
-            }
-
-            @media (max-width: 768px) and (min-width: 641px) {
-              .hero-badges-row { gap: 6px; padding: 0 8px; }
-              .claude-hero-badge, .official-hero-badge, .openai-hero-badge {
-                font-size: 10px;
-                letter-spacing: 0.1em;
-                padding: 5px 10px;
-              }
-              .claude-badge-bloom-icon-container, .openai-badge-bloom-icon-container {
-                width: 14px;
-                height: 14px;
-              }
-            }
-
-            @media (max-width: 640px) {
-              .hero-badges-row {
-                flex-direction: row;
-                flex-wrap: wrap;
-                justify-content: center;
-                align-items: center;
-                gap: 6px;
-                padding: 0 4px;
-                width: 100%;
-              }
-              .claude-hero-badge, .official-hero-badge, .openai-hero-badge {
-                font-size: clamp(8px, 2.2vw, 9.5px);
-                letter-spacing: 0.05em;
-                padding: 4.5px 8.5px;
-                gap: 4px;
-                white-space: nowrap;
-                flex-shrink: 0;
-              }
-              .claude-badge-bloom-icon-container, .openai-badge-bloom-icon-container {
-                width: 11px;
-                height: 11px;
-              }
-            }
-          `}</style>
-
           <div className="hero-badges-row">
             <Link href="#claude-partnership" scroll={true} className="claude-hero-badge">
               <span className="claude-badge-bloom-icon-container">
@@ -314,7 +197,7 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* H1 — Immediately visible on SSR for optimal Mobile & Desktop LCP */}
+        {/* H1 — Painted foreground fill so Chromium records immediate SSR Text LCP */}
         <h1
           className="text-[clamp(30px,8.2vw,38px)] md:text-[clamp(44px,6.2vw,72px)]"
           style={{
@@ -324,12 +207,7 @@ export default function Hero() {
             letterSpacing: "-0.028em",
             marginBottom: "18px",
             maxWidth: "980px",
-            backgroundImage: isDark
-              ? "linear-gradient(90deg, #7f90a6 0%, #FFFFFF 50%, #7f90a6 100%)"
-              : "linear-gradient(90deg, #0f172a 0%, #1e293b 40%, #0f172a 100%)",
-            WebkitBackgroundClip: "text",
-            WebkitTextFillColor: "transparent",
-            backgroundClip: "text",
+            color: isDark ? "#E8EEF5" : "#0F172A",
           }}
         >
           Automate the Busywork.
@@ -347,13 +225,7 @@ export default function Hero() {
             maxWidth: "720px",
             marginBottom: "28px",
             whiteSpace: "normal",
-            color: isDark ? undefined : "#475569",
-            backgroundImage: isDark
-              ? "linear-gradient(90deg, #7f90a6 0%, #FFFFFF 50%, #7f90a6 100%)"
-              : undefined,
-            WebkitBackgroundClip: isDark ? "text" : undefined,
-            WebkitTextFillColor: isDark ? "transparent" : undefined,
-            backgroundClip: isDark ? "text" : undefined,
+            color: isDark ? "#CBD5E1" : "#475569",
           }}
         >
           We build AI-powered workflow automation solutions that automate repetitive work, reduce operational overhead, and help lean teams scale without unnecessary complexity.

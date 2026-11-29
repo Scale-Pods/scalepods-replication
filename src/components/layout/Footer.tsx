@@ -115,6 +115,7 @@ export default function Footer() {
               {/* Social links with glass styling */}
               {[
                 { 
+                  label: "ScalePods Instagram",
                   href: "https://www.instagram.com/scalepods.co/", 
                   icon: (
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -123,6 +124,7 @@ export default function Footer() {
                   )
                 },
                 { 
+                  label: "ScalePods LinkedIn",
                   href: "https://www.linkedin.com/company/scalepods-co", 
                   icon: (
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -131,6 +133,7 @@ export default function Footer() {
                   )
                 },
                 { 
+                  label: "Chat with ScalePods on WhatsApp",
                   href: "https://wa.me/919867271848?text=Hi%20ScalePods!%20I'm%20interested%20in%20discussing%20custom%20workflow%20automation%20solutions%20for%20my%20business.", 
                   icon: (
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
@@ -143,6 +146,7 @@ export default function Footer() {
                 <a
                   key={i}
                   href={social.href}
+                  aria-label={social.label}
                   target="_blank"
                   rel={social.href.includes("wa.me") ? "nofollow noopener noreferrer" : "noopener noreferrer"}
                   style={{

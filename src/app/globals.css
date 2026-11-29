@@ -236,10 +236,6 @@
   padding: 0; 
 }
 
-html, body {
-  transition: background-color 0.25s ease, color 0.25s ease;
-}
-
 /* ── Ensure Framer Motion scroll-target elements always have a positioning context ──
    FM reads getComputedStyle(el).position at mount to validate scroll containers.
    Any component that uses useScroll({ target: ref }) must have position != static. */
@@ -1030,6 +1026,265 @@ section[id].mobile-section-spacing {
 .footer-nav-link:hover {
   color: var(--color-green) !important;
 }
+
+/* ── Homepage Partnership & Hero Badge Styles (static CSS avoids JSX style re-evaluation) ── */
+.claude-partnership-section {
+  --sp-accent: var(--color-green) !important;
+  --sp-accent-rgb: var(--color-green-rgb) !important;
+}
+
+.hero-badges-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  max-width: 100%;
+}
+
+.claude-hero-badge,
+.official-hero-badge,
+.openai-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-family: var(--font-inter), Inter, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-text-muted);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .claude-hero-badge,
+  .official-hero-badge,
+  .openai-hero-badge {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+}
+
+[data-theme="light"] .claude-hero-badge,
+[data-theme="light"] .official-hero-badge,
+[data-theme="light"] .openai-hero-badge {
+  background: rgba(15, 23, 42, 0.03);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.claude-hero-badge:hover {
+  transform: scale(1.04);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(217, 119, 87, 0.35);
+}
+
+.official-hero-badge:hover {
+  transform: scale(1.04);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(109, 182, 255, 0.35);
+}
+
+.openai-hero-badge:hover {
+  transform: scale(1.04);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(16, 163, 127, 0.35);
+}
+
+.claude-badge-bloom-icon-container,
+.openai-badge-bloom-icon-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.claude-badge-bloom-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform-origin: center;
+  animation: badge-pulse 3.5s ease-in-out infinite;
+  fill: #D97757;
+}
+
+.openai-badge-bloom-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform-origin: center;
+  animation: badge-pulse 3.5s ease-in-out infinite;
+  fill: #10A37F;
+}
+
+@keyframes badge-pulse {
+  0%, 100% { transform: scale(0.88); opacity: 0.85; }
+  40%, 70% { transform: scale(1.05); opacity: 1; }
+}
+
+@media (max-width: 768px) and (min-width: 641px) {
+  .hero-badges-row { gap: 6px; padding: 0 8px; }
+  .claude-hero-badge, .official-hero-badge, .openai-hero-badge {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    padding: 5px 10px;
+  }
+  .claude-badge-bloom-icon-container, .openai-badge-bloom-icon-container {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-badges-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    padding: 0 4px;
+    width: 100%;
+  }
+  .claude-hero-badge, .official-hero-badge, .openai-hero-badge {
+    font-size: clamp(8px, 2.2vw, 9.5px);
+    letter-spacing: 0.05em;
+    padding: 4.5px 8.5px;
+    gap: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .claude-badge-bloom-icon-container, .openai-badge-bloom-icon-container {
+    width: 11px;
+    height: 11px;
+  }
+}
+
+/* ── Brands Marquee (static CSS avoids runtime stylesheet injection) ── */
+.marquee-wrapper-v4 {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+.marquee-track-v4 {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  gap: 56px;
+}
+.marquee-track-v4.marquee-animate {
+  animation: marquee-v4 28s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+@media (max-width: 767px) {
+  .marquee-track-v4 {
+    gap: 36px;
+  }
+  .marquee-track-v4.marquee-animate {
+    animation-duration: 22s;
+  }
+}
+.paused-v3 {
+  animation-play-state: paused !important;
+}
+@keyframes marquee-v4 {
+  from { transform: translate3d(0,0,0); }
+  to { transform: translate3d(-50%,0,0); }
+}
+
+/* ── Benefits Radar Sweep (static CSS instead of JSX <style>) ── */
+.radar-panel {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  box-shadow:
+    inset 0 0 0 26px transparent,
+    inset 0 0 0 27px var(--color-border),
+    inset 0 0 0 53px transparent,
+    inset 0 0 0 54px var(--color-border);
+  overflow: hidden;
+}
+.radar-panel:before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 100%;
+  background: var(--color-border);
+}
+.radar-panel:after {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
+}
+.radar-scanner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 160px;
+  height: 160px;
+  background: conic-gradient(from 0deg, transparent 70%, rgba(var(--color-blue-mid-rgb), 0.2) 99%, var(--color-blue-mid) 100%);
+  border-radius: 50%;
+  transform-origin: center;
+}
+.radar-targets {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.radar-target {
+  display: block;
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #6DB6FF;
+  box-shadow: 0 0 10px #6DB6FF;
+  opacity: 0;
+}
+.radar-inview .radar-panel {
+  animation: breathing 8s infinite ease-in-out;
+  will-change: transform, opacity;
+}
+.radar-inview .radar-scanner {
+  animation: scanning 4s infinite linear;
+  will-change: transform;
+}
+.radar-inview .radar-target {
+  animation: target-pulse 4s infinite linear;
+  will-change: opacity, transform;
+}
+@keyframes breathing {
+  0%, 100% { transform: scale(0.96); opacity: 0.7; }
+  50% { transform: scale(1.02); opacity: 1; }
+}
+@keyframes scanning {
+  100% { transform: rotate(360deg); }
+}
+@keyframes target-pulse {
+  1% { opacity: 0.5; transform: scale(2.5); }
+  3% { opacity: 1; transform: scale(1.5); }
+  60% { opacity: 0; transform: scale(0.6); }
+}
+
 
 
 
