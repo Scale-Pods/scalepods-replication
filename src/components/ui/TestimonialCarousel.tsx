@@ -677,7 +677,8 @@ export default function TestimonialCarousel({ reviews }: { reviews?: ReviewItem[
               setActive(i);
               setIsCenterExpanded(false);
             }}
-            className="inline-flex items-center justify-center min-w-[24px] min-h-[24px] p-1 bg-transparent border-0 cursor-pointer"
+            className="inline-flex items-center justify-center min-w-[24px] min-h-[24px] bg-transparent border-0 cursor-pointer"
+            style={{ padding: "4px" }}
             aria-label={`Go to slide ${i + 1}`}
           >
             <span

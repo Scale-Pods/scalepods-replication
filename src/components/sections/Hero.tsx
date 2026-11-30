@@ -104,7 +104,7 @@ export default function Hero() {
       </div>
 
       {/* ── PARTICLES (throttled & deferred post-paint) ── */}
-      <div style={{ opacity: isDark ? 1 : 0.3, transition: "opacity 0.6s ease", position: "relative", zIndex: 1 }}>
+      <div style={{ opacity: isDark ? 1 : 0.3, transition: "opacity 0.6s ease", position: "absolute", inset: 0, pointerEvents: "none", zIndex: 1 }}>
         <ParticlesBackground />
       </div>
 
@@ -119,46 +119,36 @@ export default function Hero() {
       />
 
       {/* ── CONTENT (immediately visible on SSR for fast FCP/LCP) ── */}
-      <div
-        className="relative z-[3] flex flex-col items-center text-center px-4 sm:px-6 max-w-5xl mx-auto w-full pt-[96px] pb-[64px] md:pt-[160px] md:pb-[80px]"
-      >
+      <div className="hero-content-wrap">
         {/* App Icon Box */}
-        <div className="mb-6">
+        <div className="hero-icon-outer">
           <div style={{ position: "relative", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
             <div
-              className="w-[150px] h-[150px] md:w-[190px] md:h-[190px]"
+              className="hero-icon-glow"
               style={{
-                position: "absolute",
-                borderRadius: "50%",
                 background: isDark
                   ? "radial-gradient(circle at center, rgba(109, 182, 255, 0.38) 0%, transparent 70%)"
                   : "transparent",
-                pointerEvents: "none",
               }}
             />
 
             <div
-              className="w-[90px] h-[90px] md:w-[100px] md:h-[100px] rounded-[18px] md:rounded-[22px] p-[12px] md:p-[14px]"
+              className="hero-icon-box"
               style={{
-                position: "relative",
                 background: isDark ? "var(--color-bg-card)" : "rgba(255,255,255,0.95)",
                 border: isDark ? "1px solid var(--color-border)" : "1px solid rgba(15,23,42,0.08)",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
                 boxShadow: isDark
                   ? "0 0 28px -5px rgba(109, 182, 255, 0.65)"
                   : "0 12px 40px rgba(15,23,42,0.12)",
-                zIndex: 1,
               }}
             >
               <Image
-                src="/scalepods-logo.webp"
+                src="/scalepods-hero-logo.webp"
                 alt="ScalePods"
                 width={70}
                 height={70}
                 sizes="(max-width: 767px) 62px, 70px"
-                className="w-[62px] md:w-[70px] h-auto object-contain"
+                className="hero-icon-img"
                 style={{
                   filter: isDark ? "invert(1)" : "none",
                   transition: "filter 0.3s ease",
