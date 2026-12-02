@@ -17,7 +17,7 @@ const storyTabs = [
     label: "How it started",
     icon: MessageSquare,
     title: "What started as a conversation between friends...",
-    image: "/images/story/how_it_started.webp",
+    image: "/images/story/how_it_started_v2.webp",
     paragraphs: [
       "ScalePods began with a conversation between two friends who had spent years solving different sides of the same business problem.",
       "Adnan came from years of leading high-performing sales teams, where he saw firsthand how much time was lost to repetitive tasks. Teams were spending countless hours on prospecting, follow-ups, manual CRM updates, and operational overhead instead of focusing on what they did best: building relationships and closing business.",
@@ -31,7 +31,7 @@ const storyTabs = [
     label: "Built to grow",
     icon: TrendingUp,
     title: "Redesigning the way businesses operate.",
-    image: "/images/story/built_to_grow.webp",
+    image: "/images/story/built_to_grow_v2.webp",
     paragraphs: [
       "As they started experimenting with AI and automation, initially to solve sales challenges, they quickly realized the same inefficiencies existed across marketing, operations, hiring, client support, and other business functions. It became clear that the opportunity was much bigger than solving individual tasks. Businesses needed better systems, combining the right processes with the right technology.",
       "That shared belief became the foundation of ScalePods."
@@ -44,7 +44,7 @@ const storyTabs = [
     label: "To infinity and beyond",
     icon: Rocket,
     title: "Scaling without unnecessary complexity.",
-    image: "/images/story/infinity.webp",
+    image: "/images/story/infinity_v2.webp",
     paragraphs: [
       "Together, Adnan and Raunak built ScalePods with one mission: to help businesses scale through intelligent systems that eliminate repetitive work, streamline operations, and allow teams to focus on innovation, client relationships, and growth.",
       "Today, ScalePods partners with ambitious businesses to build AI-powered workflows that make organisations leaner, faster, and ready to scale.",
