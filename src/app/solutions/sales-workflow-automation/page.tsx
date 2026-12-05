@@ -26,6 +26,7 @@ import { submitLead } from "@/lib/leadService";
 import { useCountryDetection } from "@/lib/country";
 import { useTheme } from "@/components/providers/ThemeProvider";
 import { useMobile } from "@/lib/hooks";
+import Link from "next/link";
 import { BeamsBackground } from "@/components/ui/beams-background";
 import dynamic from "next/dynamic";
 
@@ -446,20 +447,27 @@ const capabilitiesData = [
     chapter: "Chapter 01",
     eyebrow: "Lead Sourcing",
     title: "Modern B2B Prospecting Powered by AI",
-    desc: "Finding and engaging the right decision-makers no longer requires manual research or copy-paste outreach. By deploying AI for sales prospecting, your revenue team can automatically identify high-intent accounts, enrich contact data in real time, and draft personalized outreach sequences that convert. Evaluated among the best AI sales tools for modern outbound teams, our solution transforms cold outreach into predictable pipeline generation.",
+    desc: (
+      <>
+        Finding and engaging the right decision-makers takes time. Sales teams often spend hours researching companies and checking contact details. With <strong>AI for sales prospecting</strong>, your team can find suitable accounts and prepare personalized outreach faster.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          Our <strong>sales prospecting automation</strong> helps teams find high-intent accounts, enrich contact information, identify decision-makers, prepare personalized outreach, and generate qualified meetings—making SalesPod one of the <strong>best sales automation tools</strong> for outbound prospecting.
+        </span>
+      </>
+    ),
     video: "/videos/salespod/1.mp4",
     points: [
       {
         title: "Identify High-Intent Accounts",
-        body: "Automatically discover and qualify target accounts based on real-time buying signals, industry fit, and decision-maker criteria."
+        body: "Find target accounts based on buying signals, industry fit, and decision-maker criteria."
       },
       {
         title: "Real-Time Contact Data Enrichment",
-        body: "Continuously enrich prospect records with validated emails, verified direct dials, and verified professional profiles."
+        body: "Enrich prospect records with validated email addresses, direct phone numbers, and professional profiles."
       },
       {
         title: "Predictable Pipeline Generation",
-        body: "Deploy personalized, high-converting outreach sequences that turn cold prospecting into qualified meetings."
+        body: "Create personalized outreach sequences to turn cold prospects into qualified meetings."
       }
     ]
   },
@@ -467,20 +475,31 @@ const capabilitiesData = [
     chapter: "Chapter 02",
     eyebrow: "Outreach & Delivery",
     title: "End-to-End Sales Pipeline Automation",
-    desc: "Stop losing deals to stalled follow-ups or untracked stage movements. With built-in sales pipeline automation, every deal progression, meeting outcome, and follow-up trigger is managed automatically. From inbound lead capture to contract execution, your reps maintain absolute visibility across every pipeline stage without manual data entry.",
+    desc: (
+      <>
+        Deals can get delayed when follow-ups are missed or pipeline stages are not updated. With{" "}
+        <Link href="/resources/blog/how-to-implement-sales-workflow-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+          <strong>sales pipeline automation</strong>
+        </Link>
+        , SalesPod manages deal progress, meeting outcomes, and follow-up triggers.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          Your team gets better visibility across the sales process, from the first lead to contract execution.
+        </span>
+      </>
+    ),
     video: "/videos/salespod/2.mp4",
     points: [
       {
         title: "Launch Coordinated Multichannel Cadences",
-        body: "Execute synchronized touches through Email, AI Voice Calls, LinkedIn, WhatsApp, and SMS automatically."
+        body: "Run coordinated outreach through email, AI voice calls, LinkedIn, WhatsApp, and SMS."
       },
       {
-        title: "Automate Stage Movements & Triggers",
-        body: "Move deals forward automatically as meetings are completed, proposals are viewed, and engagement spikes."
+        title: "Automate Stage Movements and Triggers",
+        body: "Move deals forward when meetings are completed, proposals are viewed, or buyer engagement increases."
       },
       {
         title: "Adaptive Conversation Style",
-        body: "AI agents adapt to your communication tone, company voice, and conversation patterns across every touchpoint."
+        body: "AI agents adapt to your communication tone, company voice, and conversation patterns."
       }
     ]
   },
@@ -488,20 +507,30 @@ const capabilitiesData = [
     chapter: "Chapter 03",
     eyebrow: "Intent Tracking",
     title: "Intelligent Lead Nurturing That Tracks Intent",
-    desc: "SalesPod follows every conversation and identifies the right time to involve your sales team.",
+    desc: (
+      <>
+        Not every lead is ready to speak with a sales representative. SalesPod follows conversations and identifies when a prospect shows interest, helping your team focus on leads that are more likely to convert. Check out{" "}
+        <Link href="/resources/case-studies/wwr-real-estate-sales-automation-qatar" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+          WWR Real Estate sales automation
+        </Link>.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          This <strong>sales lead automation</strong> process supports <strong>sales lead management software</strong> workflows by keeping lead information and engagement history connected.
+        </span>
+      </>
+    ),
     video: "/videos/salespod/3.mp4",
     points: [
       {
         title: "Monitor Conversations Across Channels",
-        body: "Tracks emails, calls, LinkedIn messages, WhatsApp chats, and more in real time."
+        body: "Track emails, calls, LinkedIn messages, WhatsApp chats, and other interactions."
       },
       {
         title: "Follow Up Based on Buyer Behavior",
-        body: "Sends contextual follow-ups based on engagement stage and customer responses."
+        body: "Send relevant follow-ups based on engagement and customer responses."
       },
       {
-        title: "Handoff High-Intent Leads Instantly",
-        body: "Routes qualified opportunities to your sales team with full conversation context."
+        title: "Hand Off High-Intent Leads Instantly",
+        body: "Send qualified opportunities to your sales team with the full conversation history."
       }
     ]
   },
@@ -509,20 +538,27 @@ const capabilitiesData = [
     chapter: "Chapter 04",
     eyebrow: "CRM Sync & Analytics",
     title: "Seamless CRM and Sales Automation Sync",
-    desc: "Eliminate data silos between your engagement stack and system of record. Our complete crm and sales automation engine maintains bidirectional synchronization across your CRM, email, and meeting scheduling tools. Every touchpoint, stage update, and customer activity is logged instantly, ensuring your CRM remains a reliable source of truth.",
+    desc: (
+      <>
+        Sales teams often use separate tools for outreach, email, meetings, and customer records. Our <strong>CRM and sales automation</strong> engine keeps these systems connected—synchronizing customer activity, responses, and deal updates across your CRM, email, and calendar tools.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          SalesPod supports <strong>sales automation CRM</strong> and <strong>sales automation HubSpot</strong> workflows alongside other connected CRM systems.
+        </span>
+      </>
+    ),
     video: "/videos/salespod/4.mp4",
     points: [
       {
         title: "Bidirectional Stack Synchronization",
-        body: "Instantly sync interactions, responses, and stage updates between your CRM, email inboxes, and calendar tools."
+        body: "Sync interactions, responses, and stage updates between your CRM, email inboxes, and calendar tools."
       },
       {
-        title: "Analyze Buyer Sentiment & Intent",
-        body: "Understands tone, hesitation, engagement, and intent signals across customer conversations."
+        title: "Analyze Buyer Sentiment and Intent",
+        body: "Understand tone, hesitation, engagement, and buying signals across customer conversations."
       },
       {
         title: "Reliable Single Source of Truth",
-        body: "Eliminate manual CRM admin while maintaining pristine pipeline analytics and forecasting accuracy."
+        body: "Reduce manual CRM work and keep pipeline information organized."
       }
     ]
   },
@@ -530,20 +566,27 @@ const capabilitiesData = [
     chapter: "Chapter 05",
     eyebrow: "Performance Insights",
     title: "Intelligent Dashboards for Better Sales Decisions",
-    desc: "Turn sales activity into actionable insights and measurable outcomes.",
+    desc: (
+      <>
+        Sales activity creates useful data, and teams need a clear way to understand it. SalesPod brings key information into one dashboard to help managers track performance and identify areas that need attention.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          Our <strong>sales pipeline software</strong> approach gives teams a clearer view of their sales activity and supports better decisions through <strong>AI for sales management</strong> and <strong>AI sales management</strong> insights.
+        </span>
+      </>
+    ),
     video: "/videos/salespod/5.mp4",
     points: [
       {
         title: "Capture Data Across the Sales Journey",
-        body: "Tracks outreach, engagement, conversions, and pipeline activity in one place."
+        body: "Track outreach, engagement, conversions, and pipeline activity in one place."
       },
       {
         title: "Analyze Campaign Performance Automatically",
-        body: "Measures what’s working across channels, messaging, and outreach flows."
+        body: "Measure results across channels, messages, and outreach flows."
       },
       {
         title: "Break Down Insights by KPIs",
-        body: "Monitor metrics like response rates, meetings booked, conversions, and ROI."
+        body: "Monitor response rates, meetings booked, conversions, and return on investment."
       }
     ]
   }
@@ -2043,14 +2086,21 @@ export default function SalesPodPage() {
 
             {/* Content Heading */}
             <h1 className="sp-hero-title" style={{ textAlign: "center", width: "100%", transform: "translateY(-0.5px)" }}>
-              Scale Your Revenue Engine with <br className="sp-hero-desk-br" />
-              <span style={{ color: "var(--sp-accent)" }}>Next-Gen Sales Workflow Automation</span>
+              Scale Your Revenue with <br className="sp-hero-desk-br" />
+              <span style={{ color: "var(--sp-accent)" }}>Sales Workflow Automation</span>
             </h1>
 
             {/* Subtext */}
             <div className="sp-hero-desc" style={{ textAlign: "center", marginBottom: isMobile ? "24px" : "32px", marginInline: "auto" }}>
               <p style={{ margin: 0 }}>
-                Transform manual sales drag into high-velocity revenue. Our platform equips modern revenue teams with intelligent sales automation software designed to eliminate repetitive administrative tasks, streamline prospect engagement, and close deals faster.
+                Manual sales work can slow down your team and take time away from selling and building customer relationships. ScalePods helps sales teams automate repetitive tasks—our{" "}
+                <Link href="/resources/blog/best-sales-automation-software-2026" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  <strong>sales automation software</strong>
+                </Link>{" "}
+                supports prospect research, lead qualification, outreach, and CRM updates.
+              </p>
+              <p style={{ margin: "12px 0 0 0" }}>
+                With one connected system, your team can find and qualify potential customers, reach prospects across multiple channels, follow up based on buyer interest, keep CRM records up to date, and track sales activity and performance. Our <strong>sales automation</strong> solution helps teams reduce manual work and move deals forward faster.
               </p>
             </div>
 
@@ -2188,7 +2238,7 @@ export default function SalesPodPage() {
                       Configure Your Outbound Pod
                     </h2>
                     <p style={{ fontSize: "12px", color: "var(--color-text-muted)", marginTop: "4px" }}>
-                      Provide details below to build your strategy.
+                      Tell us about your business and sales goals.
                     </p>
                   </div>
 
@@ -2563,9 +2613,9 @@ export default function SalesPodPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto", marginBottom: "0" }}>
-            Scaling your revenue is now as simple as turning on a Pod.
+            Revenue scaling is easier with the right automation.
             <br /><br />
-            Step into the next generation of automated excellence.
+            SalesPod helps teams manage prospecting, outreach, and follow-ups through one connected system.
           </p>
         </div>
 
@@ -2579,7 +2629,7 @@ export default function SalesPodPage() {
 
           <div className="sp-metric-block">
             <div className="sp-metric-number">70%</div>
-            <div style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)" }}>Faster lead response time</div>
+            <div style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)" }}>Faster Lead Response Time</div>
           </div>
 
           <div className="sp-metric-block">
@@ -2676,7 +2726,7 @@ export default function SalesPodPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            From AI-powered B2B prospecting to autonomous pipeline tracking and CRM sync — our sales automation software accelerates every deal stage.
+            From AI-powered B2B prospecting to pipeline tracking and CRM updates, our <strong>sales automation platform</strong> supports every stage of the sales process.
           </p>
         </div>
 
@@ -2755,7 +2805,7 @@ export default function SalesPodPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            SalesPod combines AI-powered lead generation, multi-channel outreach, and intelligent nurturing to help sales teams scale conversations without scaling manual effort.
+            SalesPod combines AI-powered lead generation, multi-channel outreach, and intelligent nurturing. It helps sales teams manage more conversations without increasing manual work.
           </p>
         </div>
 
@@ -2770,7 +2820,7 @@ export default function SalesPodPage() {
             <div className="sp-stat-num">3s</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>First Contact</strong>
-              Lead enters. Outreach begins automatically across channels.
+              A lead enters the system. Outreach begins automatically across channels.
             </div>
           </motion.div>
 
@@ -2782,7 +2832,7 @@ export default function SalesPodPage() {
             <div className="sp-stat-num">3×</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>More Replies</strong>
-              Multi-channel outreach consistently outperforms single-channel campaigns.
+              Multi-channel outreach can generate more replies than single-channel campaigns.
             </div>
           </motion.div>
 
@@ -2794,7 +2844,7 @@ export default function SalesPodPage() {
             <div className="sp-stat-num">60%</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>Less Manual Work</strong>
-              Sales reps focus only on leads that show real engagement and intent.
+              Sales representatives can focus on leads that show real engagement and intent.
             </div>
           </motion.div>
 
@@ -2833,25 +2883,25 @@ export default function SalesPodPage() {
         <div className="sp-why-use-wrapper">
           <h3 className="sp-why-use-title">Why Teams Choose Our AI Sales Engine</h3>
           <p style={{ textAlign: "center", fontSize: "14px", color: "var(--color-text-muted)", maxWidth: "720px", margin: "0 auto 32px auto", lineHeight: 1.6 }}>
-            Whether you are looking for the best AI for sales performance or upgrading from legacy tools, our platform provides a unified suite of AI sales tools built for enterprise scale:
+            Whether you are comparing the <strong>best sales automation software</strong> or moving away from older tools, SalesPod brings key sales activities into one system:
           </p>
           
           <div className="sp-why-use-grid">
             <div className="sp-why-use-item">
-              <h4 className="sp-why-use-item-title">Predictive Lead Scoring & Routing</h4>
-              <p className="sp-why-use-item-desc">Qualify and route inbound leads to the right account executive instantly.</p>
+              <h4 className="sp-why-use-item-title">Predictive Lead Scoring &amp; Routing</h4>
+              <p className="sp-why-use-item-desc">Qualify incoming leads and route them to the right account executive.</p>
             </div>
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Automated Multichannel Cadences</h4>
-              <p className="sp-why-use-item-desc">Execute coordinated email, call, and social follow-ups automatically.</p>
+              <p className="sp-why-use-item-desc">Run coordinated email, call, and social follow-ups automatically.</p>
             </div>
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Pipeline Intelligence</h4>
-              <p className="sp-why-use-item-desc">Spot deal risk early and automate CRM stage transitions based on buyer intent signals.</p>
+              <p className="sp-why-use-item-desc">Identify deal risk early and update CRM stages based on buyer intent.</p>
             </div>
             <div className="sp-why-use-item">
-              <h4 className="sp-why-use-item-title">Best Sales Automation Software</h4>
-              <p className="sp-why-use-item-desc">Recognized as the best sales automation software for high-growth revenue organizations, our platform reduces rep admin work by 70% while maximizing deal velocity.</p>
+              <h4 className="sp-why-use-item-title">Sales Automation for Growing Teams</h4>
+              <p className="sp-why-use-item-desc">SalesPod helps reduce administrative work and improve deal progress. It is designed for organizations that need <strong>sales automation solutions</strong> as they grow.</p>
             </div>
           </div>
 
@@ -2906,7 +2956,7 @@ export default function SalesPodPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ fontSize: "13px", lineHeight: "1.4", margin: "0 auto", color: "var(--color-text-muted)", maxWidth: "600px" }}>
-            Integrate Sales Automation Software in your workflow to drive exponential results.
+            Adding <strong>sales process automation</strong> to your workflow can reduce repetitive work and improve visibility.
           </p>
         </div>
 
@@ -2924,11 +2974,11 @@ export default function SalesPodPage() {
 
           {/* LEFT CARDS */}
           {[
-            "High-intent ICP lead lists populate automatically via continuous web scraping.",
-            "Tailored campaigns launch simultaneously across email, LinkedIn, WhatsApp, and AI voice.",
-            "Reps step in exclusively when a lead shows clear, cross-channel buying intent.",
-            "The CRM updates itself in real time using precise lead scores based on human sentiment and hesitation.",
-            "Clear success metrics and exact ROI unlock inside one centralized dashboard."
+            "Find the Right Leads: High-intent lead lists are created automatically through continuous web research.",
+            "Launch Personalized Campaigns: Campaigns run across email, LinkedIn, WhatsApp, and AI voice.",
+            "Focus on Interested Prospects: Sales representatives step in when a lead shows clear buying intent.",
+            "Keep CRM Data Updated: The CRM updates in real time using lead scores based on customer sentiment and engagement.",
+            "Track Results in One Place: View success metrics and return on investment through one central dashboard."
           ].map((text, idx) => (
             <motion.div 
               key={`left-${idx}`}
@@ -2943,16 +2993,16 @@ export default function SalesPodPage() {
 
           {/* RIGHT HEADER */}
           <div className="sp-comp-col-header manual manual-header">
-            <span>Existing Manual System Workflow</span>
+            <span>Existing Manual Sales Workflow</span>
           </div>
 
           {/* RIGHT CARDS */}
           {[
-            "Reps waste hours manually hunting for data from scratch.",
-            "Outreach stalls on basic emails that get easily ignored in crowded inboxes.",
-            "Hot opportunities freeze while reps manually hunt through scattered replies.",
-            "Pipeline data breaks down due to total reliance on what reps remember to log.",
-            "Growth opportunities vanish because nobody knows which channel is actually working."
+            "Manual Lead Research: Sales representatives spend hours finding and checking prospect data.",
+            "Slow Outreach: Basic emails often get ignored in crowded inboxes.",
+            "Missed Opportunities: Interested prospects may wait while representatives search through scattered replies.",
+            "Incomplete CRM Records: Pipeline data becomes unreliable when representatives must remember to log every activity.",
+            "Limited Performance Insights: Teams may not know which channels are generating the best results."
           ].map((text, idx) => (
             <div 
               key={`right-${idx}`}
@@ -2968,7 +3018,7 @@ export default function SalesPodPage() {
         {/* BOTTOM STATEMENT & CTA */}
         <div className="sp-comp-bottom-bar">
           <p style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0, textAlign: "left", lineHeight: "1.4" }}>
-            Your team is good at selling. <span style={{ color: "var(--color-text-muted)", fontWeight: 400 }}>SalesPod makes sure they only talk to people who are ready.</span>
+            Your team is good at selling. <span style={{ color: "var(--color-text-muted)", fontWeight: 400 }}>SalesPod helps them focus on people who are ready to talk.</span>
           </p>
           <motion.button 
             whileHover={{ y: -2, scale: 1.02 }}
@@ -3015,7 +3065,7 @@ export default function SalesPodPage() {
           </h2>
 
           <p className="sp-final-cta-desc">
-            Request a personalized demo today and see how sales workflow automation can transform your sales cycle from prospect to closed-won.
+            Request a personalized demo and see how <strong>sales workflow automation</strong> can improve your sales cycle. From prospecting to closed deals, SalesPod helps your team manage more work with less manual effort.
           </p>
 
           <motion.button 
@@ -3064,8 +3114,11 @@ export default function SalesPodPage() {
           </div>
 
           <h2 className="sp-hero-title" style={{ fontSize: "clamp(32px, 3.8vw, 48px)" }}>
-            Teams that experienced ScalePods' <span style={{ color: "var(--sp-accent)" }}>Workflow Automation Tools</span>
+            Teams that experienced ScalePods&apos; <span style={{ color: "var(--sp-accent)" }}>Workflow Automation Tools</span>
           </h2>
+          <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto", marginBottom: "0" }}>
+            Explore how businesses use ScalePods to improve their workflows and manage repetitive tasks.
+          </p>
         </div>
 
         {/* Testimonial Carousel */}
@@ -3114,19 +3167,121 @@ export default function SalesPodPage() {
           {[
             {
               q: "What is AI sales automation software?",
-              a: "Traditionally, sales automation meant setting up static email sequences and auto-filling contact fields. ScalePods transforms this definition entirely. With SalesPod, sales automation becomes an end-to-end, autonomous sales pipeline engine. Instead of your team managing software, the SalesPod actively executes the work: it scrapes live internet data to find your exact ICP, launches coordinated campaigns across Email, LinkedIn, WhatsApp, and Voice, and uses AI in sales to handle lead nurturing until a meeting is ready to be booked."
+              a: (
+                <>
+                  Traditional <strong>sales automation software</strong> often uses fixed email sequences and automatic contact updates. ScalePods takes a broader approach—SalesPod supports an <strong>automated sales system</strong> that manages multiple stages of the sales process. It can:
+                  <ul style={{ margin: "8px 0", paddingLeft: "20px", listStyleType: "disc" }}>
+                    <li>Find potential customers using live web data and identify suitable prospects.</li>
+                    <li>Run outreach across email, LinkedIn, WhatsApp, and voice.</li>
+                    <li>Follow up based on prospect responses and update CRM records and lead scores.</li>
+                  </ul>
+                  These features combine <strong>AI sales automation</strong> with everyday sales workflows and support <strong>sales process automation software</strong> for teams reducing manual work.
+                </>
+              )
             },
             {
               q: "What is the difference between sales automation and CRM?",
-              a: "A CRM (Customer Relationship Management) system like HubSpot or Salesforce is a database—it stores your contact history and logs deal stages. SalesPod is the active execution engine that brings that data to life. While traditional B2B sales automation requires you to manually log activities, SalesPod works in the background: it dynamically pulls new leads from the web, executes multi-channel outreach, reads prospect replies using sentiment analysis, and automatically updates your CRM records and lead scores in real time without human intervention."
+              a: (
+                <>
+                  A CRM such as HubSpot or Salesforce stores customer information and tracks deal stages. SalesPod executes sales activities using that information—finding new leads, running outreach, analyzing prospect replies, and updating CRM records. This makes it an execution engine rather than passive storage, while supporting <strong>Salesforce workflow management</strong> by connecting sales activity with CRM processes.
+                </>
+              )
             },
             {
               q: "What is the difference between sales automation and marketing automation?",
-              a: "Marketing automation software focuses on the top of the funnel, using a \"one-to-many\" approach like generic newsletters or automated social posts to capture broad interest. SalesPod is a specialized outreach automation tool built for hyper-personalized, \"one-to-one\" B2B sales development. It engages specific decision-makers directly across their preferred communication apps (Email, LinkedIn, WhatsApp, and Voice) using custom-trained bots that mimic your exact brand style to move leads into deep sales conversations."
+              a: (
+                <>
+                  Marketing automation focuses on broad campaigns like newsletters and social media posts, whereas sales automation focuses on direct communication with individual prospects and decision-makers. Both connect seamlessly through <strong>marketing and sales automation</strong>, using integrated <strong>sales and marketing automation tools</strong>, <strong>sales and marketing automation software</strong> (and <strong>marketing and sales automation software</strong>), or a unified <strong>sales and marketing automation platform</strong>.
+                </>
+              )
             },
             {
               q: "Will AI replace sales professionals?",
-              a: "No. AI sales tools are built to eliminate administrative friction, not human relationship builders. B2B buyers still require human trust, nuance, and strategic negotiation to finalize a partnership. SalesPod is designed to automate the grueling 80% of the sales cycle—the manual prospecting, cold outreach, follow-ups, and CRM logging. By taking over the tedious groundwork, SalesPod empowers your reps to spend 100% of their time doing what they do best: holding high-intent conversations and closing deals."
+              a: (
+                <>
+                  No. AI sales tools are designed to reduce administrative work, not replace human relationships. Sales still depends on trust, communication, and negotiation. SalesPod automates prospect research, outreach, follow-up, and CRM updates—so reps spend more time in meaningful conversations while using <strong>AI sales tools</strong> and <strong>AI sales software</strong> to support decisions.
+                </>
+              )
+            },
+            {
+              q: "What are the benefits of using AI in sales?",
+              a: (
+                <>
+                  <strong>Using AI in sales</strong> reduces repetitive work and helps teams respond faster—supporting lead discovery and qualification, personalized outreach, follow-up scheduling, buyer intent analysis, CRM updates, and sales reporting. Organizations <strong>using AI for sales</strong> combine <strong>AI-powered sales</strong> with human expertise to manage pipelines more effectively.
+                </>
+              )
+            },
+            {
+              q: "What types of sales automation tools are available?",
+              a: (
+                <>
+                  Depending on your sales process, options include lead generation and prospecting tools, email outreach systems, CRM automation tools, call and meeting automation, pipeline management tools, and sales analytics platforms. Some teams use separate <strong>sales automation apps</strong> for each task, while others prefer a connected <strong>sales automation system</strong> that brings workflows together.
+                </>
+              )
+            },
+            {
+              q: "How can businesses choose the best AI for sales?",
+              a: (
+                <>
+                  The <strong>best AI for sales</strong> depends on the workflows you want to automate. Look for tools supporting accurate lead discovery, personalized outreach, multi-channel communication, CRM integration, follow-up automation, and clear performance reporting—and compare both the <strong>best AI sales tools</strong> and the <strong>best sales automation tools</strong> for your team size and goals.
+                </>
+              )
+            },
+            {
+              q: "What is outbound sales automation?",
+              a: (
+                <>
+                  <strong>Outbound sales automation</strong> helps teams find prospects and contact them through structured outreach sequences—covering prospect research, contact enrichment, email outreach, LinkedIn messaging, follow-up reminders, and meeting scheduling to handle larger prospect lists with less manual effort.
+                </>
+              )
+            },
+            {
+              q: "Can AI support sales calls and email outreach?",
+              a: (
+                <>
+                  Yes. <strong>Sales call automation</strong> supports call-related workflows, while <strong>sales email automation software</strong> helps teams prepare and manage email sequences—reducing repetitive communication tasks for sales representatives.
+                </>
+              )
+            },
+            {
+              q: "What is the role of AI in sales prospecting?",
+              a: (
+                <>
+                  <strong>Sales prospecting automation</strong> helps teams find suitable prospects, enrich contact records, and identify buying interest. An <strong>AI sales rep</strong> supports these steps by preparing context and managing parts of outreach, while <strong>sales automation services</strong> and <strong>sales automation companies</strong> help design and implement the workflows.
+                </>
+              )
+            },
+            {
+              q: "Can sales automation support real estate businesses?",
+              a: (
+                <>
+                  Yes. <strong>Real estate sales automation</strong> helps property teams manage inquiries, follow-ups, and buyer conversations—connecting lead information with CRM workflows so agents respond consistently.
+                </>
+              )
+            },
+            {
+              q: "What is the difference between sales automation and sales process automation?",
+              a: (
+                <>
+                  <strong>Sales process automation</strong> focuses on automating specific steps in the sales journey, while a broader sales automation system connects prospecting, outreach, lead nurturing, CRM updates, and reporting. Using connected <strong>sales process automation tools</strong> reduces manual work across the funnel.
+                </>
+              )
+            },
+            {
+              q: "How do sales and marketing automation work together?",
+              a: (
+                <>
+                  <strong>Sales &amp; marketing automation</strong> connects marketing campaigns with sales follow-ups—allowing teams to share lead data, track engagement, close gaps between teams, and measure which activities drive conversions across the customer journey.
+                </>
+              )
+            },
+            {
+              q: "Which tools support an automated sales pipeline?",
+              a: (
+                <>
+                  An <strong>automated sales pipeline</strong> combines prospecting, CRM, outreach, and reporting tools across every deal stage. Choosing the right <strong>sales automation platform</strong> keeps these activities connected and gives teams clear visibility into pipeline progress.
+                </>
+              )
             }
           ].map((faq, idx) => {
             const isExpanded = expandedFaq === idx;
@@ -3156,11 +3311,11 @@ export default function SalesPodPage() {
                 <div
                   className="sp-faq-answer-wrapper"
                   style={{
-                    maxHeight: isExpanded ? "500px" : "0px",
+                    maxHeight: isExpanded ? "900px" : "0px",
                   }}
                 >
                   <div className="sp-faq-answer-content">
-                    <p style={{ margin: 0 }}>{faq.a}</p>
+                    <div style={{ margin: 0 }}>{faq.a}</div>
                   </div>
                 </div>
               </div>
@@ -3171,8 +3326,8 @@ export default function SalesPodPage() {
 
         {/* Bottom Decompression Conversion */}
         <div className="sp-faq-bottom-cta">
-          <h4 className="sp-faq-bottom-title">Still unsure if this fits your team?</h4>
-          <p className="sp-faq-bottom-sub">One call is enough to know.</p>
+          <h4 className="sp-faq-bottom-title">Still Unsure If This Fits Your Team?</h4>
+          <p className="sp-faq-bottom-sub">One call is enough to understand your options.</p>
           <motion.button
             whileHover={{ y: -2, scale: 1.02 }}
             whileTap={{ scale: 0.98 }}

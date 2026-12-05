@@ -18,6 +18,7 @@ import { submitLead } from "@/lib/leadService";
 import { useCountryDetection } from "@/lib/country";
 import { useTheme } from "@/components/providers/ThemeProvider";
 import { useMobile } from "@/lib/hooks";
+import Link from "next/link";
 import { BeamsBackground } from "@/components/ui/beams-background";
 import dynamic from "next/dynamic";
 
@@ -154,151 +155,127 @@ const salespodReviews = [
 const capabilitiesData = [
   {
     chapter: "Chapter 01",
-    eyebrow: "Document Ingestion",
-    title: "Document & Unstructured Data Ingestion Engine",
-    desc: "Processing heavy volumes of physical or digital records creates severe operational drag. Deploying document workflow automation allows organizations to extract, classify, and parse inbound contracts, vendor invoices, and compliance forms automatically. Coupling vision parsing with automated data processing ensures structured data flows seamlessly into enterprise databases without demanding tedious manual copy-pasting from operational staff.",
+    eyebrow: "Purchase Audit",
+    title: "Purchase Audit & Verification",
+    desc: "Check every incoming purchase transaction automatically. Operations Pod compares documents, supplier records, and compliance details before materials enter your operations.",
     video: "/videos/opspod/1.mp4",
     points: [
       {
-        title: "Optical Document Parsing",
-        body: "Extract text, key fields, and table line-items from incoming PDF invoices, POs, and legal contracts automatically."
+        title: "Capture Operational Documents",
+        body: "Upload all key documents to one central system, including supplier invoices, transport documents, warehouse receipts, and other supporting records."
       },
       {
-        title: "Validation & Exception Routing",
-        body: "Cross-verify extracted fields against existing database records, routing edge-case discrepancies directly to human reviewers."
+        title: "Validate Data Across Documents",
+        body: "The system compares important details across documents, such as invoice numbers, quantities and weights, GST details, vehicle information, and material references."
       },
       {
-        title: "System-Wide Database Synchronization",
-        body: "Update core systems of record instantly upon document confirmation without administrative delays."
-      },
-      {
-        title: "Audit-Compliant Archiving",
-        body: "Tag and index digital documents automatically to satisfy regulatory record-keeping standards."
+        title: "Detect Risks & Compliance Issues",
+        body: "The system identifies data mismatches, duplicate records, missing documents, quantity differences, and compliance concerns—helping teams spot issues before they affect operations."
       }
     ]
   },
   {
     chapter: "Chapter 02",
-    eyebrow: "Process Optimization",
-    title: "End-to-End Business Process Optimization",
-    desc: "Scale operations smoothly without inflating headcounts or administrative costs. Utilizing targeted business process automation tools helps operations managers link separate departments together into unified workflows. With tailored AI business process automation solutions, teams eliminate internal bottlenecks, speed up approval cycles, and establish crystal-clear operational accountability.",
+    eyebrow: "Sales Audit",
+    title: "Sales Audit & Commercial Controls",
+    desc: "Make sure every sales transaction follows approved orders, production records, and commercial rules.",
     video: "/videos/opspod/2.mp4",
     points: [
       {
-        title: "Cross-Departmental Task Routing",
-        body: "Hand off tasks between finance, legal, and fulfillment teams automatically based on predefined logic rules."
+        title: "Cross-Verify Sales Transactions",
+        body: "The system checks sales invoices against approved orders, production records, dispatch records, and ERP data."
       },
       {
-        title: "Real-Time Process Monitoring",
-        body: "Identify internal execution delays and bottlenecks before they disrupt customer deliverables."
+        title: "Identify Commercial Risks",
+        body: "Find issues before dispatch, including unapproved rate changes, quantity differences, missing approvals, excess invoicing, and other operational mismatches."
       },
       {
-        title: "Custom Logic Decision Trees",
-        body: "Implement rule-based routing paths tailored specifically to your organization's operating governance."
-      },
-      {
-        title: "SLA Enforcement Triggers",
-        body: "Notify department managers and reassign urgent approval requests when SLA thresholds are breached."
+        title: "Maintain Complete Traceability",
+        body: "Track every invoice back to its approved order, production batch, and dispatch record for a clear record of each transaction."
       }
     ]
   },
   {
     chapter: "Chapter 03",
-    eyebrow: "Resource Execution",
-    title: "Enterprise Operations & Resource Execution",
-    desc: "Achieving high operating margins requires systematic coordination across all business units. Implementing a customized Ops automation framework transforms daily administrative burden into streamlined digital tasks. Modern automation tools for business empower leaders to enforce standardized quality control across every operational touchpoint.",
+    eyebrow: "Quality Compliance",
+    title: "Quality & Specification Compliance",
+    desc: "Make sure every product meets customer-approved specifications and quality standards before dispatch.",
     video: "/videos/opspod/3.mp4",
     points: [
       {
-        title: "Vendor & Partner Onboarding",
-        body: "Collect tax forms, banking details, and compliance certifications automatically through interactive portals."
+        title: "Capture Approved Specifications",
+        body: "Upload customer specifications, quality requirements, and manufacturer certificates to one central workflow."
       },
       {
-        title: "Resource Allocation Tracking",
-        body: "Assign personnel and physical assets dynamically based on real-time project demand."
+        title: "Validate Material & Quality Parameters",
+        body: "The system compares key quality details, including grades and dimensions, coatings and packaging, chemical composition, tensile strength and hardness, and other quality measures."
       },
       {
-        title: "Internal SLA Escalations",
-        body: "Trigger automated alerts when internal request tickets exceed expected turnaround times."
-      },
-      {
-        title: "Quality Control Audit Logging",
-        body: "Capture complete historical logs for every operational step to maintain strict compliance oversight."
+        title: "Ensure End-to-End Traceability",
+        body: "Check batch numbers, heat numbers, coil references, and production records to maintain clear material traceability."
       }
     ]
   },
   {
     chapter: "Chapter 04",
-    eyebrow: "Intelligent Automation",
-    title: "Intelligent Resource Deployment & AI Systems",
-    desc: "Integrate adaptive decision-making into core operational workflows. Modern leaders leverage specialized intelligent automation tools alongside practical business AI solutions to handle complex data evaluation tasks, optimize inventory levels, and forecast operational needs accurately.",
+    eyebrow: "Audit Intelligence",
+    title: "AI-Powered Audit Intelligence",
+    desc: "Replace manual audit reviews with automated checks and clear recommendations.",
     video: "/videos/opspod/4.mp4",
     points: [
       {
-        title: "Predictive Demand Forecasting",
-        body: "Analyze historical consumption patterns to predict future supply requirements automatically."
+        title: "Analyze Documents Automatically",
+        body: "AI reviews uploaded records, finds inconsistencies, and highlights operational risks so your team does not need to investigate every document manually."
       },
       {
-        title: "Automated Exception Flagging",
-        body: "Detect data anomalies and system discrepancies instantly, alerting risk officers before errors escalate."
+        title: "Generate Audit Scores & Outcomes",
+        body: "The system checks each transaction and assigns one of four outcomes: Match, Partial Match, Mismatch, or Critical Exception."
       },
       {
-        title: "Context-Aware Task Routing",
-        body: "Direct inbound operational requests to team members based on workload capacity and specialized skills."
-      },
-      {
-        title: "Real-Time Operational Insights",
-        body: "Synthesize operational telemetry into clear, actionable summaries for executive decision-makers."
+        title: "Understand Root Causes Instantly",
+        body: "Get clear explanations for each difference along with AI-generated recommendations for approval, review, or corrective action."
       }
     ]
   },
   {
     chapter: "Chapter 05",
-    eyebrow: "IT & Infrastructure",
-    title: "IT & Technical Infrastructure Automation",
-    desc: "Ensure high system availability while protecting sensitive operational data. Implementing robust automation in IT operations keeps software infrastructure synchronized, secure, and resilient. Deploying enterprise operations automation tools allows IT engineers to focus on strategic growth projects rather than routine system maintenance.",
+    eyebrow: "Dashboard & Analytics",
+    title: "Operations Dashboard & Analytics",
+    desc: "Track operational performance, audit results, and compliance trends from one central dashboard.",
     video: "/videos/opspod/5.mp4",
     points: [
       {
-        title: "User Provisioning & Offboarding",
-        body: "Grant software access and revoke security credentials automatically based on employment status."
+        title: "Track Operational Performance",
+        body: "Monitor audits, approvals and rejections, pending reviews, and critical exceptions."
       },
       {
-        title: "System Log Monitoring",
-        body: "Aggregate cross-platform system metrics to catch security anomalies early."
+        title: "Search Historical Records",
+        body: "Find past audits using invoice numbers, order references, supplier details, customer names, and material identifiers."
       },
       {
-        title: "Database Sync & Maintenance",
-        body: "Schedule routine database updates and cloud backups automatically without manual intervention."
-      },
-      {
-        title: "Incident Remediation Rules",
-        body: "Trigger automated server recovery protocols instantly when infrastructure alerts activate."
+        title: "Analyze Trends & Risks",
+        body: "Spot repeated mismatches, delays, quality issues, compliance failures, and track approval trends over time."
       }
     ]
   },
   {
     chapter: "Chapter 06",
-    eyebrow: "Operational Excellence",
-    title: "Operational Excellence & ROI Measurement",
-    desc: "Track cycle time reductions, labor cost savings, and operational throughput using centralized dashboards. Modern organizations rely on comprehensive operations automation architectures to measure performance metrics accurately. Building out tailored operations and automation systems gives leadership clear visibility into operational return on investment.",
+    eyebrow: "AI Operations Assistant",
+    title: "AI Operations Assistant",
+    desc: "Get answers about your operations through simple, natural language conversations backed by your audit and transaction data.",
     video: "/videos/opspod/6.mp4",
     points: [
       {
-        title: "Executive KPI Dashboards",
-        body: "Monitor cost reductions, processing times, and team throughput metrics across departments."
+        title: "Ask Questions Across Operations",
+        body: "Ask questions about purchase audits, sales checks, quality records, and compliance data without searching through multiple files."
       },
       {
-        title: "Process Velocity Tracking",
-        body: "Measure exact lead times from initial intake request to final fulfillment execution."
+        title: "Investigate Issues Faster",
+        body: "Find discrepancies, identify risks, and review exceptions without checking every document manually."
       },
       {
-        title: "Cost Center Attribution",
-        body: "Analyze operational expenditures per business unit to pinpoint areas for efficiency improvement."
-      },
-      {
-        title: "Continuous Optimization Feedback",
-        body: "Utilize real-time operational data to adjust workflow rules and improve system throughput."
+        title: "Receive Actionable Recommendations",
+        body: "Get AI-powered guidance for approvals, investigations, and process improvements."
       }
     ]
   }
@@ -1387,21 +1364,24 @@ export default function OperationsWorkflowAutomationPage() {
                     }}
                   />
                 </span>
-                Certified Enterprise Intelligent Process Automation
+                AI-Powered Operations Engine
               </span>
             </div>
 
             {/* Content Heading */}
             <h1 className="sp-hero-title" style={{ textAlign: "center", width: "100%" }}>
-              <span style={{ color: "#B1D997" }}>Enterprise Operations</span>{" "}
+              <span style={{ color: "#B1D997" }}>The AI-Powered Audit Engine</span>{" "}
               <br className="sp-hero-desk-br" />
-              &amp; Process Workflow Automation
+              for Error-Free Operations
             </h1>
 
             {/* Subtext */}
             <div className="sp-hero-desc" style={{ textAlign: "center", marginBottom: isMobile ? "24px" : "32px", marginInline: "auto" }}>
               <p style={{ margin: 0 }}>
-                Manually handling routine internal processes creates systemic friction, inflates overhead, and slows execution across mid-market and enterprise organizations. ScalePods builds tailored architectures for modern enterprise workflow automation, replacing disconnected spreadsheets and slow email approvals with dependable execution tracks. By integrating enterprise-grade intelligent process automation directly into core operational systems, teams systematically remove human error while keeping total control over critical data pipelines.
+                Deploy autonomous Operations Pods to check purchase invoices, compare documents, validate quality certificates, and spot risks. Scale your audits and check more transactions without adding more administrative work — or explore our 2026 guide to{" "}
+                <Link href="/resources/blog/operations-automation-guide-2026" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  enterprise workflow automation
+                </Link>.
               </p>
             </div>
 
@@ -1417,10 +1397,10 @@ export default function OperationsWorkflowAutomationPage() {
               paddingInline: "20px"
             }}>
               {[
-                "Document & Unstructured Data Ingestion Engine",
-                "End-to-End Business Process Optimization",
-                "Enterprise Operations & Resource Execution",
-                "Intelligent Resource Deployment & AI Systems"
+                "Purchase Audit & Verification",
+                "Sales Audit & Commercial Controls",
+                "Quality & Specification Compliance",
+                "AI-Powered Audit Intelligence"
               ].map((bullet, idx) => (
                 <div key={idx} style={{ display: "flex", alignItems: "flex-start", gap: "10px", justifyContent: "flex-start" }}>
                   <CheckCircle2 size={16} style={{ color: "var(--sp-accent)", flexShrink: 0, marginTop: "2px" }} />
@@ -1438,7 +1418,7 @@ export default function OperationsWorkflowAutomationPage() {
                 whileTap={{ scale: 0.98 }}
                 transition={{ type: "spring", stiffness: 400, damping: 15 }}
                 onClick={() => {
-                  setAuditModalTitle("Schedule an Operations Architectural Assessment");
+                  setAuditModalTitle("Book an Operations Process Audit");
                   setAuditModalSourceName("Operations Workflow Automation - Hero CTA");
                   setIsAuditModalOpen(true);
                 }}
@@ -1448,7 +1428,7 @@ export default function OperationsWorkflowAutomationPage() {
                   minWidth: "250px",
                 }}
               >
-                Schedule an Operations Assessment →
+                Book an Operations Process Audit →
               </motion.button>
             </div>
           </motion.div>
@@ -1540,7 +1520,7 @@ export default function OperationsWorkflowAutomationPage() {
                       Configure Your Operations Pod
                     </h2>
                     <p style={{ fontSize: "12px", color: "var(--color-text-muted)", marginTop: "4px" }}>
-                      Provide details below to build your strategy.
+                      Share a few details to help us build the right solution for your business.
                     </p>
                   </div>
 
@@ -1915,7 +1895,7 @@ export default function OperationsWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto", marginBottom: "0" }}>
-            Closing document mismatches and operational bottlenecks is now as simple as deploying unified execution pipelines. Step into the next generation of AI-driven operational excellence.
+            Checking document mismatches is now simple. Upload your files and start the verification process. Move toward faster and more accurate operations with AI-powered checks.
           </p>
         </div>
 
@@ -1924,22 +1904,17 @@ export default function OperationsWorkflowAutomationPage() {
           
           <div className="sp-metric-block">
             <div className="sp-metric-number">100%</div>
-            <div style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)" }}>Audit &amp; Compliance Coverage</div>
+            <div style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)" }}>Documents Cross-Checked</div>
           </div>
 
           <div className="sp-metric-block">
             <div className="sp-metric-number">90%</div>
-            <div style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)" }}>Faster Verification Velocity</div>
+            <div style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)" }}>Faster Verification</div>
           </div>
 
           <div className="sp-metric-block">
             <div className="sp-metric-number">Zero</div>
             <div style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)" }}>Compliance Slippages</div>
-          </div>
-
-          <div className="sp-metric-block">
-            <div className="sp-metric-number">65%+</div>
-            <div style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)" }}>Manual Overhead Eliminated</div>
           </div>
 
         </div>
@@ -2023,11 +1998,11 @@ export default function OperationsWorkflowAutomationPage() {
           </div>
 
           <h2 className="sp-hero-title" style={{ fontSize: "clamp(30px, 3.8vw, 48px)" }}>
-            Key Features of Our Enterprise Operations Automation Architecture
+            Key Features of OpsPod
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            From document ingestion and business process optimization to intelligent resource allocation and IT operations automation — our operations automation tools eliminate friction across every touchpoint.
+            Operations Pod automates the full audit process. It checks purchase records, sales invoices, and material quality certificates, and helps teams make decisions across transactions.
           </p>
         </div>
 
@@ -2223,7 +2198,7 @@ export default function OperationsWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            Operations Pod automates the entire audit workflow, from multi-document verification and intelligent cross-checking to mismatch detection and trend analytics, helping operations teams scale transaction volume without scaling manual oversight.
+            Operations Pod automates the full audit process. It checks multiple documents, finds mismatches, and tracks trends—helping teams handle more transactions without adding manual work.
           </p>
         </div>
 
@@ -2238,7 +2213,7 @@ export default function OperationsWorkflowAutomationPage() {
             <div className="sp-stat-num">&lt;60 Sec</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>Upload to Verification</strong>
-              What used to take a team member 45 minutes per shipment now takes under a minute.
+              A check that once took a team member 45 minutes per shipment now takes under a minute.
             </div>
           </motion.div>
 
@@ -2250,7 +2225,7 @@ export default function OperationsWorkflowAutomationPage() {
             <div className="sp-stat-num">100%</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>GSTIN &amp; Tax Compliance</strong>
-              Ensure strict tax verification to catch critical compliance failures before goods are accepted.
+              Check tax details and flag compliance issues before goods are accepted.
             </div>
           </motion.div>
 
@@ -2262,7 +2237,7 @@ export default function OperationsWorkflowAutomationPage() {
             <div className="sp-stat-num">14+</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>Fields Verified Per Audit</strong>
-              Cross-check invoice numbers, GSTIN, weights, HSN codes, batch numbers, mechanical properties, and chemical compositions in one single pass.
+              Check invoice numbers, GSTINs, weights, HSN codes, batch numbers, mechanical properties, and chemical compositions in one pass.
             </div>
           </motion.div>
 
@@ -2274,7 +2249,7 @@ export default function OperationsWorkflowAutomationPage() {
             <div className="sp-stat-num">0 Hours</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>Wasted on Manual Checks</strong>
-              Eliminate the need for tedious, line-by-line physical document comparisons and risky spot-checking.
+              Reduce the need for slow, line-by-line document checks and risky spot-checking.
             </div>
           </motion.div>
 
@@ -2304,19 +2279,19 @@ export default function OperationsWorkflowAutomationPage() {
           <div className="sp-why-use-grid">
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">100% Audit Coverage</h4>
-              <p className="sp-why-use-item-desc">Every single field is thoroughly verified across all documents, eliminating the risk of blind spot-checks.</p>
+              <p className="sp-why-use-item-desc">Every field is checked across all documents. This reduces the risk of missing important details during spot-checks.</p>
             </div>
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Timestamped Accountability</h4>
-              <p className="sp-why-use-item-desc">Approve or reject transactions with a single click, instantly logging the decision for a clean audit trail.</p>
+              <p className="sp-why-use-item-desc">Approve or reject transactions with one click. Each decision is logged with a timestamp.</p>
             </div>
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Smart Data Normalization</h4>
-              <p className="sp-why-use-item-desc">Date formats, supplier name variations, and abbreviations are handled intelligently to eliminate false flags.</p>
+              <p className="sp-why-use-item-desc">The system handles different date formats, supplier name variations, and abbreviations. This helps reduce false alerts.</p>
             </div>
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Unified Audit Intelligence</h4>
-              <p className="sp-why-use-item-desc">Access live dashboards, complete historical records, and error analytics without ever digging through folders.</p>
+              <p className="sp-why-use-item-desc">View live dashboards, records, and error reports without searching through folders.</p>
             </div>
           </div>
 
@@ -2369,11 +2344,11 @@ export default function OperationsWorkflowAutomationPage() {
           </div>
 
           <h2 className="sp-hero-title" style={{ fontSize: "clamp(20px, 2.5vw, 28px)", lineHeight: "1.15", marginBottom: "6px" }}>
-            What changes when you stop doing this manually
+            What Changes When You Stop Doing This Manually
           </h2>
 
           <p className="sp-hero-desc" style={{ fontSize: "13px", lineHeight: "1.4", margin: "0 auto", color: "var(--color-text-muted)", maxWidth: "600px" }}>
-            Not a feature list. The actual difference between a system and a spreadsheet.
+            The difference is clear. Your team moves from manual checks to a connected audit process.
           </p>
         </div>
 
@@ -2386,16 +2361,16 @@ export default function OperationsWorkflowAutomationPage() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#B1D997] opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#B1D997]"></span>
             </span>
-            <span>Automated Operations Pod Workflow</span>
+            <span>Automated OperationsPod Workflow</span>
           </div>
 
           {/* LEFT CARDS */}
           {[
-            "All vendor contracts, invoices, and purchase records are cross-checked field by field automatically using intelligent process automation.",
-            "GSTIN, tax IDs, and line-item pricing mismatches are flagged in real time before goods or payments are accepted.",
-            "Disparate date formats, supplier naming variations, and item codes are normalized automatically across your ERP and WMS.",
-            "Approve or reject with a single click. Every decision is logged with an immutable timestamp in a complete audit history.",
-            "Operational analytics surface which suppliers or internal departments generate discrepancies, so root causes get fixed permanently."
+            "Automatic Document Checks: All purchase documents are checked field by field as soon as files are uploaded.",
+            "Early GSTIN Alerts: GSTIN mismatches are flagged as Critical before goods are accepted into the warehouse.",
+            "Smart Data Handling: The system handles different date formats, name variations, and abbreviations automatically.",
+            "Simple Approval Process: Approve or reject a transaction with one click. Each decision is saved with a timestamp in the audit history.",
+            "Clear Reports and Insights: Analytics show which fields and suppliers cause the most mismatches so your team can fix the root causes."
           ].map((text, idx) => (
             <motion.div 
               key={`left-${idx}`}
@@ -2415,11 +2390,11 @@ export default function OperationsWorkflowAutomationPage() {
 
           {/* RIGHT CARDS */}
           {[
-            "Staff manually compare Invoices, POs, and shipping documents line by line, a process taking 30–45 minutes per record.",
-            "GSTIN and calculation errors are discovered weeks later during monthly accounting reconciliations, creating audit panic.",
-            "Operations teams waste hours re-typing data and fixing formatting differences rather than managing strategic priorities.",
-            "Approvals happen over fragmented emails and chats with no immutable record, no timestamp, and zero compliance oversight.",
-            "Discrepancies are handled one by one in fire-fighting mode, allowing the same operational errors to repeat month after month."
+            "Slow Document Checks: Staff compare invoices, E-Way Bills, Lorry Receipts (LR), and Goods Received Notes (GRN) line by line—taking 30–45 minutes per shipment.",
+            "Late GSTIN Error Detection: Teams may find GSTIN errors during GST filing, weeks after the incorrect entry has been recorded.",
+            "Time Lost on Formatting: Staff spend time checking different formats instead of focusing on important issues.",
+            "No Clear Approval Record: Approvals happen over WhatsApp or email with no clear record, timestamp, or audit trail.",
+            "The Same Errors Keep Returning: Teams find errors one at a time without seeing wider patterns, so the same issues may happen again."
           ].map((text, idx) => (
             <div 
               key={`right-${idx}`}
@@ -2435,7 +2410,7 @@ export default function OperationsWorkflowAutomationPage() {
         {/* BOTTOM STATEMENT & CTA */}
         <div className="sp-comp-bottom-bar">
           <p style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0, textAlign: "left", lineHeight: "1.4" }}>
-            Your operations team is good at catching problems. <span style={{ color: "var(--color-text-muted)", fontWeight: 400 }}>Operations Pod makes sure nothing slips through before they even have to look.</span>
+            Your operations team is good at finding problems. <span style={{ color: "var(--color-text-muted)", fontWeight: 400 }}>Operations Pod helps catch them before they need to step in.</span>
           </p>
           <motion.button 
             whileHover={{ y: -2, scale: 1.02 }}
@@ -2533,24 +2508,50 @@ export default function OperationsWorkflowAutomationPage() {
           
           {[
             {
-              q: "What is enterprise operations and process workflow automation?",
-              a: "Enterprise operations and process workflow automation replaces manual data entry, disconnected spreadsheets, and sluggish email approvals with intelligent, automated execution pipelines. ScalePods builds tailored architectures that ingest unstructured documents (invoices, POs, contracts), route tasks cross-departmentally via logic decision trees, and synchronize directly with core ERPs, WMS, and CRMs without human latency or data entry errors."
+              q: "What is document audit automation?",
+              a: (
+                <>
+                  Document audit automation uses technology and AI to check, validate, and compare business records such as supplier invoices, E-Way Bills, Lorry Receipts (LR), and Goods Received Notes (GRN). The system extracts information from each document, checks it against other records while handling varying date formats and supplier name variations, and highlights issues like GSTIN mismatches and missing details.
+                  <span style={{ display: "block", marginTop: "8px" }}>
+                    Unlike manual spot-checking, automated checks cover every transaction—reducing errors and preventing supply chain issues before goods enter inventory.
+                  </span>
+                </>
+              )
             },
             {
-              q: "How does intelligent process automation (IPA) differ from traditional RPA or manual work?",
-              a: "Traditional RPA relies on brittle screen-scraping and static rules that break whenever document formats or software UIs change. Intelligent Process Automation (IPA) integrates advanced AI vision parsing and contextual decision engines that comprehend variable layouts, extract unstructured information with precision, normalize disparate data formats, and self-heal across unexpected edge cases. Normal records process automatically in seconds, while rare discrepancies route to human reviewers."
+              q: "What are the benefits of audit automation?",
+              a: (
+                <>
+                  Audit automation helps businesses reduce compliance risks and speed up operational work. It can:
+                  <ul style={{ margin: "8px 0", paddingLeft: "20px", listStyleType: "disc" }}>
+                    <li>Reduce manual data entry and check documents across every transaction.</li>
+                    <li>Verify more than 14 fields, including HSN codes, weight, and tax details.</li>
+                    <li>Complete checks in under 60 seconds per transaction, cutting manual document comparison time by up to 90%.</li>
+                    <li>Identify errors before they affect operations and reveal recurring root causes.</li>
+                  </ul>
+                </>
+              )
             },
             {
-              q: "How secure is enterprise operational data when using ScalePods automation tools?",
-              a: "ScalePods protects enterprise operational data using end-to-end encryption in transit and at rest, zero-retention private tenancies, and strict role-based access controls. Proprietary financial records, supplier contracts, and internal databases are never used to train public AI models. All automated steps, approvals, and exception overrides generate immutable, timestamped audit logs to maintain regulatory compliance."
+              q: "How secure is my data when using AI automation tools?",
+              a: "Data security is an important part of enterprise automation. AI automation tools can use encryption, role-based access controls, and isolated data processing environments to protect business information. ScalePods uses secure workflows and access controls to support the audit process and ensures proprietary records are never used to train public AI models."
             },
             {
-              q: "Can Operations Pod integrate with our existing ERP, WMS, CRM, and accounting systems?",
-              a: "Yes. Operations Pod is built to sit natively atop your existing technology stack without requiring you to rip and replace legacy software. It connects seamlessly via standard REST APIs, webhooks, and secure database connectors with major ERPs (SAP, Oracle, NetSuite, Microsoft Dynamics), logistics systems, WMS platforms, accounting systems (Tally, QuickBooks, Zoho Books), and CRMs."
+              q: "Can Operations Pod work for businesses outside steel and manufacturing?",
+              a: (
+                <>
+                  Yes. Operations Pod supports any business handling large volumes of logistics, procurement, and supply chain documents by comparing quantities, dates, and supplier details across industries including:
+                  <ul style={{ margin: "8px 0", paddingLeft: "20px", listStyleType: "disc" }}>
+                    <li>FMCG &amp; Retail distribution</li>
+                    <li>Logistics &amp; Supply Chain</li>
+                    <li>Pharmaceuticals &amp; Manufacturing</li>
+                  </ul>
+                </>
+              )
             },
             {
-              q: "How does exception routing and the approval audit trail work?",
-              a: "When the automated ingestion engine detects data anomalies—such as tax ID mismatches, line-item price variances exceeding predefined tolerances, or missing compliance certificates—the system automatically flags the record as an exception. It presents managers with a unified, dual-view comparison highlighting the discrepancy and enables one-click approval or rejection. Every decision is logged with an immutable timestamp and user identifier for complete accountability."
+              q: "How does the approval and audit trail system work?",
+              a: "The approval system gives decision-makers a central place to review audit results. For every checked transaction, users can view a summary alongside underlying records to understand discrepancies, then approve or reject with one click. Each decision is recorded with a timestamp and user details, creating a searchable history for complete accountability."
             }
           ].map((faq, idx) => {
             const isExpanded = expandedFaq === idx;
@@ -2580,11 +2581,11 @@ export default function OperationsWorkflowAutomationPage() {
                 <div
                   className="sp-faq-answer-wrapper"
                   style={{
-                    maxHeight: isExpanded ? "500px" : "0px",
+                    maxHeight: isExpanded ? "900px" : "0px",
                   }}
                 >
                   <div className="sp-faq-answer-content">
-                    <p style={{ margin: 0 }}>{faq.a}</p>
+                    <div style={{ margin: 0 }}>{faq.a}</div>
                   </div>
                 </div>
               </div>
@@ -2632,12 +2633,12 @@ export default function OperationsWorkflowAutomationPage() {
           </div>
 
           <h2 className="sp-final-cta-title">
-            Ready to Eliminate <br />
-            <span style={{ color: "var(--sp-accent)" }}>Operational Friction?</span>
+            Your Team Deserves <br />
+            <span style={{ color: "var(--sp-accent)" }}>a Faster Audit Loop</span>
           </h2>
 
           <p className="sp-final-cta-desc">
-            Schedule an operations architectural assessment today and see how custom automated business operations frameworks drive sustainable operational efficiency.
+            Operations Pod automates document matching and verification. Your team can spend less time on administrative checks and more time on work that supports business growth.
           </p>
 
           <motion.button 
@@ -2646,12 +2647,12 @@ export default function OperationsWorkflowAutomationPage() {
             transition={{ type: "spring", stiffness: 400, damping: 15 }}
             className="sp-final-cta-btn"
             onClick={() => {
-              setAuditModalTitle("Schedule Architectural Assessment");
+              setAuditModalTitle("Get a Free Operations Process Audit");
               setAuditModalSourceName("Operations Workflow Automation - Final CTA");
               setIsAuditModalOpen(true);
             }}
           >
-            <span>Schedule Architectural Assessment</span>
+            <span>Get a Free Operations Process Audit</span>
             <span style={{ fontSize: "14px", fontWeight: 700, marginLeft: "8px" }}>→</span>
           </motion.button>
 

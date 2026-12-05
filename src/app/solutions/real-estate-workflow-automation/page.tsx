@@ -25,6 +25,7 @@ import { submitLead } from "@/lib/leadService";
 import { useCountryDetection } from "@/lib/country";
 import { useTheme } from "@/components/providers/ThemeProvider";
 import { useMobile } from "@/lib/hooks";
+import Link from "next/link";
 import { BeamsBackground } from "@/components/ui/beams-background";
 import dynamic from "next/dynamic";
 
@@ -452,15 +453,15 @@ export default function RealEstateWorkflowAutomationPage() {
               <span style={{ color: "var(--sp-accent)" }}>AI Automation for Real Estate:</span>{" "}
               <br className="sp-hero-desk-br" />
               Convert Buyers Faster, Streamline Viewing Bookings, <br className="sp-hero-br" />
-              and Eliminate Pipeline Leakage.
+              and Reduce Lost Sales Opportunities.
             </h1>
 
             <div className="sp-hero-desc" style={{ marginBottom: isMobile ? "20px" : "24px", textAlign: "center", marginInline: "auto" }}>
               <p style={{ margin: 0 }}>
-                Modern property developers, brokerages, and agency leaders face an evolving sales environment. Traditional sales methods often result in slow inquiry response times, fragmented client data, and lost deals. Deploying practical <strong>AI for real estate</strong> solutions allows property teams to automate client discovery, accelerate site viewing schedules, and build a unified buyer engagement pipeline.
+                Property developers, brokerages, and real estate agencies face growing pressure to respond quickly to buyers. Slow replies, scattered client data, and missed follow-ups can lead to lost sales. <strong>AI for real estate</strong> helps property teams manage these challenges. It can find potential buyers, qualify inquiries, schedule property viewings, and keep sales information organized.
               </p>
               <p style={{ margin: "12px 0 0 0", opacity: 0.9 }}>
-                ScalePods provides specialized <strong>real estate AI tools</strong> and modular workflow pods that deploy in under 30 days. As a certified partner in the Claude Partner Network Services Track, ScalePods builds enterprise-grade <strong>AI for real estate marketing</strong>, automated sales engines, and real-time event lead capture systems that transform how real estate businesses handle buyer inquiries and scale transactions.
+                ScalePods builds practical <strong>real estate AI</strong> solutions for property businesses. Our AI-powered workflow pods help teams manage buyer inquiries, marketing activities, and event leads. They connect your sales processes and help your team focus on closing deals. Our modular solutions can be deployed in under 30 days.
               </p>
             </div>
             
@@ -477,8 +478,8 @@ export default function RealEstateWorkflowAutomationPage() {
               {[
                 "Autonomous Buyer Lead Sourcing",
                 "Instant WhatsApp AI Qualification",
-                "Multi-Channel Viewing Bookings",
-                "Real-Time CRM Auto-Sync"
+                "Multi-Channel Property Viewing Bookings",
+                "Real-Time CRM Updates"
               ].map((bullet, i) => (
                 <div key={i} style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                   <CheckCircle2 size={15} style={{ color: "var(--sp-accent)", flexShrink: 0 }} />
@@ -580,7 +581,7 @@ export default function RealEstateWorkflowAutomationPage() {
                       Book a Free Workflow Audit
                     </h2>
                     <p style={{ fontSize: "12px", color: "var(--color-text-muted)", marginTop: "4px" }}>
-                      Choose your pod below and we&apos;ll map your automation blueprint.
+                      Choose your pod below, and we&apos;ll help map your automation plan.
                     </p>
                   </div>
 
@@ -877,7 +878,7 @@ export default function RealEstateWorkflowAutomationPage() {
           <div className="sp-section-eyebrow">Industry Benchmark Metrics</div>
           <h2 className="sp-section-heading">Strategic Impact Across Every <span style={{ color: "var(--sp-accent)" }}>Real Estate Function</span></h2>
           <p className="sp-section-subheading">
-            Integrating AI and real estate technology turns manual agency operations into an automated, highly responsive revenue system. Combining <strong>real estate workflow automation</strong> with hands-on operational support enables agencies to eliminate response delays, qualify serious property buyers around the clock, and reduce administrative burdens on sales agents.
+            Using <strong>AI and real estate</strong> technology can help turn manual agency tasks into a more connected sales process. With <strong>real estate workflow automation</strong>, agencies can respond to inquiries faster, qualify buyers around the clock, and reduce routine work for sales teams.
           </p>
         </div>
 
@@ -889,7 +890,7 @@ export default function RealEstateWorkflowAutomationPage() {
             </div>
             <div className="sp-telemetry-stat">$4.5B</div>
             <div className="sp-telemetry-label">Market Growth</div>
-            <p className="sp-telemetry-desc">Projected annual investment in <strong>AI in real estate industry</strong> deployments globally.</p>
+            <p className="sp-telemetry-desc">Projected annual investment in AI in real estate industry deployments globally.</p>
           </div>
 
           {/* Card 2 */}
@@ -899,7 +900,7 @@ export default function RealEstateWorkflowAutomationPage() {
             </div>
             <div className="sp-telemetry-stat">76%</div>
             <div className="sp-telemetry-label">Industry Adoption</div>
-            <p className="sp-telemetry-desc">Leading firms using <strong>automation in real estate</strong> to manage client acquisition, buyer profiling, and sales systems.</p>
+            <p className="sp-telemetry-desc">Leading firms using automation in real estate for client acquisition, buyer profiling, and sales systems.</p>
           </div>
 
           {/* Card 3 */}
@@ -909,7 +910,7 @@ export default function RealEstateWorkflowAutomationPage() {
             </div>
             <div className="sp-telemetry-stat">4.8×</div>
             <div className="sp-telemetry-label">Lead Conversion</div>
-            <p className="sp-telemetry-desc">Higher conversion rates achieved using structured, multi-channel lead nurturing workflows.</p>
+            <p className="sp-telemetry-desc">Higher conversion rates achieved through structured, multi-channel lead nurturing workflows.</p>
           </div>
 
           {/* Card 4 */}
@@ -919,7 +920,7 @@ export default function RealEstateWorkflowAutomationPage() {
             </div>
             <div className="sp-telemetry-stat">65%</div>
             <div className="sp-telemetry-label">Sales Velocity</div>
-            <p className="sp-telemetry-desc">Faster deal turnaround using multi-channel automated outreach across WhatsApp, Email, and Phone.</p>
+            <p className="sp-telemetry-desc">Faster deal turnaround using automated outreach across WhatsApp, email, and phone.</p>
           </div>
         </div>
       </section>
@@ -928,9 +929,9 @@ export default function RealEstateWorkflowAutomationPage() {
       <section className="sp-section-wrapper border-t border-[var(--color-border-faint)]">
         <div className="sp-section-title-wrap">
           <div className="sp-section-eyebrow">Measurable Performance Framework</div>
-          <h2 className="sp-section-heading">Auditable Clarity Across <span style={{ color: "var(--sp-accent)" }}>Broker Pipelines & Property Expos</span></h2>
+          <h2 className="sp-section-heading">Clear Performance Tracking Across <span style={{ color: "var(--sp-accent)" }}>Broker Pipelines & Property Expos</span></h2>
           <p className="sp-section-subheading">
-            Deploying <strong>AI in real estate</strong> workflows provides operational clarity and auditable performance metrics across marketing campaigns, broker pipelines, and property exhibitions:
+            Using AI in real estate workflows helps businesses track performance across marketing campaigns, broker pipelines, and property exhibitions:
           </p>
         </div>
 
@@ -947,27 +948,27 @@ export default function RealEstateWorkflowAutomationPage() {
               <tr>
                 <td className="sp-table-metric">Sales Velocity</td>
                 <td className="sp-table-result">3× More Meetings</td>
-                <td>Automated multi-channel outreach and direct calendar scheduling using a tailored <strong>real estate sales crm</strong>.</td>
+                <td>Automated outreach and direct calendar scheduling using a tailored <strong>real estate sales CRM</strong>.</td>
               </tr>
               <tr>
                 <td className="sp-table-metric">Lead Quality</td>
                 <td className="sp-table-result">3× Higher Intent Leads</td>
-                <td>ICP prospect matching and sentiment-scored <strong>real estate lead generation</strong>.</td>
+                <td>Buyer profile matching and sentiment-scored <strong>real estate lead generation</strong>.</td>
               </tr>
               <tr>
                 <td className="sp-table-metric">Event Pipeline</td>
                 <td className="sp-table-result">50% Higher Conversion</td>
-                <td>Real-time on-site lead scoring and same-day property brochure delivery.</td>
+                <td>Real-time lead scoring and same-day property brochure delivery.</td>
               </tr>
               <tr>
                 <td className="sp-table-metric">Marketing Output</td>
                 <td className="sp-table-result">80% Less Manual Work</td>
-                <td>AI-assisted property content creation, campaign scheduling, and multi-platform repurposing.</td>
+                <td>AI-assisted property content, campaign scheduling, and multi-platform content reuse.</td>
               </tr>
               <tr>
                 <td className="sp-table-metric">Data Integrity</td>
                 <td className="sp-table-result">Near-100% CRM Accuracy</td>
-                <td>Real-time data synchronization across property portals, messaging platforms, and <strong>CRM tools for real estate</strong>.</td>
+                <td>Real-time data updates across property portals, messaging platforms, and <strong>CRM tools for real estate</strong>.</td>
               </tr>
             </tbody>
           </table>
@@ -984,9 +985,12 @@ export default function RealEstateWorkflowAutomationPage() {
       <section className="sp-section-wrapper border-t border-[var(--color-border-faint)]">
         <div className="sp-section-title-wrap">
           <div className="sp-section-eyebrow">Specialized Real Estate AI Pods</div>
-          <h2 className="sp-section-heading">Three Engines Built for <span style={{ color: "var(--sp-accent)" }}>Zero-Friction Growth</span></h2>
+          <h2 className="sp-section-heading">Three Engines Built for <span style={{ color: "var(--sp-accent)" }}>Smoother Growth</span></h2>
           <p className="sp-section-subheading">
-            ScalePods delivers modular, plug-and-play workflow engines tailored to the real estate sales cycle. Each pod operates as an autonomous <strong>real estate lead generation platform</strong> while connecting directly into your active CRM tech stack.
+            ScalePods provides modular workflow engines designed around the real estate sales cycle. Each pod works as an independent <strong>real estate lead generation platform</strong> while connecting with your existing CRM systems. Check how ScalePods created a real estate lead generation platform for{" "}
+            <Link href="/resources/case-studies/asquared-real-estate-sales-automation-dubai" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              ASquared Real Estate
+            </Link>.
           </p>
         </div>
 
@@ -1000,23 +1004,23 @@ export default function RealEstateWorkflowAutomationPage() {
               </div>
             </div>
             <h3 className="sp-pod-card-title">Real Estate Sales Pod</h3>
-            <div className="sp-pod-card-subtitle">Autonomous Lead Sourcing & Engagement</div>
+            <div className="sp-pod-card-subtitle">Autonomous Lead Sourcing and Engagement</div>
             <div className="sp-pod-card-list">
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Precision Lead Discovery:</strong> Target buyer profile matching and property buyer list extraction.</span>
+                <span><strong>Precision Lead Discovery:</strong> Match buyer profiles and extract property buyer lists.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Omnichannel Outreach:</strong> Automated touchpoints across LinkedIn, Email, and WhatsApp.</span>
+                <span><strong>Omnichannel Outreach:</strong> Automate contact across LinkedIn, email, and WhatsApp.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Intent-Driven Nurturing:</strong> Trigger automated viewing schedules and project datasheet delivery.</span>
+                <span><strong>Intent-Driven Nurturing:</strong> Schedule viewings and send project information based on buyer interest.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Sentiment-Based Scoring:</strong> Log buyer intent and timeline rankings directly into CRM.</span>
+                <span><strong>Sentiment-Based Scoring:</strong> Track buyer interest and timelines directly in your CRM.</span>
               </div>
             </div>
             <button onClick={handleDownloadClick} className="sp-feature-dl-btn">
@@ -1032,24 +1036,24 @@ export default function RealEstateWorkflowAutomationPage() {
                 Marketing Pod
               </div>
             </div>
-            <h3 className="sp-pod-card-title">Marketing Automation Pod</h3>
-            <div className="sp-pod-card-subtitle">Scale Your Digital Footprint on Autopilot</div>
+            <h3 className="sp-pod-card-title">Real Estate Marketing Automation Pod</h3>
+            <div className="sp-pod-card-subtitle">Grow Your Digital Reach with Less Manual Work</div>
             <div className="sp-pod-card-list">
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Full-Funnel Intelligence:</strong> Competitor analysis and local market keyword research.</span>
+                <span><strong>Full-Funnel Intelligence:</strong> Analyze competitors and research local market keywords.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>AI Content & Visuals:</strong> High-converting property listing copy, blogs, and ad creatives.</span>
+                <span><strong>AI Content and Visuals:</strong> Create property listings, blogs, and advertising creatives.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Maker-Checker Workflow:</strong> Review and approve drafted creatives with a single click.</span>
+                <span><strong>Maker-Checker Workflow:</strong> Review and approve content with a single click.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Performance Analytics:</strong> Connect Meta Ads, Google Ads, GA4, and Clarity for real-time ROI.</span>
+                <span><strong>Performance Analytics:</strong> Connect Meta Ads, Google Ads, GA4, and Clarity to track campaign performance.</span>
               </div>
             </div>
             <button onClick={handleDownloadClick} className="sp-feature-dl-btn">
@@ -1065,24 +1069,24 @@ export default function RealEstateWorkflowAutomationPage() {
                 Exhibition Pod
               </div>
             </div>
-            <h3 className="sp-pod-card-title">Exhibition & Event Pod</h3>
-            <div className="sp-pod-card-subtitle">Turn Expos into Pipeline Growth</div>
+            <h3 className="sp-pod-card-title">Exhibition and Event Pod</h3>
+            <div className="sp-pod-card-subtitle">Turn Property Events into Sales Opportunities</div>
             <div className="sp-pod-card-list">
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Attendee Intelligence:</strong> Pre-qualify visitors against investor and buyer directories.</span>
+                <span><strong>Attendee Intelligence:</strong> Compare visitor lists with investor and buyer profiles.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Smart Lead Capture:</strong> Digitize badges and business cards instantly with OCR scanning.</span>
+                <span><strong>Smart Lead Capture:</strong> Digitize badges and business cards using OCR scanning.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Automated Follow-Up Loops:</strong> Send thank-you WhatsApps and floor plans within hours.</span>
+                <span><strong>Automated Follow-Up:</strong> Send thank-you messages and floor plans within hours.</span>
               </div>
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
-                <span><strong>Interactive Event Dashboard:</strong> Monitor qualified leads and booked viewings from one interface.</span>
+                <span><strong>Interactive Event Dashboard:</strong> Track qualified leads and booked viewings from one place.</span>
               </div>
             </div>
             <button onClick={handleDownloadClick} className="sp-feature-dl-btn">
@@ -1101,12 +1105,12 @@ export default function RealEstateWorkflowAutomationPage() {
 
           <div className="flex flex-col">
             <div className="sp-section-eyebrow">Real Estate Sales Pod</div>
-            <h2 className="sp-section-heading">Autonomous Lead Sourcing & <span style={{ color: "var(--sp-accent)" }}>Engagement</span></h2>
+            <h2 className="sp-section-heading">Autonomous Lead Sourcing and <span style={{ color: "var(--sp-accent)" }}>Engagement</span></h2>
             <div style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-              Automate Prospect Sourcing. Your Team Focuses on Closing Deals.
+              Automate Prospect Sourcing. Let Your Team Focus on Closing Deals.
             </div>
             <p className="sp-section-subheading">
-              Allow your brokers to focus entirely on property viewings and contract negotiations. The Sales Pod automates <strong>lead generation and real estate</strong> activities, identifies prospective buyers, and manages early-stage conversations.
+              Your brokers should spend more time on property viewings and contract negotiations. The Sales Pod automates lead generation and early-stage sales activities. It identifies potential buyers and helps manage initial conversations.
             </p>
 
             <div className="sp-capability-block">
@@ -1114,7 +1118,7 @@ export default function RealEstateWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">01</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Precision Lead Discovery</span>
-                  <span className="sp-cap-desc">Define your target buyer profile and automatically extract property buyer lists across target geographic regions using <strong>real estate lead gen</strong> criteria.</span>
+                  <span className="sp-cap-desc">Define your ideal buyer profile and find property buyer lists across selected locations. Use specific <strong>real estate lead gen</strong> criteria to identify relevant prospects.</span>
                 </div>
               </div>
 
@@ -1122,7 +1126,7 @@ export default function RealEstateWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">02</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Omnichannel AI Outreach</span>
-                  <span className="sp-cap-desc">Engage active property buyers across LinkedIn, Email, and WhatsApp using <strong>AI for real estate leads</strong> aligned with your brand voice.</span>
+                  <span className="sp-cap-desc">Reach active property buyers through LinkedIn, email, and WhatsApp. Our <strong>AI for real estate leads</strong> workflows help keep messages relevant and aligned with your brand voice.</span>
                 </div>
               </div>
 
@@ -1130,7 +1134,7 @@ export default function RealEstateWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">03</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Intent-Driven Nurturing</span>
-                  <span className="sp-cap-desc">Answer buyer questions, deliver project datasheets, and schedule property viewings using automated <strong>real estate lead nurturing</strong> sequences.</span>
+                  <span className="sp-cap-desc">Answer buyer questions, share project information, and schedule property viewings. Automated follow-ups support <strong>real estate lead nurturing</strong> and help keep potential buyers engaged.</span>
                 </div>
               </div>
 
@@ -1138,7 +1142,7 @@ export default function RealEstateWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">04</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Sentiment-Based Lead Scoring</span>
-                  <span className="sp-cap-desc">Evaluate buyer sentiment, purchasing timelines, and budgets, syncing ranked contacts directly to your <strong>real estate lead crm</strong>.</span>
+                  <span className="sp-cap-desc">Assess buyer interest, budgets, and purchasing timelines. The system ranks contacts and updates your <strong>real estate lead CRM</strong> with relevant information.</span>
                 </div>
               </div>
             </div>
@@ -1153,7 +1157,7 @@ export default function RealEstateWorkflowAutomationPage() {
               color: "var(--color-text-bright)",
               lineHeight: 1.5
             }}>
-              <strong>Empowered Broker Teams:</strong> Equip your team with <strong>AI for real estate agents</strong> to handle routine inquiries and escalate high-intent buyers to senior brokers.
+              <strong>Support for Broker Teams:</strong> Give your team <strong>AI for real estate agents</strong> to manage routine inquiries and identify high-intent buyers. More complex inquiries can be passed to senior brokers.
             </div>
 
             <div className="mt-8">
@@ -1170,28 +1174,32 @@ export default function RealEstateWorkflowAutomationPage() {
         <div className="sp-deep-dive-row reversed">
           <div className="flex flex-col">
             <div className="sp-section-eyebrow">Real Estate Marketing Automation Pod</div>
-            <h2 className="sp-section-heading">Scale Your Digital Footprint <span style={{ color: "var(--sp-accent)" }}>on Autopilot</span></h2>
+            <h2 className="sp-section-heading">Grow Your Digital Reach with <span style={{ color: "var(--sp-accent)" }}>Less Manual Work</span></h2>
             <div style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-              Publish Campaigns on Autopilot from Strategy to Final Post
+              Publish Campaigns from Planning to Final Post
             </div>
             <p className="sp-section-subheading">
-              Scale your digital reach across organic search, social platforms, and paid ad channels without creation delays or high agency overhead using <strong>AI for real estate marketing</strong>.
+              Build your digital presence across search engines, social media, and paid advertising channels. Use <strong>AI for real estate marketing</strong> to reduce content delays and manual campaign work.
             </p>
 
             <div className="sp-capability-block">
               <div className="sp-cap-item">
                 <div className="sp-cap-num-box">01</div>
                 <div className="sp-cap-text">
-                  <span className="sp-cap-title">Full-Funnel Market Intelligence</span>
-                  <span className="sp-cap-desc">Deploy automated competitive analysis and local market keyword research strategies using specialized <strong>real estate marketing systems</strong>.</span>
+                  <span className="sp-cap-title">
+                    <Link href="/resources/blog/marketing-automation-complete-guide-2026" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      Full-Funnel Market Intelligence
+                    </Link>
+                  </span>
+                  <span className="sp-cap-desc">Review competitors and research local property markets. Use specialized <strong>real estate marketing systems</strong> to support campaign planning and identify relevant search terms.</span>
                 </div>
               </div>
 
               <div className="sp-cap-item">
                 <div className="sp-cap-num-box">02</div>
                 <div className="sp-cap-text">
-                  <span className="sp-cap-title">AI Content & Visual Generation</span>
-                  <span className="sp-cap-desc">Create high-quality property listing descriptions, blog posts, and visual ad creatives using the <strong>best AI for real estate</strong> frameworks.</span>
+                  <span className="sp-cap-title">AI Content and Visual Generation</span>
+                  <span className="sp-cap-desc">Create property descriptions, blog posts, and advertising visuals. Use the <strong>best AI for real estate</strong> tools and workflows to support content production.</span>
                 </div>
               </div>
 
@@ -1199,15 +1207,19 @@ export default function RealEstateWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">03</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Maker-Checker Approval Workflow</span>
-                  <span className="sp-cap-desc">Maintain complete quality control through a simple review portal where campaign managers approve drafted assets with one click.</span>
+                  <span className="sp-cap-desc">Maintain control over your campaigns with a simple review portal. Campaign managers can check and approve drafted content with one click.</span>
                 </div>
               </div>
 
               <div className="sp-cap-item">
                 <div className="sp-cap-num-box">04</div>
                 <div className="sp-cap-text">
-                  <span className="sp-cap-title">AI Performance Analytics</span>
-                  <span className="sp-cap-desc">Connect Meta Ads, Google Ads, GA4, and Clarity to monitor ad spend and conversion data using full-funnel <strong>marketing automation for real estate</strong>.</span>
+                  <span className="sp-cap-title">
+                    <Link href="/resources/blog/advertising-automation-ai-campaigns-budget-performance" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      AI Performance Analytics
+                    </Link>
+                  </span>
+                  <span className="sp-cap-desc">Connect Meta Ads, Google Ads, GA4, and Clarity. Track advertising spend and conversion data through full-funnel <strong>marketing automation for real estate</strong>.</span>
                 </div>
               </div>
             </div>
@@ -1233,21 +1245,21 @@ export default function RealEstateWorkflowAutomationPage() {
           </div>
 
           <div className="flex flex-col">
-            <div className="sp-section-eyebrow">Exhibition & Event Intelligence Pod</div>
-            <h2 className="sp-section-heading">Turn Expos into <span style={{ color: "var(--sp-accent)" }}>Pipeline Growth</span></h2>
+            <div className="sp-section-eyebrow">Exhibition and Event Intelligence Pod</div>
+            <h2 className="sp-section-heading">Turn Expos into <span style={{ color: "var(--sp-accent)" }}>Sales Opportunities</span></h2>
             <div style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
               Capture Every High-Intent Visitor Before They Leave Your Booth
             </div>
             <p className="sp-section-subheading">
-              Ensure every visitor at property expos, international launch events, and roadshows becomes a tracked sales opportunity.
+              Property expos, international launches, and roadshows can generate valuable sales opportunities. Make sure visitor details are captured, organized, and followed up.
             </p>
 
             <div className="sp-capability-block">
               <div className="sp-cap-item">
                 <div className="sp-cap-num-box">01</div>
                 <div className="sp-cap-text">
-                  <span className="sp-cap-title">Attendee Intelligence & Targeting</span>
-                  <span className="sp-cap-desc">Cross-reference registered event lists against developer and investor directories to pre-qualify prospective buyers before the event starts.</span>
+                  <span className="sp-cap-title">Attendee Intelligence and Targeting</span>
+                  <span className="sp-cap-desc">Compare registered visitor lists with developer and investor directories. Identify and qualify potential buyers before the event begins.</span>
                 </div>
               </div>
 
@@ -1255,7 +1267,7 @@ export default function RealEstateWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">02</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Smart Expo Lead Capture</span>
-                  <span className="sp-cap-desc">Digitize physical business cards and event badges instantly using OCR scanning connected directly to <strong>real estate crm lead management</strong> databases.</span>
+                  <span className="sp-cap-desc">Digitize business cards and event badges using OCR scanning. Send the captured details directly to your <strong>real estate CRM lead management</strong> database.</span>
                 </div>
               </div>
 
@@ -1263,7 +1275,7 @@ export default function RealEstateWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">03</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Automated Follow-Up Loops</span>
-                  <span className="sp-cap-desc">Send personalized thank-you messages, digital floor plans, and property datasheets via WhatsApp or Email within hours of contact using <strong>real estate lead follow-up</strong>.</span>
+                  <span className="sp-cap-desc">Send personalized thank-you messages, digital floor plans, and property information through WhatsApp or email. Use automated <strong>real estate lead follow-up</strong> to contact visitors within hours.</span>
                 </div>
               </div>
 
@@ -1271,7 +1283,7 @@ export default function RealEstateWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">04</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Interactive Event Dashboard</span>
-                  <span className="sp-cap-desc">Track total lead volume, qualified buyers, and booked viewings from a single interface.</span>
+                  <span className="sp-cap-desc">Track total leads, qualified buyers, and booked property viewings from one dashboard.</span>
                 </div>
               </div>
             </div>
@@ -1289,9 +1301,9 @@ export default function RealEstateWorkflowAutomationPage() {
       <section className="sp-section-wrapper border-t border-[var(--color-border-faint)]">
         <div className="sp-section-title-wrap">
           <div className="sp-section-eyebrow">Enterprise Architecture</div>
-          <h2 className="sp-section-heading">Sales Intelligence & <span style={{ color: "var(--sp-accent)" }}>Marketing OS Architecture</span></h2>
+          <h2 className="sp-section-heading">Sales Intelligence and <span style={{ color: "var(--sp-accent)" }}>Marketing OS Architecture</span></h2>
           <p className="sp-section-subheading">
-            Managing <strong>IT in real estate</strong> operations requires reliable connections between front-end marketing channels, sales reps, and backend property databases. ScalePods unifies these components into a secure <strong>real estate workflow automation software</strong> system.
+            Real estate businesses need reliable connections between marketing channels, sales teams, and property databases. ScalePods brings these systems together through secure <strong>real estate workflow automation software</strong>.
           </p>
         </div>
 
@@ -1302,7 +1314,7 @@ export default function RealEstateWorkflowAutomationPage() {
               Pipeline Performance Center
             </h4>
             <p className="sp-advantage-desc">
-              Monitor deal movement, buyer intent, and conversion velocity across all active developments in real time using your <strong>real estate sales pipeline</strong>.
+              Track deal progress, buyer interest, and conversion rates across active developments. Monitor your <strong>real estate sales pipeline</strong> in real time.
             </p>
           </div>
 
@@ -1312,7 +1324,7 @@ export default function RealEstateWorkflowAutomationPage() {
               Dynamic CRM Synchronization
             </h4>
             <p className="sp-advantage-desc">
-              Connects seamlessly with platforms like Salesforce, HubSpot, Zoho, Property Finder, and custom MLS architectures through secure <strong>real estate CRM workflow</strong> integrations.
+              Connect with platforms such as Salesforce, HubSpot, Zoho, and Property Finder. Custom MLS systems can also be connected through secure integrations, supporting your <strong>real estate CRM workflow</strong>.
             </p>
           </div>
 
@@ -1322,7 +1334,7 @@ export default function RealEstateWorkflowAutomationPage() {
               Automated Drip Campaigns
             </h4>
             <p className="sp-advantage-desc">
-              Keep long-term prospects engaged by serving relevant market reports, updated site images, and price adjustments via structured <strong>real estate workflow</strong> loops.
+              Keep potential buyers engaged with relevant market reports, updated property images, and price changes. Structured follow-ups help maintain communication with prospects.
             </p>
           </div>
 
@@ -1332,7 +1344,7 @@ export default function RealEstateWorkflowAutomationPage() {
               Agentic Automation Systems
             </h4>
             <p className="sp-advantage-desc">
-              Use <strong>real estate agent automation</strong> to handle multi-step tasks—from initial lead intake to viewing coordination—without manual data entry.
+              Use <strong>real estate agent automation</strong> to manage multi-step tasks. These can include initial lead capture, data entry, and property viewing coordination.
             </p>
           </div>
         </div>
@@ -1352,7 +1364,7 @@ export default function RealEstateWorkflowAutomationPage() {
               End-to-End Platform
             </h4>
             <p className="sp-advantage-desc">
-              Unify sales outreach, property listings, and event lead capture into a single system—eliminating fragmented software tools.
+              Bring sales outreach, property listings, and event lead capture into one connected system. Reduce the need to manage separate tools.
             </p>
           </div>
 
@@ -1362,7 +1374,7 @@ export default function RealEstateWorkflowAutomationPage() {
               Custom-Mapped Operations
             </h4>
             <p className="sp-advantage-desc">
-              Workflows match your exact agency processes, from initial site-visit bookings to buyer document verification.
+              We build workflows around your agency&apos;s processes. These can cover everything from initial site-visit bookings to buyer document verification.
             </p>
           </div>
 
@@ -1372,7 +1384,7 @@ export default function RealEstateWorkflowAutomationPage() {
               30-Day Go-Live
             </h4>
             <p className="sp-advantage-desc">
-              Systems deploy within weeks without interrupting ongoing broker operations.
+              Our systems can be deployed within weeks, without interrupting your ongoing broker operations.
             </p>
           </div>
 
@@ -1382,7 +1394,7 @@ export default function RealEstateWorkflowAutomationPage() {
               Human + AI Precision
             </h4>
             <p className="sp-advantage-desc">
-              Operations teams work alongside automated agents to verify buyer qualifications and coordinate viewing schedules.
+              Our operations teams work alongside automated agents. They help verify buyer qualifications and coordinate viewing schedules.
             </p>
           </div>
 
@@ -1392,7 +1404,7 @@ export default function RealEstateWorkflowAutomationPage() {
               Flexible Modular Pods
             </h4>
             <p className="sp-advantage-desc">
-              Scale individual pods as your project portfolio and sales teams expand.
+              Start with the pods your business needs. Add more as your property portfolio and sales teams grow.
             </p>
           </div>
         </div>
@@ -1452,23 +1464,23 @@ export default function RealEstateWorkflowAutomationPage() {
           {[
             {
               q: "What are the main AI use cases in real estate?",
-              a: "The top AI use cases in real estate include automated lead capture, 24/7 buyer qualification via WhatsApp, tailored property recommendation engines, site-visit bookings, ad campaign optimization, and booth lead processing during trade shows."
+              a: "Common AI use cases in real estate include automated lead capture, 24/7 buyer qualification through WhatsApp, property recommendations, site-visit bookings, and advertising campaign optimization. AI can also help capture and process leads during property exhibitions and trade shows."
             },
             {
-              q: "How does AI for real estate leads improve overall conversion rates?",
-              a: "By delivering responses in under 60 seconds, pre-qualifying buyer timelines and budgets, and routing serious prospects directly to brokers, real estate CRM and lead generation platforms prevent cold lead drop-off and increase viewing conversions."
+              q: "How does AI for real estate leads improve conversion rates?",
+              a: "AI can respond to inquiries in under 60 seconds, qualify buyer budgets and purchasing timelines, and route serious prospects to brokers. This helps real estate lead generation platforms reduce missed follow-ups and support more property viewing bookings."
             },
             {
-              q: "Can an AI chatbot real estate engine integrate with our current setup?",
-              a: "Yes. An AI real estate chatbot or conversational agent connects directly to your existing crm for real estate teams (such as Salesforce, HubSpot, Zoho, or Property Finder) using secure APIs and Model Context Protocol (MCP)."
+              q: "Can an AI chatbot for real estate connect with our current systems?",
+              a: "Yes. An AI chatbot real estate solution can connect with existing CRM platforms such as Salesforce, HubSpot, Zoho, and Property Finder. These connections use secure APIs and Model Context Protocol (MCP)."
             },
             {
               q: "How does real estate agent automation support sales brokers?",
-              a: "Automation handles repetitive administrative work—such as entering contact data, scheduling viewings, delivering brochures, and running follow-up real estate drip campaigns—allowing brokers to focus on closing deals."
+              a: "Automation can handle repetitive tasks such as entering contact details, scheduling viewings, sending brochures, and managing follow-ups. This gives brokers more time to focus on buyer conversations and closing deals."
             },
             {
-              q: "What role do AI tools for real estate play in real estate marketing?",
-              a: "They automate property copy generation, social content scheduling, ad budget optimization, and audience retargeting to maintain a consistent real estate marketing CRM acquisition pipeline."
+              q: "What role do AI tools for real estate play in property marketing?",
+              a: "AI tools can help create property descriptions, schedule social media content, optimize advertising budgets, and manage audience retargeting. These activities support a consistent real estate marketing CRM acquisition pipeline."
             }
           ].map((faq, idx) => {
             const isExpanded = expandedFaq === idx;
@@ -1515,7 +1527,7 @@ export default function RealEstateWorkflowAutomationPage() {
         <div className="sp-final-card">
           <h2 className="sp-section-heading">Schedule Your Free <span style={{ color: "var(--sp-accent)" }}>Real Estate Workflow Audit</span></h2>
           <p className="sp-section-subheading max-w-[760px] mx-auto text-center" style={{ textAlign: "center" }}>
-            Transform your agency's pipeline into a scalable, high-velocity growth engine. Book a 30-minute interactive workflow audit to receive a custom <strong>real estate and AI</strong> automation roadmap and projected operational returns.
+            Turn your agency&apos;s sales pipeline into a more organized and scalable growth system. Book a 30-minute workflow audit with ScalePods. We&apos;ll review your current processes and help create a custom <strong>real estate and AI</strong> automation roadmap with projected operational returns.
           </p>
 
           <div style={{
@@ -1529,7 +1541,7 @@ export default function RealEstateWorkflowAutomationPage() {
           }}>
             <span>Email Inquiries: <strong style={{ color: "var(--color-text-bright)" }}>info@scalepods.co</strong></span>
             <span>•</span>
-            <span>Global Implementation: Enterprise-ready solutions for developers, brokerages & property management firms worldwide.</span>
+            <span>Global Implementation: Enterprise-ready solutions for property developers, brokerages & property management firms worldwide.</span>
           </div>
 
           <div className="flex justify-center mt-8">

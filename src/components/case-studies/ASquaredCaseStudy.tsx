@@ -1239,7 +1239,11 @@ export default function ASquaredCaseStudy({ faqs }: ASquaredProps) {
                 The CRM Wasn&apos;t the Problem. The Process Was.
               </h3>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                Bitrix24 already contained the data. What was missing was an intelligent CRM and sales automation layer that could actually act on that data. ScalePods connected the CRM to automated outreach, AI qualification, sentiment analysis, lead recycling, and live executive reporting. The result was a{" "}
+                Bitrix24 already contained the data. What was missing was an intelligent CRM and{" "}
+                <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  sales workflow automation
+                </Link>{" "}
+                layer that could actually act on that data. ScalePods connected the CRM to automated outreach, AI qualification, sentiment analysis, lead recycling, and live executive reporting. The result was a{" "}
                 <Link href="/solutions/real-estate-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                   Real Estate Sales Automation system
                 </Link>{" "}

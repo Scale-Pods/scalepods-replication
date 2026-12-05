@@ -18,6 +18,7 @@ import { submitLead } from "@/lib/leadService";
 import { useCountryDetection } from "@/lib/country";
 import { useTheme } from "@/components/providers/ThemeProvider";
 import { useMobile } from "@/lib/hooks";
+import Link from "next/link";
 import { BeamsBackground } from "@/components/ui/beams-background";
 import dynamic from "next/dynamic";
 
@@ -419,24 +420,35 @@ const capabilitiesData = [
     chapter: "Chapter 01",
     eyebrow: "Talent Acquisition & Candidate Intake",
     title: "Talent Acquisition & Candidate Intake",
-    desc: "Capture and consolidate candidates from every channel into one centralized, clean pipeline. Modern enterprise solutions leverage AI HR capabilities to streamline talent intake, remove manual data entry, and unify applicant pools.",
+    desc: (
+      <>
+        Capture and organize candidates from different channels in one central pipeline. <strong>Automated candidate sourcing</strong> helps teams collect applications from job boards, referrals, and agencies.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          This supports <strong>automation in talent acquisition</strong> by reducing manual data entry and keeping applicant information organized.
+        </span>
+      </>
+    ),
     video: "/videos/hrpod/1.mp4",
     points: [
       {
         title: "Configure Hiring Campaigns",
-        body: "Launch campaigns instantly with automated timelines, stages, and recruiter assignments."
+        body: "Launch hiring campaigns with automated timelines, stages, and recruiter assignments."
       },
       {
         title: "Consolidate Candidate Intake",
-        body: "Capture applicants from job boards, referrals, and agencies into a single unified pipeline."
+        body: (
+          <>
+            Bring applicants from job boards, referrals, and agencies into one shared pipeline. This makes <strong>automated talent sourcing</strong> easier to manage.
+          </>
+        )
       },
       {
         title: "Centralize Applicant Data",
-        body: "Organize profiles, resumes, and source data automatically without manual entry."
+        body: "Organize candidate profiles, resumes, and source information without manual entry."
       },
       {
         title: "Eliminate Duplicate Profiles",
-        body: "Automatically merge duplicate entries to maintain a clean, actionable database."
+        body: "Identify and merge duplicate entries to maintain a clean candidate database."
       }
     ]
   },
@@ -444,24 +456,38 @@ const capabilitiesData = [
     chapter: "Chapter 02",
     eyebrow: "AI Resume Screening",
     title: "AI Resume Screening & Candidate Intelligence",
-    desc: "Transform manual resume reviews into intelligent shortlisting using automated resume screening. Combining advanced AI and HR intelligence allows teams to score, rank, and evaluate applicants against job requirements instantly.",
+    desc: (
+      <>
+        Turn manual resume reviews into structured candidate assessments with <strong>automated resume screening</strong>.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          Using <strong>AI and HR</strong> technology, the system reviews applicants against role requirements. It helps teams compare skills, experience, and role fit through clear scoring. Our <strong>automated candidate screening</strong> process helps recruiters identify suitable applicants and prepare stronger shortlists.
+        </span>
+      </>
+    ),
     video: "/videos/hrpod/2.mp4",
     points: [
       {
         title: "Analyze Resumes Automatically",
-        body: "Evaluate skills, experience, and role fit instantly using AI."
+        body: "Review skills, experience, and role fit against the job requirements."
       },
       {
         title: "Score & Rank Candidates",
-        body: "Rank applicants automatically based on your predefined hiring criteria."
+        body: "Rank applicants using your predefined hiring criteria."
       },
       {
         title: "Generate Intelligence Summaries",
-        body: "Build candidate profiles highlighting core strengths and risk factors before the first call."
+        body: "Create candidate profiles that highlight strengths and possible risks before the first call."
       },
       {
         title: "Prepare Interview Frameworks",
-        body: "Auto-generate role-specific interview questions for every evaluation stage."
+        body: (
+          <>
+            Generate role-specific interview questions for each stage of the hiring process. Check out our{" "}
+            <Link href="/resources/ebooks/ai-in-hr-executive-playbook" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              AI in HR executive ebook
+            </Link>.
+          </>
+        )
       }
     ]
   },
@@ -469,24 +495,31 @@ const capabilitiesData = [
     chapter: "Chapter 03",
     eyebrow: "Interview Scheduling",
     title: "Interview Management & Scheduling",
-    desc: "Remove scheduling friction completely with flexible automated interview scheduling. By utilizing a dedicated automated scheduling system, teams maintain real-time calendar synchronization and eliminate drop-offs.",
+    desc: (
+      <>
+        Reduce scheduling delays with <strong>automated interview scheduling</strong>. A connected <strong>automated scheduling system</strong> helps teams manage calendars and interview slots.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          The system supports <strong>automated calendar scheduling</strong> and helps recruiters <strong>automate interview scheduling</strong> without long email exchanges.
+        </span>
+      </>
+    ),
     video: "/videos/hrpod/3.mp4",
     points: [
       {
         title: "Manage Recruitment Pipelines",
-        body: "Track candidates across customizable stages without manual spreadsheets."
+        body: "Track candidates across hiring stages without manual spreadsheets."
       },
       {
         title: "Automate Interview Scheduling",
-        body: "Dispatch self-booking links based on real-time interviewer availability."
+        body: "Send self-booking links based on real-time interviewer availability."
       },
       {
         title: "Coordinate Stakeholders Automatically",
-        body: "Trigger calendar invites, reminders, and rescheduling automatically."
+        body: "Send calendar invites, reminders, and rescheduling updates automatically."
       },
       {
         title: "Reduce Candidate No-Shows",
-        body: "Deploy automated follow-up sequences to maximize interview attendance."
+        body: "Use automated follow-up messages to improve interview attendance."
       }
     ]
   },
@@ -494,24 +527,31 @@ const capabilitiesData = [
     chapter: "Chapter 04",
     eyebrow: "Evaluation & Approvals",
     title: "Evaluation & Hiring Workflow",
-    desc: "Drive objective, structured decisions using modern HR automation tools and automated process frameworks. Modern HR operations require a robust automated hiring system to route approvals, collect digital feedback, and advance candidates seamlessly.",
+    desc: (
+      <>
+        Make hiring decisions more structured with <strong>recruitment workflow automation</strong>. Modern HR teams need clear processes for collecting feedback, routing approvals, and moving candidates between stages.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          Our <strong>automated hiring system</strong> helps teams manage these steps through defined workflows. It supports <strong>HR recruitment automation</strong> while keeping recruiters and hiring managers involved in final decisions.
+        </span>
+      </>
+    ),
     video: "/videos/hrpod/4.mp4",
     points: [
       {
         title: "Streamline Multi-Round Interviews",
-        body: "Manage complex stages with standardized criteria and approval workflows."
+        body: "Manage interview stages with standard criteria and approval workflows."
       },
       {
         title: "Collect Digital Feedback",
-        body: "Capture scorecards and recommendations through structured digital forms."
+        body: "Collect scorecards and recommendations through structured digital forms."
       },
       {
         title: "Route Approvals Seamlessly",
-        body: "Route approvals through custom hierarchies for complete accountability."
+        body: "Send approvals through custom review levels to support accountability."
       },
       {
         title: "Automate Hiring Decisions",
-        body: "Advance or reject candidates automatically based on aggregated feedback and scores."
+        body: "Move candidates forward or reject applications based on collected feedback and scores."
       }
     ]
   },
@@ -519,24 +559,31 @@ const capabilitiesData = [
     chapter: "Chapter 05",
     eyebrow: "Offers & Onboarding",
     title: "Offer Management & Onboarding",
-    desc: "Secure top talent faster by leveraging recruitment process automation to handle offer creation, digital acceptances, and onboarding compliance.",
+    desc: (
+      <>
+        Use <strong>recruitment process automation</strong> to manage offer creation, digital acceptance, and onboarding tasks.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          Our <strong>HR onboarding automation</strong> helps teams start the onboarding process as soon as an offer is accepted. It also supports <strong>automated onboarding workflows</strong> for document collection and compliance tasks.
+        </span>
+      </>
+    ),
     video: "/videos/hrpod/5.mp4",
     points: [
       {
         title: "Generate Personalized Offers",
-        body: "Auto-draft customized offer letters based on approved compensation."
+        body: "Create offer letters using approved compensation and role details."
       },
       {
         title: "Track Digital Acceptances",
-        body: "Dispatch offers electronically and track digital signatures in real time."
+        body: "Send offers electronically and track digital signatures in real time."
       },
       {
         title: "Automate Follow-Up Sequences",
-        body: "Trigger intelligent reminders for pending signatures to prevent candidate drop-off."
+        body: "Send reminders for pending signatures and incomplete tasks."
       },
       {
         title: "Initiate Seamless Onboarding",
-        body: "Launch document collection and compliance workflows the moment an offer is signed."
+        body: "Start document collection and compliance workflows when an offer is signed."
       }
     ]
   },
@@ -544,24 +591,31 @@ const capabilitiesData = [
     chapter: "Chapter 06",
     eyebrow: "HR Analytics",
     title: "HR Operations Dashboard & Analytics",
-    desc: "Monitor recruitment performance, velocity, and pipeline bottlenecks through dynamic HR automation solutions designed for modern HR teams.",
+    desc: (
+      <>
+        Track recruitment performance, hiring speed, and pipeline delays through one dashboard.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          Our <strong>HR operations automation</strong> capabilities help teams monitor hiring activity and make decisions using current data. They also support <strong>automation in HR operations</strong> by reducing manual reporting.
+        </span>
+      </>
+    ),
     video: "/videos/hrpod/6.mp4",
     points: [
       {
         title: "Track Pipeline Visibility",
-        body: "Monitor candidate volumes, open roles, and recruiter workloads instantly."
+        body: "Monitor candidate volumes, open roles, and recruiter workloads."
       },
       {
         title: "Analyze Hiring Performance",
-        body: "Measure time-to-hire, source effectiveness, and conversion rates automatically."
+        body: "Measure time-to-hire, source performance, and conversion rates."
       },
       {
         title: "Generate Executive Reports",
-        body: "Extract actionable trend analyses to keep leadership informed on progress."
+        body: "Create reports that help leadership understand hiring progress."
       },
       {
         title: "Optimize Workforce Planning",
-        body: "Identify bottlenecks and forecast hiring needs using hard data, not guesswork."
+        body: "Identify process delays and forecast hiring needs using data."
       }
     ]
   },
@@ -569,24 +623,31 @@ const capabilitiesData = [
     chapter: "Chapter 07",
     eyebrow: "AI Assistant",
     title: "AI HR Assistant",
-    desc: "Access recruitment intelligence instantly through natural language conversations powered by your real-time hiring data.",
+    desc: (
+      <>
+        Get recruitment insights through natural language conversations with your hiring data.
+        <span style={{ display: "block", marginTop: "10px" }}>
+          The assistant brings together <strong>HR and AI</strong> to help teams understand recruitment activity and find useful information faster. It also supports <strong>AI in HR recruitment</strong> by helping recruiters review candidate information and identify process delays.
+        </span>
+      </>
+    ),
     video: "/videos/hrpod/7.mp4",
     points: [
       {
         title: "Query Operations Naturally",
-        body: "Ask questions about pipelines and outcomes using simple, everyday language."
+        body: "Ask questions about hiring pipelines and results in everyday language."
       },
       {
         title: "Discover Candidates Instantly",
-        body: "Surface top fits from your database without complex search strings."
+        body: "Find suitable candidates in your database without complex search terms."
       },
       {
         title: "Receive Strategic Intelligence",
-        body: "Get proactive recommendations on candidate selection and pipeline optimization."
+        body: "Get recommendations about candidate selection and pipeline performance."
       },
       {
         title: "Investigate Bottlenecks Faster",
-        body: "Uncover trends and process delays without manually digging through ATS data."
+        body: "Find trends and process delays without manually reviewing ATS data."
       }
     ]
   }
@@ -1688,7 +1749,13 @@ export default function HRWorkflowAutomationPage() {
             {/* Subtext */}
             <div className="sp-hero-desc" style={{ textAlign: "center", marginBottom: isMobile ? "24px" : "32px", marginInline: "auto" }}>
               <p style={{ margin: 0 }}>
-                Build your elite team with modern HR workflow automation. ScalePods automates the entire talent lifecycle through next-generation recruitment automation and intelligent workflows. Our specialized solutions handle candidate sourcing, evaluation, and HR onboarding automation 24/7, ensuring top 1% talent velocity without operational friction.
+                Build a stronger team with modern <strong>HR workflow automation</strong>. ScalePods helps businesses manage the full talent lifecycle through <strong>recruitment automation</strong> and intelligent workflows. Check what 10 tasks can be automated with{" "}
+                <Link href="/resources/blog/hr-operations-automation-10-repetitive-tasks" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  HR Automation today
+                </Link>.
+              </p>
+              <p style={{ margin: "12px 0 0 0" }}>
+                Our HR Pod supports candidate sourcing, screening, evaluation, interview scheduling, and onboarding. It helps HR teams reduce manual work and move suitable candidates through the hiring process faster. With <strong>HR automation</strong>, your team can spend less time on admin and more time finding and supporting the right people.
               </p>
             </div>
 
@@ -1827,7 +1894,7 @@ export default function HRWorkflowAutomationPage() {
                       Configure Your HR Pod
                     </h2>
                     <p style={{ fontSize: "12px", color: "var(--color-text-muted)", marginTop: "4px" }}>
-                      Provide details below to build your strategy.
+                      Provide a few details to build your HR automation strategy.
                     </p>
                   </div>
 
@@ -2202,7 +2269,7 @@ export default function HRWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto", marginBottom: "0" }}>
-            Turn your HR department into a predictable talent acquisition and workforce planning engine. Automate everything from candidate sourcing and screening to onboarding and hiring analytics while building high-performing teams at scale.
+            Turn your HR department into a predictable talent acquisition and workforce planning engine. ScalePods helps teams manage candidate sourcing, screening, onboarding, and hiring analytics. Our <strong>HR automation tools</strong> support <strong>HR process automation</strong> and help reduce repetitive work across the hiring lifecycle. Our HR Pod uses <strong>AI HR</strong> capabilities to support faster candidate reviews and more structured hiring decisions, while keeping people involved in important decisions to <strong>automate hiring process</strong> tasks.
           </p>
         </div>
 
@@ -2309,7 +2376,10 @@ export default function HRWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            From talent acquisition and automated resume screening to flexible interview scheduling and seamless onboarding — our HR automation tools streamline the entire hiring lifecycle.
+            From talent acquisition and resume screening to interview scheduling and onboarding, our <strong>HR automation solutions</strong> support every stage of the hiring process. Learn how ScalePods automated resume screening for{" "}
+            <Link href="/resources/case-studies/zv-steels-recruitment-automation-tool" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              ZV Steels
+            </Link>.
           </p>
         </div>
 
@@ -2388,7 +2458,7 @@ export default function HRWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            HR Pod combines candidate screening, AI scoring, and interview scheduling to help teams secure top talent without administrative overhead.
+            HR Pod combines candidate screening, AI scoring, and interview scheduling. It helps teams secure talent without adding more administrative work.
           </p>
         </div>
 
@@ -2415,7 +2485,7 @@ export default function HRWorkflowAutomationPage() {
             <div className="sp-stat-num">10×</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>Volume Capacity</strong>
-              Multiply candidate screening capability without expanding your HR staff.
+              Increase candidate screening capacity without expanding your HR team.
             </div>
           </motion.div>
 
@@ -2427,7 +2497,7 @@ export default function HRWorkflowAutomationPage() {
             <div className="sp-stat-num">80%</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>Coordination Reduction</strong>
-              Eliminate calendar coordination threads, double-booking, and candidate no-shows.
+              Reduce calendar coordination, double-booking, and candidate follow-ups.
             </div>
           </motion.div>
 
@@ -2439,7 +2509,7 @@ export default function HRWorkflowAutomationPage() {
             <div className="sp-stat-num">100%</div>
             <div className="sp-stat-desc">
               <strong style={{ color: "var(--color-text-bright)", display: "block", marginBottom: "4px" }}>Objective Shortlisting</strong>
-              Consistent assessment rules apply to all resumes for complete equity.
+              Apply consistent assessment rules to resumes to support fair evaluation.
             </div>
           </motion.div>
 
@@ -2469,7 +2539,7 @@ export default function HRWorkflowAutomationPage() {
           <div className="sp-why-use-grid">
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Objective Screenings</h4>
-              <p className="sp-why-use-item-desc">Every candidate is scored strictly on talent and skill parameters.</p>
+              <p className="sp-why-use-item-desc">Every candidate is assessed against defined skills and role requirements.</p>
             </div>
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Zero Tool-Switching</h4>
@@ -2477,11 +2547,11 @@ export default function HRWorkflowAutomationPage() {
             </div>
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">No-Chase Schedules</h4>
-              <p className="sp-why-use-item-desc">HR Pod routes verified applicants directly to the interviewer's calendar.</p>
+              <p className="sp-why-use-item-desc">HR Pod sends verified applicants directly to the interviewer&apos;s calendar.</p>
             </div>
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Data-Backed Offers</h4>
-              <p className="sp-why-use-item-desc">Generate offer contracts dynamically based on verified round performance.</p>
+              <p className="sp-why-use-item-desc">Create offer contracts using verified interview performance and approved details.</p>
             </div>
           </div>
 
@@ -2536,7 +2606,7 @@ export default function HRWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ fontSize: "13px", lineHeight: "1.4", margin: "0 auto", color: "var(--color-text-muted)", maxWidth: "600px" }}>
-            Integrate HR Automation in your workflow to drive exponential results.
+            Bring <strong>automation in HR processes</strong> into your hiring workflow to reduce repetitive tasks and improve visibility.
           </p>
         </div>
 
@@ -2554,11 +2624,11 @@ export default function HRWorkflowAutomationPage() {
 
           {/* LEFT CARDS */}
           {[
-            "AI automatically configures complete hiring campaigns ready for immediate launch.",
-            "System automatically extracts metrics from intake files and screens profiles instantly.",
-            "System automatically aggregates weighted scoring into a prioritized candidate shortlist.",
-            "System automatically dispatches self-scheduling links the moment a candidate is approved.",
-            "Campaign data automatically feeds a unified dashboard to optimize future hiring."
+            "AI configures hiring campaigns with the details needed to launch.",
+            "The system extracts information from candidate files and screens profiles.",
+            "It combines candidate scores to create a prioritized shortlist.",
+            "It sends self-scheduling links when a candidate is approved.",
+            "Campaign data flows into one dashboard to help improve future hiring."
           ].map((text, idx) => (
             <motion.div 
               key={`left-${idx}`}
@@ -2578,11 +2648,11 @@ export default function HRWorkflowAutomationPage() {
 
           {/* RIGHT CARDS */}
           {[
-            "Teams manually build criteria and chase stakeholder approvals before screening begins.",
-            "Teams manually review resumes and conduct unstructured, bias-prone phone screens.",
-            "Teams manually track subjective feedback scattered across emails and spreadsheets.",
-            "Teams manage endless back-and-forth emails to align recruiter and candidate calendars.",
-            "Performance metrics require manual data synthesis from siloed ATS platforms."
+            "Teams create hiring criteria and chase approvals before screening begins.",
+            "Recruiters review resumes manually and conduct unstructured phone screens.",
+            "Teams track feedback across emails and spreadsheets.",
+            "Recruiters manage repeated emails to match interviewer and candidate calendars.",
+            "Hiring reports require manual data collection from separate ATS platforms."
           ].map((text, idx) => (
             <div 
               key={`right-${idx}`}
@@ -2598,7 +2668,7 @@ export default function HRWorkflowAutomationPage() {
         {/* BOTTOM STATEMENT & CTA */}
         <div className="sp-comp-bottom-bar">
           <p style={{ fontSize: "15px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0, textAlign: "left", lineHeight: "1.4" }}>
-            Your team is great at hiring. <span style={{ color: "var(--color-text-muted)", fontWeight: 400 }}>HR Pod makes sure they spend their time on people, not paperwork.</span>
+            Your team is great at hiring. <span style={{ color: "var(--color-text-muted)", fontWeight: 400 }}>HR Pod helps them spend more time with people and less time on paperwork.</span>
           </p>
           <motion.button 
             whileHover={{ y: -2, scale: 1.02 }}
@@ -2645,7 +2715,7 @@ export default function HRWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-final-cta-desc">
-            Book a free workflow audit today and transform your talent acquisition with modern HR automation architecture.
+            Book a free workflow audit and explore how modern HR automation can improve your talent acquisition process. Whether you want to <strong>automate HR tasks</strong>, improve candidate screening, or build an <strong>automated HR system</strong>, ScalePods can help map the right workflows for your team.
           </p>
 
           <motion.button 
@@ -2744,23 +2814,101 @@ export default function HRWorkflowAutomationPage() {
           {[
             {
               q: "What is HR hiring automation?",
-              a: "HR hiring automation is the integration of AI-powered workflows to manage and streamline repetitive recruitment tasks. This includes automating candidate intake, scanning resume fit, scoring experience semantically, scheduling calls automatically based on interviewer calendars, and sending follow-up prompts."
+              a: (
+                <>
+                  HR hiring automation uses AI-powered workflows to manage repetitive recruitment tasks. It can automate candidate intake, resume reviews, candidate scoring, interview scheduling, and follow-up messages.
+                  <span style={{ display: "block", marginTop: "8px" }}>
+                    This type of <strong>hiring automation</strong> helps recruiters spend less time on administration and more time assessing candidates.
+                  </span>
+                </>
+              )
             },
             {
               q: "What are the benefits of HR automation?",
-              a: "HR automation significantly reduces recruiter administrative overhead, improves time-to-hire velocity, minimizes calendar scheduling conflicts, establishes consistent objective evaluation parameters, and ensures high-potential candidates do not fall through the cracks."
+              a: (
+                <>
+                  <strong>HR automation</strong> can reduce administrative work, improve time-to-hire, and minimize calendar conflicts. It also helps teams apply consistent evaluation criteria and keep suitable candidates moving through the hiring process.
+                </>
+              )
             },
             {
               q: "How do you measure the ROI of HR automation?",
-              a: "ROI is measured by tracking key recruitment metrics: decrease in hours spent on manual email scheduling and follow-ups, speed increase from application received to booked interview, reduction in candidate drop-off rates, and saving recruiter/hiring manager hours."
+              a: (
+                <>
+                  You can measure ROI by tracking the time spent on manual scheduling and follow-ups, the time between application and interview, candidate drop-off rates, and recruiter working hours.
+                  <span style={{ display: "block", marginTop: "8px" }}>
+                    These measures help show where <strong>automated HR solutions</strong> are improving the hiring process.
+                  </span>
+                </>
+              )
             },
             {
               q: "How does AI automated screening work?",
-              a: "Our AI systems evaluate candidate resumes against predefined role scorecards. HR Pod does not make black-box hiring decisions; it acts as a smart copilot that filters profiles based on skills and criteria, scoring them to build a structured candidate intelligence summary."
+              a: (
+                <>
+                  Our AI systems assess candidate resumes against predefined role scorecards. The <strong>automated resume screening system</strong> acts as a support tool for recruiters. It scores profiles against skills and criteria and creates structured candidate summaries. It does not make black-box hiring decisions.
+                </>
+              )
             },
             {
               q: "How quickly can AI automation be set up for a new role?",
-              a: "HR Pod campaigns can be configured in a few minutes. Recruiter and manager availability defaults can be mapped instantly, allowing talent acquisitions teams to launch candidate campaigns, sync their ATS data, and begin screening profiles immediately."
+              a: "HR Pod campaigns can be configured in a few minutes. Recruiter and manager availability can be mapped, allowing teams to launch campaigns, connect ATS data, and begin screening."
+            },
+            {
+              q: "How do AI and automation work together in HR?",
+              a: (
+                <>
+                  <strong>AI and automation in HR</strong> can support tasks such as candidate screening, interview scheduling, and employee support. The aim is to reduce repetitive work while keeping people involved in sensitive decisions.
+                </>
+              )
+            },
+            {
+              q: "What is the role of AI in HR systems?",
+              a: (
+                <>
+                  <strong>HR in AI</strong> involves using AI capabilities within HR processes and systems. These can help teams review candidate information, identify patterns, and access recruitment insights.
+                </>
+              )
+            },
+            {
+              q: "Can HR teams automate job interviews?",
+              a: (
+                <>
+                  Teams can use an <strong>automated interview system</strong> to manage interview invitations, calendar availability, and reminders. Some parts of <strong>automated job interviews</strong> can be supported by structured screening and interview workflows.
+                </>
+              )
+            },
+            {
+              q: "Can AI help with job screening?",
+              a: (
+                <>
+                  Yes. <strong>Automated job screening</strong> can compare candidate profiles against role requirements. Recruiters can use the results to identify applicants for further review.
+                </>
+              )
+            },
+            {
+              q: "What is the difference between HR automation and workforce management?",
+              a: (
+                <>
+                  HR automation focuses on repetitive HR tasks, such as recruitment, onboarding, and approvals. <strong>Automated workforce management</strong> focuses on organizing workforce activity and related processes.
+                </>
+              )
+            },
+            {
+              q: "What are automation tools for recruitment?",
+              a: (
+                <>
+                  <strong>Recruitment automation tools</strong> help manage tasks such as candidate sourcing, resume screening, interview scheduling, and follow-ups. <strong>Automation tools for recruitment</strong> can connect these steps into one workflow.
+                </>
+              )
+            },
+            {
+              q: "Which companies provide HR automation solutions?",
+              a: (
+                <>
+                  When comparing <strong>HR automation companies</strong>, look at their ability to understand your hiring process, connect existing systems, and support your team after deployment. The right <strong>HR automation solutions</strong> should fit your workflows rather than force your team to change everything.
+                </>
+              )
             }
           ].map((faq, idx) => {
             const isExpanded = expandedFaq === idx;
@@ -2805,8 +2953,8 @@ export default function HRWorkflowAutomationPage() {
 
         {/* Bottom Decompression Conversion */}
         <div className="sp-faq-bottom-cta">
-          <h4 className="sp-faq-bottom-title">Still unsure if this fits your team?</h4>
-          <p className="sp-faq-bottom-sub">One call is enough to know.</p>
+          <h4 className="sp-faq-bottom-title">Still Unsure If This Fits Your Team?</h4>
+          <p className="sp-faq-bottom-sub">One call is enough to understand what your team needs.</p>
           <motion.button
             whileHover={{ y: -2, scale: 1.02 }}
             whileTap={{ scale: 0.98 }}

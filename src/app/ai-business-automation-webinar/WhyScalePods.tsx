@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { AISystemIllustration } from "./AISystemIllustration";
@@ -285,7 +286,10 @@ export function WhyScalePods({ onReserveSeat }: WhyScalePodsProps) {
           </h2>
 
           <p className="wb-why-mission">
-            ScalePods&apos; mission is to design and deploy practical AI solutions that simplify
+            <Link href="/about" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "4px" }}>
+              ScalePods&apos; mission
+            </Link>{" "}
+            is to design and deploy practical AI solutions that simplify
             operations, increase productivity and help businesses grow without adding complexity.
           </p>
         </motion.header>

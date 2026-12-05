@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { 
@@ -88,7 +89,15 @@ export default function AIEmployeesEbookPage() {
       domain: "Sales Automation & Pipeline Velocity",
       icon: TrendingUp,
       accent: "#38bdf8",
-      description: "Explore how sales automation can support prospect research, lead generation, personalized outreach, lead qualification, CRM updates, follow-up reminders, and pipeline reporting. By connecting these steps through sales workflow automation, teams can reduce manual administration and spend more time building relationships with qualified prospects."
+      description: (
+        <>
+          Explore how{" "}
+          <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+            sales automation
+          </Link>{" "}
+          can support prospect research, lead generation, personalized outreach, lead qualification, CRM updates, follow-up reminders, and pipeline reporting. By connecting these steps through sales workflow automation, teams can reduce manual administration and spend more time building relationships with qualified prospects.
+        </>
+      )
     },
     {
       id: "maya",
@@ -97,7 +106,15 @@ export default function AIEmployeesEbookPage() {
       domain: "Marketing Automation & Content Cycles",
       icon: Megaphone,
       accent: "#a78bfa",
-      description: "See how marketing automation can bring research, content planning, creative development, publishing, campaign monitoring, and reporting into a connected workflow. Intelligent workflow automation helps teams coordinate repeatable campaign tasks and maintain visibility into what is running and what needs attention."
+      description: (
+        <>
+          See how{" "}
+          <Link href="/solutions/marketing-workflow-automation" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+            marketing automation
+          </Link>{" "}
+          can bring research, content planning, creative development, publishing, campaign monitoring, and reporting into a connected workflow. Intelligent workflow automation helps teams coordinate repeatable campaign tasks and maintain visibility into what is running and what needs attention.
+        </>
+      )
     },
     {
       id: "harper",
@@ -106,7 +123,15 @@ export default function AIEmployeesEbookPage() {
       domain: "HR Workflow Automation & Recruitment",
       icon: Users,
       accent: "#34d399",
-      description: "Discover how AI-supported HR workflows can assist with resume screening, candidate shortlisting, interview scheduling, candidate communication, and onboarding coordination. With the right review steps, recruitment workflows can become more consistent while HR professionals stay responsible for hiring decisions and candidate experience."
+      description: (
+        <>
+          Discover how{" "}
+          <Link href="/solutions/hr-workflow-automation" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+            AI-supported HR automation
+          </Link>{" "}
+          can assist with resume screening, candidate shortlisting, interview scheduling, candidate communication, and onboarding coordination. With the right review steps, recruitment workflows can become more consistent while HR professionals stay responsible for hiring decisions and candidate experience.
+        </>
+      )
     },
     {
       id: "orion",

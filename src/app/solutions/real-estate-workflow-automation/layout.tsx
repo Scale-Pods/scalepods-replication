@@ -103,23 +103,23 @@ export default function RealEstateLayout({
             "name": "What are the main AI use cases in real estate?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The top AI use cases in real estate include automated lead capture, 24/7 buyer qualification via WhatsApp, tailored property recommendation engines, site-visit bookings, ad campaign optimization, and booth lead processing during trade shows."
+              "text": "Common AI use cases in real estate include automated lead capture, 24/7 buyer qualification through WhatsApp, property recommendations, site-visit bookings, and advertising campaign optimization. AI can also help capture and process leads during property exhibitions and trade shows."
             }
           },
           {
             "@type": "Question",
-            "name": "How does AI for real estate leads improve overall conversion rates?",
+            "name": "How does AI for real estate leads improve conversion rates?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "By delivering responses in under 60 seconds, pre-qualifying buyer timelines and budgets, and routing serious prospects directly to brokers, real estate CRM and lead generation platforms prevent cold lead drop-off and increase viewing conversions."
+              "text": "AI can respond to inquiries in under 60 seconds, qualify buyer budgets and purchasing timelines, and route serious prospects to brokers. This helps real estate lead generation platforms reduce missed follow-ups and support more property viewing bookings."
             }
           },
           {
             "@type": "Question",
-            "name": "Can an AI chatbot real estate engine integrate with our current setup?",
+            "name": "Can an AI chatbot for real estate connect with our current systems?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. An AI real estate chatbot or conversational agent connects directly to your existing crm for real estate teams (such as Salesforce, HubSpot, Zoho, or Property Finder) using secure APIs and Model Context Protocol (MCP)."
+              "text": "Yes. An AI chatbot real estate solution can connect with existing CRM platforms such as Salesforce, HubSpot, Zoho, and Property Finder. These connections use secure APIs and Model Context Protocol (MCP)."
             }
           },
           {
@@ -127,15 +127,15 @@ export default function RealEstateLayout({
             "name": "How does real estate agent automation support sales brokers?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Automation handles repetitive administrative work—such as entering contact data, scheduling viewings, delivering brochures, and running follow-up real estate drip campaigns—allowing brokers to focus on closing deals."
+              "text": "Automation can handle repetitive tasks such as entering contact details, scheduling viewings, sending brochures, and managing follow-ups. This gives brokers more time to focus on buyer conversations and closing deals."
             }
           },
           {
             "@type": "Question",
-            "name": "What role do AI tools for real estate play in real estate marketing?",
+            "name": "What role do AI tools for real estate play in property marketing?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "They automate property copy generation, social content scheduling, ad budget optimization, and audience retargeting to maintain a consistent real estate marketing CRM acquisition pipeline."
+              "text": "AI tools can help create property descriptions, schedule social media content, optimize advertising budgets, and manage audience retargeting. These activities support a consistent real estate marketing CRM acquisition pipeline."
             }
           }
         ]

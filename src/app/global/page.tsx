@@ -11,6 +11,7 @@ import { useCountryDetection } from "@/lib/country";
 
 import DownloadModal from "@/components/ui/DownloadModal";
 import { useMobile } from "@/lib/hooks";
+import Link from "next/link";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { useTheme } from "@/components/providers/ThemeProvider";
@@ -438,7 +439,27 @@ export default function GlobalPage() {
               for Growing Businesses.
             </h3>
             <p className="hero-desc">
-              Automated Workflows That Accelerate Sales, Hiring &amp; Operations
+              Automated Workflows That{" "}
+              <Link
+                href="/solutions/sales-workflow-automation"
+                style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "4px" }}
+              >
+                Accelerate Sales
+              </Link>
+              ,{" "}
+              <Link
+                href="/solutions/hr-workflow-automation"
+                style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "4px" }}
+              >
+                Hiring
+              </Link>{" "}
+              &amp;{" "}
+              <Link
+                href="/solutions/operations-workflow-automation"
+                style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "4px" }}
+              >
+                Operations
+              </Link>
             </p>
 
             {/* Bullet list */}

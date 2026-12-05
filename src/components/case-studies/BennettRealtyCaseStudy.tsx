@@ -28,28 +28,28 @@ interface BennettRealtyProps {
 
 const defaultFaqs = [
   {
-    q: "What is Bennett Realty Growth OS?",
-    a: "Bennett Realty Growth OS is a custom brokerage automation platform engineered by ScalePods for Gregory Bennett. It connects lead capture, instant conversational qualification, calendar scheduling, contract transaction management, agent recruiting, and 24/7 procedural support into a single automated system."
+    q: "1. What is Bennett Realty Growth OS?",
+    a: "ScalePods built a custom automation system for Gregory Bennett that links client query capture and qualification, meeting bookings, property deal management, agent hiring, and AI-based agent support in one place."
   },
   {
-    q: "How does the system handle leads arriving outside of business hours?",
-    a: "The Growth OS captures inquiries instantly across web forms, Facebook, Instagram, and SMS. An automated conversational workflow engages prospects within two minutes, answers initial questions, qualifies buyer or seller readiness, and books an appointment directly into an agent's calendar."
+    q: "2. How does the system manage queries outside office hours?",
+    a: "The system collects client inquiries from websites, Facebook, Instagram, and SMS, then sends automated chat and text replies around the clock so Bennett Realty responds quickly even when no agents are free."
   },
   {
-    q: "Does Bennett Realty Growth OS replace real estate agents?",
-    a: "No. The system is designed around a human-in-the-loop philosophy. It eliminates the 8–10 hours of repetitive administrative tasks—such as CRM logging, deadline tracking, and routine reminder messages—so agents can focus on showings, client negotiations, and building relationships."
+    q: "3. Does Bennett Realty Growth OS replace real estate agents?",
+    a: "No. The system helps agents by cutting down manual admin work—saving roughly 8–10 hours per deal—while human agents continue managing client relationships, property deals, and negotiations."
   },
   {
-    q: "How does automated transaction management prevent missed deadlines?",
-    a: "Once a purchase contract is signed, the Growth OS initiates a structured milestone checklist. It automatically tracks inspection contingency dates, appraisal deadlines, and financing milestones, sending proactive notifications to buyers, sellers, agents, and lenders before delays compound."
+    q: "4. How does automated property deal management reduce missed deadlines?",
+    a: "The system tracks critical milestones in every property deal—including inspections, appraisals, loan approvals, and document signing dates—sending proactive alerts to all parties and flagging issues that need action."
   },
   {
-    q: "What is the agent coaching assistant?",
-    a: "The agent coaching assistant is an AI-powered knowledge system trained on brokerage guidelines, state real estate compliance rules, and standard operating procedures. It resolves up to 60% of routine procedural questions immediately, freeing up 5–7 hours of leadership time each week."
+    q: "5. What is the AI-based agent coach?",
+    a: "The AI-based coach gives agents 24/7 answers on real estate workflows, contracts, and compliance rules—resolving roughly 60% of routine inquiries without interrupting senior staff."
   },
   {
-    q: "How does the system streamline agent recruiting?",
-    a: "The Growth OS automates prospective agent outreach, candidate intake questionnaires, initial screening, and interview calendar bookings, compressing the typical agent onboarding timeline from three weeks to under 10 days."
+    q: "6. How does the system improve agent hiring?",
+    a: "The system checks candidates, sends onboarding forms, and automates interview bookings—compressing agent hiring and onboarding timelines from roughly 3 weeks to under 10 days."
   }
 ];
 
@@ -125,7 +125,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
           letterSpacing: "-0.02em",
           textAlign: "left"
         }}>
-          How a Real Estate Brokerage Can Scale Without Adding More Admin Work
+          How Bennett Realty Expanded While Reducing Administration
         </h1>
 
         {/* Executive Summary Intro */}
@@ -139,13 +139,16 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
           lineHeight: 1.65
         }}>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Growing a real estate brokerage means managing vastly more than new inquiries. Every prospective buyer or seller needs immediate follow-up. Every signed contract initiates a complex sequence of inspection contingency dates, appraisal deadlines, and lender milestones. Simultaneously, scaling a brokerage requires recruiting, onboarding, and providing on-demand guidance to agents.
+            Growing a real estate company involves far more than generating new inquiries. Clients expect fast replies, property deals require tracking key inspection, appraisal, and closing steps, and expanding teams need consistent hiring and training support.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            ScalePods engineered <strong>Bennett Realty Growth OS</strong> for Gregory Bennett—connecting multi-channel lead capture, sub-2-minute conversational replies, automated transaction coordination, and 24/7 agent coaching into a unified workflow engine. The system guides the entire brokerage journey without adding administrative payroll overhead.
+            <Link href="/" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              ScalePods
+            </Link>{" "}
+            built <strong>Bennett Realty Growth OS</strong> for Gregory Bennett to connect client query resolution, meeting bookings, property deal tracking, agent hiring, and 24/7 AI coaching into one system—delivering sub-2-minute lead responses, 35% higher bookings, and 8–10 hours saved per deal with ~90% fewer missed deadlines.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            The outcome: response times dropped from 4 hours to under 2 minutes, appointment booking rates increased by 35%, and the team saved 8–10 administrative hours on every real estate deal while virtually eliminating missed contract deadlines.
+            <strong>Real estate workflow automation</strong> helps firms scale transactions and serve clients faster without adding unnecessary administrative headcount.
           </p>
         </div>
 
@@ -413,7 +416,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              The Challenge: Manual Follow-Ups and Coordination Friction Limited Scale
+              Challenge: Admin Work Was Slowing Business Growth
             </h2>
             <p style={{
               fontSize: "16px",
@@ -424,7 +427,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Lead generation was only one part of the equation. Gregory Bennett&apos;s brokerage faced an expanding pipeline of inquiries, contracts, and onboarding agents, but manual procedures created bottlenecks across every operational stage.
+              As Bennett Realty received more client inquiries and managed higher property deal volume, manual coordination created four core challenges across the brokerage.
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -444,10 +447,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    1. Leads were waiting long for a response
+                    1. Slow Query Resolution
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Prospective clients reach out in the evenings, on weekends, or when agents are busy conducting home showings. When responses were delayed, warm leads lost interest or moved on to competing brokerages. Relying on manual outreach made it impossible to give every inbound message immediate attention.
+                    Prospective buyers and sellers reach out outside office hours or while agents are at viewings. Without a fast, consistent <strong>real estate lead generation system</strong> that responds and follows up automatically, delayed replies risk losing prospects to faster competitors.
                   </p>
                 </div>
               </div>
@@ -461,10 +464,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               }}>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    2. Agents spent peak hours on repetitive busywork
+                    2. Agents Spent Too Much Time on Admin
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Agents generate revenue through conversations, showings, and building client relationships. Instead, a large portion of their day was swallowed by copying contact details between forms, updating CRM tasks, sending reminder texts, and chasing cold leads, creating more administrative work than the team could handle.
+                    Entering client details, updating records, sending reminders, and tracking follow-ups pulled agents away from closing deals. A <strong>CRM for real estate</strong> teams combined with automated <strong>real estate lead management</strong> removes repetitive data work and frees agents for high-value conversations.
                   </p>
                 </div>
                 <div style={{ width: "100%", height: "180px", borderRadius: "16px", overflow: "hidden" }}>
@@ -492,10 +495,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    3. Managing transactions had moving parts & missed deadlines
+                    3. Property Deal Management Was Hard
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Signing a contract is just the beginning. Inspection contingency dates, appraisal windows, loan approvals, and title documents all need tight coordination. When managed manually, a single missed document or notification slowed down deals and triggered stressful last-minute delays.
+                    Property deals involve inspections, appraisals, loan approvals, and document signing. Managed manually, late or missed updates slow down closings. Automated workflows link updates, documents, and milestones across every deal stage.
                   </p>
                 </div>
               </div>
@@ -509,10 +512,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               }}>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    4. Hiring and supporting agents bottlenecked leadership
+                    4. Hiring and Agent Support Added More Admin
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Recruiting new agents involved manual outreach, screening questionnaires, and interview scheduling that dragged onboarding over three weeks. Furthermore, agents frequently needed guidance on rules and contract clauses; sending every question to leadership blocked senior staff from strategic growth.
+                    Manual candidate reviews and interview booking stretched hiring to roughly three weeks, while routine agent questions about contracts and legal rules overloaded senior staff. <strong>AI for real estate agents</strong> helps answer common queries and cut leadership admin.
                   </p>
                 </div>
                 <div style={{ width: "100%", height: "180px", borderRadius: "16px", overflow: "hidden" }}>
@@ -551,7 +554,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              ScalePods engineered Bennett Realty Growth OS—a custom brokerage platform that unites lead capture, instant conversational qualification, transaction milestone tracking, and 24/7 agent procedural support into a single automated engine. Rather than replacing agents, the system automates repetitive coordination so the team can focus on client relationships and closing deals.
+              ScalePods built Bennett Realty Growth OS to link client queries, bookings, property deals, agent hiring, and agent support inside connected business processes—a practical model of <strong>automation in real estate</strong> and <strong>real estate AI</strong>.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -567,10 +570,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    1. One connected growth system
+                    1. Integrated Business Functions
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Bennett Realty Growth OS brings lead management, appointment scheduling, transaction tracking, agent recruitment, and daily support into one workflow. By treating each activity as a defined job, leads, documents, and tasks move through stages with complete visibility.
+                    Brings client query capture, qualification, meeting bookings, property deal tracking, agent hiring, and support into one workflow—delivering structured <strong>real estate CRM lead management</strong> without switching tools.
                   </p>
                 </div>
               </div>
@@ -587,10 +590,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    2. Sub-2-minute conversational replies
+                    2. Faster Query Resolution
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    The system catches incoming inquiries across web forms, Facebook, Instagram, and SMS, immediately replying through chat or text outside regular business hours. It qualifies buyer or seller readiness and books calendar appointments while prospect intent is highest.
+                    Collects inquiries from websites, Facebook, Instagram, and SMS, qualifying buyers and sellers outside office hours and routing ready leads to online calendars—powering responsive <strong>real estate lead generation</strong>, <strong>real estate lead nurturing</strong>, and <strong>AI for real estate leads</strong>.
                   </p>
                 </div>
               </div>
@@ -607,10 +610,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    3. Automated transaction steps &amp; proactive deadline tracking
+                    3. Automated Property Deal Management
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Automated messages keep buyers, sellers, lenders, and title agents informed about inspection contingencies, appraisal reports, and document signatures. The system proactively checks for potential bottlenecks, helping the team resolve issues days before deadlines.
+                    Coordinates buyers, sellers, lenders, and title agents while monitoring inspections, appraisals, loan approvals, document signing, and closing tasks—with <strong>real estate workflow automation software</strong> alerts preventing manual deadline misses.
                   </p>
                 </div>
               </div>
@@ -627,10 +630,14 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    4. 24/7 AI agent procedural &amp; compliance assistant
+                    4. 24/7 AI-Based Agent Support
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Agents receive instant, accurate answers about contract clauses, brokerage procedures, and state compliance rules without escalating every question to managers. This preserves 5–7 hours of weekly leadership time for high-level coaching and business growth.
+                    An AI-based agent coach (a{" "}
+                    <Link href="/resources/blog/ai-employees-digital-workforce-guide" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      24/7 AI agent procedural &amp; compliance assistant
+                    </Link>
+                    ) provides instant answers on brokerage processes, contracts, and rules so <strong>AI for real estate agents</strong> cuts leadership interruptions and makes vital workflow guidance accessible anytime.
                   </p>
                 </div>
               </div>
@@ -667,15 +674,15 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
             {/* 9 Workflow Step Pills Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
               {[
-                { step: "01", title: "Capture", desc: "Ingests messages instantly from web portals, landing pages, Meta ads, and SMS." },
-                { step: "02", title: "Respond", desc: "Sub-2-minute automated chat and SMS outreach to engage leads while interest is peak." },
-                { step: "03", title: "Qualify", desc: "Interactive screening assesses buyer/seller timeframe, budget, and pre-approval." },
-                { step: "04", title: "Book", desc: "Qualified prospects book calls or showings directly into agent calendars." },
-                { step: "05", title: "Nurture", desc: "Automated, value-driven email and SMS cadences keep cold or future leads warm." },
-                { step: "06", title: "Coordinate", desc: "Tracks inspection windows, appraisal contingencies, and closing documents across all parties." },
-                { step: "07", title: "Support", desc: "24/7 AI coaching assistant resolves agent procedural, contract, and compliance questions." },
-                { step: "08", title: "Recruit", desc: "Automates candidate screening, intake questionnaires, and interview calendar bookings." },
-                { step: "09", title: "Improve Consistency", desc: "Repurposes media assets into multi-channel marketing while real-time dashboards track velocity." }
+                { step: "01", title: "Generate", desc: "Collects client queries across websites, landing pages, Meta ads, and SMS inside one real estate lead generation system." },
+                { step: "02", title: "Resolve", desc: "Uses chat and SMS automation to reply within 2 minutes while client interest is highest." },
+                { step: "03", title: "Assess", desc: "Qualifies buying/selling intent, budget, property type, and mortgage pre-approval for organized real estate lead management." },
+                { step: "04", title: "Arrange", desc: "Enables qualified prospects to book consultations and property viewings via an integrated calendar." },
+                { step: "05", title: "Engage", desc: "Runs automated email and text real estate lead nurturing so early-stage prospects never go cold." },
+                { step: "06", title: "Manage", desc: "Tracks inspection dates, appraisals, and closing documents while notifying stakeholders automatically." },
+                { step: "07", title: "Coach", desc: "Provides 24/7 AI-based guidance on real estate workflows, contracts, and compliance rules." },
+                { step: "08", title: "Recruit", desc: "Screens agent candidates, sends onboarding forms, and books interviews to accelerate hiring." },
+                { step: "09", title: "Ensure Uniformity", desc: "Repurposes media across channels while live dashboards give managers clear visibility into operations." }
               ].map((item) => (
                 <div 
                   key={item.step} 
@@ -904,7 +911,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Growing a real estate company depends on more than collecting leads. Companies need cohesive transaction plans, instant agent support, and a repeatable way to hire. ScalePods addresses these requirements as a connected system, not isolated tasks:
+              Real estate firms need to manage more than client queries and bookings—they also must track property deals, train agents, and keep client updates clear. ScalePods builds <strong>real estate automation</strong> that connects lead management, client updates, property deals, and agent workflows:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -915,10 +922,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                    Automation designed around the brokerage lifecycle
+                    Real Estate-Specific Automation
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    ScalePods architected the Growth OS around the practical realities of real estate transactions—from multi-channel lead ingestion to deadline alerts and contract handoffs.
+                    Bennett Realty Growth OS was built around the daily needs of a real estate brokerage—uniting key tasks instead of forcing agents to switch across separate <strong>real estate lead generation platforms</strong>.
                   </p>
                 </div>
               </div>
@@ -930,10 +937,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                    Human-in-the-loop empowerment
+                    Human Element
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Automation is most effective when it empowers agents rather than replacing them. Human agents remain central for negotiations, relationship-building, and critical deal decisions.
+                    Automation supports real estate agents rather than replacing them—handling routine admin so agents have more time to negotiate deals, guide clients, and grow the business.
                   </p>
                 </div>
               </div>
@@ -941,14 +948,14 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               {/* Pillar 3 */}
               <div className="why-scalepods-card">
                 <div className="why-scalepods-icon-wrapper">
-                  <ShieldCheck style={{ width: "22px", height: "22px" }} />
+                  <ShieldCheck style={{ width: "22px", height: 22 }} />
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                    Proactive milestone &amp; compliance tracking
+                    Active Monitoring
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Background monitoring and automated check-ins make critical contingency dates visible to all parties, spotting bottlenecks days before they can jeopardize a closing.
+                    Because property deals have strict milestone dates and documents, background monitoring flags upcoming deadlines automatically so staff never have to manually hunt for updates.
                   </p>
                 </div>
               </div>
@@ -960,10 +967,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                    Connected system vs. fragmented software
+                    Integrated Functionality
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Instead of forcing staff to juggle separate spreadsheets, CRMs, and email tools, ScalePods delivers a unified operating system that synchronizes data across every department.
+                    Instead of splitting details across disconnected spreadsheets and CRMs, ScalePods connects leads, client updates, and property deals in one unified platform for stronger <strong>CRM tools for real estate</strong> and <strong>real estate CRM lead management</strong>.
                   </p>
                 </div>
               </div>
@@ -1009,7 +1016,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               letterSpacing: "0.08em"
             }}>
               <Sparkles style={{ width: "16px", height: "16px" }} />
-              Ready to Create a Growing Real Estate Workflow?
+              Are You Keen to Improve Your Real Estate Business Processes?
             </div>
             <h3 style={{
               fontSize: "clamp(24px, 3vw, 36px)",
@@ -1019,7 +1026,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               maxWidth: "680px",
               margin: 0
             }}>
-              Scale Your Brokerage Without Adding More Admin Work
+              Grow Your Real Estate Business Without Adding Admin
             </h3>
             <p style={{
               fontSize: "15.5px",
@@ -1030,11 +1037,11 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              If your brokerage is acquiring clients but struggling with follow-ups, paperwork, or recruiting new agents, the solution isn&apos;t another disconnected tool. Learn how ScalePods can build a tailored, connected workflow engine for your team.
+              Growth does not have to mean more manual busywork. From <strong>real estate lead generation</strong> and <strong>real estate lead follow-up</strong> to property deal tracking and <strong>real estate agent automation</strong>, ScalePods builds custom workflow engines around how your brokerage operates.
             </p>
             <div style={{ marginTop: "12px" }}>
               <Link
-                href="/#contact"
+                href="/contact"
                 className="blog-back-btn"
                 style={{
                   background: "var(--color-blue-mid)",

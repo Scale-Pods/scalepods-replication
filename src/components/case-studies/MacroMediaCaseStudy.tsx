@@ -31,28 +31,36 @@ interface MacroMediaProps {
 
 const defaultFaqs = [
   {
-    q: "What was the core problem with Macro Media's original monthly close tracker?",
-    a: "The original tracker was a single HTML file that saved data exclusively in browser localStorage. Because there was no shared database, when one team member updated a task, other members in Los Angeles or the Philippines could not see the updates, forcing them to exchange files manually."
+    q: "1. What was the key issue with MACRO's old finance file?",
+    a: "Information was stored locally on each user's computer inside a single HTML file. When one team member updated a task, teammates could not see the changes automatically and had to manually share updated files—wasting time and risking outdated versions."
   },
   {
-    q: "What is Macro Studio?",
-    a: "Macro Studio is a custom multi-user web application engineered by ScalePods for Macro Media's finance and accounting team. It centralizes operational reference guides, charts, workflows, and a live monthly close tracker with real-time updates and role-based security."
+    q: "2. What is Macro Studio?",
+    a: "Macro Studio is an online, multi-user web application built by ScalePods specifically for MACRO's finance and accounting team. It brings an operational work guide and a live monthly close tracker together so staff can define process owners, set deadlines, and monitor progress."
   },
   {
-    q: "How does Macro Studio handle data synchronization across global teams?",
-    a: "Macro Studio connects to a centralized cloud database. Whenever a team member in Los Angeles or the Philippines updates task statuses, ownership, or deadlines, changes sync across all active users in under two seconds."
+    q: "3. How does Macro Studio enable multi-location team coordination?",
+    a: "Macro Studio connects to a shared cloud database. Whenever an authorized team member updates task progress, other active users in Los Angeles or the Philippines see the update in under two seconds."
   },
   {
-    q: "How does the application protect sensitive financial information?",
-    a: "The platform integrates Clerk authentication, restricting access strictly to verified corporate emails. It enforces Role-Based Access Control (RBAC) with granular Edit and View permissions."
+    q: "4. How does Macro Studio ensure data security?",
+    a: "It uses Clerk authentication and Role-Based Access Control (RBAC). Only users with authorized company email addresses can sign in, with separate Edit and View roles governing who can modify vs. review records."
   },
   {
-    q: "How did task ownership improve after implementing Macro Studio?",
-    a: "In the original setup, task ownership and due dates were only partially tracked. With Macro Studio, 100% of approximately 90 monthly close tasks have explicit owners, deadlines, and status indicators."
+    q: "5. How was process ownership enhanced following Macro Studio's implementation?",
+    a: "Around 90 monthly MACRO finance processes now have explicit owners, due dates, and completion timestamps. Managers can review progress in real time through a maker-checker workflow without chasing status updates."
   },
   {
-    q: "What was the phased approach to automation used by ScalePods?",
-    a: "ScalePods prioritized getting the core application right first: centralized database storage, authentication, user roles, and task tracking. Once the daily workflow was stable, automated reminder and approval sequences were scheduled for subsequent rollout."
+    q: "6. What was ScalePods' methodology for enhancing MACRO's finance function?",
+    a: "ScalePods took a staged approach: first building the Macro Studio application, shared cloud database, verified login roles, and sub-2-second real-time tracking, creating a dependable foundation for subsequent automated approval and alert workflows."
+  },
+  {
+    q: "7. How did ScalePods assist MACRO?",
+    a: "ScalePods transformed MACRO's individual HTML finance file into Macro Studio—a secure multi-user web application that strengthened access control, clarified 100% task ownership, and cut coordination time by roughly 30%."
+  },
+  {
+    q: "8. Can workflow automation support multi-location finance functions?",
+    a: "Yes. A shared web platform allows distributed teams across time zones to work from identical processes, owners, and deadlines with instant updates—removing manual file transfers."
   }
 ];
 
@@ -128,7 +136,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
           letterSpacing: "-0.02em",
           textAlign: "left"
         }}>
-          How MACRO Rebuilt Its Finance Workflow &amp; Slashed Close Coordination by 30%
+          How MACRO Improved Finance Processes and Reduced Coordination Time by 30%
         </h1>
 
         {/* Executive Summary Intro */}
@@ -142,16 +150,13 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
           lineHeight: 1.65
         }}>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Macro Media&apos;s accounting and finance team needed a better way to manage its monthly close process. The tracker and operational reference guide lived in a single HTML file, making it hard for people to work with the same information across locations.
+            Effective finance teams need to organize, coordinate, and communicate clearly so everyone knows what must be done. Previously, MACRO Media coordinated accounting procedures using a single HTML file built for individual use—forcing teams in Los Angeles and the Philippines to exchange updated files manually.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            To address these challenges, ScalePods transformed the original prototype into <strong>Macro Studio</strong>, a hosted, multi-user web application where authorized team members can access operational reference guides, update tasks, and track close deadlines in one shared location.
-          </p>
-          <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            By replacing client-side browser storage with a centralized cloud database, introducing Clerk authentication with role-based access, and establishing complete task ownership for ~90 monthly close items, Macro Media eliminated manual file sharing between Los Angeles and the Philippines, achieving sub-2-second sync times and cutting coordination time by 30%.
+            ScalePods transformed that isolated file into <strong>Macro Studio</strong>, a collaborative online application consolidating finance coordination, accounting procedures, task owners and deadlines, a shared cloud database, verified login, and real-time updates in one place.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            The outcome: turning an isolated desktop prototype into an enterprise-grade financial close management engine built for collaborative scale.
+            This demonstrates <strong>workflow automation</strong> in practice: six concurrent users collaborating with sub-2-second updates, ~90 monthly tasks with clear owners and deadlines, zero data loss, and ~30% less coordination time.
           </p>
         </div>
 
@@ -308,10 +313,10 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               letterSpacing: "0.05em",
               marginBottom: "8px"
             }}>
-              About MACRO &amp; Macro Studio
+              About MACRO Media &amp; Macro Studio
             </h4>
             <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-              MACRO is a multi-platform media and entertainment company based in Los Angeles, representing voices of color across theatrical film, television, and digital media. ScalePods partnered with MACRO&apos;s finance leadership to engineer Macro Studio, centralizing its accounting operations, operational reference guides, and monthly financial close cycles into a single unified web platform.
+              MACRO is a Los Angeles-based media and entertainment company spanning film, television, and digital content. ScalePods partnered with MACRO&apos;s finance leaders to build Macro Studio—showing how <strong>business process automation tools</strong> help multi-location teams coordinate procedures, deadlines, reviews, and close tracking in one secure application.
             </p>
           </div>
 
@@ -456,7 +461,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Managing an accurate, audit-compliant monthly financial close requires strict coordination across accounts receivable, accounts payable, payroll, journal entries, and reconciliation schedules. Before ScalePods, Macro Media depended on a single-user HTML prototype with browser localStorage, creating critical data silos, security vulnerabilities, and cross-border coordination delays.
+              MACRO&apos;s finance team handles payments, bills, payroll, and accounting reviews—all requiring clear task owners and deadlines. Relying on a single local HTML file created three operational challenges across locations:
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -476,10 +481,10 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    The Tracker Worked for One Person. The Team Needed More.
+                    1. The Previous Finance File Was Built for Individual Use Only
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Macro Media&apos;s monthly close tracker started as a single HTML file. It worked as an early prototype, but it was not built as a centralized system. Data was saved exclusively in browser localStorage, meaning there was no shared database. If someone marked a task complete, others could not see it, forcing the team to exchange files manually.
+                    Data lived locally in browser storage, so updates made by one user were invisible to teammates unless files were manually exchanged. Using shared <strong>automation tools for business</strong> keeps critical process records consistent in one centralized location.
                   </p>
                 </div>
               </div>
@@ -500,10 +505,10 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Sensitive Information Required More Protection &amp; Ownership
+                    2. Finance Data Required Stronger Security &amp; Ownership
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Financial close data is strictly confidential, yet the original file lacked a login system. Furthermore, monthly close involves dozens of moving parts requiring designated owners, deadlines, and a maker-checker verification framework. The prototype only partially tracked ownership, making it hard to see who was responsible for what.
+                    The legacy file lacked user authentication, edit vs. review permissions, and consistent owner/deadline tracking. <strong>Intelligent automation tools</strong> help teams manage recurring close steps while keeping access and responsibilities clearly defined.
                   </p>
                 </div>
               </div>
@@ -524,10 +529,10 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Updates Needed for Teams in Different Locations
+                    3. Multi-Location Teams Needed Real-Time Updates
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Macro Media&apos;s finance operations span onshore staff in Los Angeles and offshore teams in the Philippines. Passing files back and forth across different time zones delayed an already time-sensitive financial close cycle. The team needed operations automation to make live task statuses instantly accessible to everyone with authorized access.
+                    With finance teams split between Los Angeles and the Philippines across time zones, waiting for manual file transfers delayed dependent close tasks. MACRO needed a shared cloud web app where every authorized staff member sees updates immediately.
                   </p>
                 </div>
               </div>
@@ -559,11 +564,11 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              ScalePods rebuilt the fragile client-side HTML prototype into <strong>Macro Studio</strong>, a hosted multi-user web application applying{" "}
+              ScalePods converted MACRO&apos;s standalone HTML finance file into <strong>Macro Studio</strong>—incorporating our{" "}
               <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
-                operations workflow automation
+                Operations Workflow Automation
               </Link>{" "}
-              and modern web architecture to give Macro Media a reliable, synchronized financial operating environment.
+              architecture and a shared cloud database so teams can <strong>automate business operations</strong> with full visibility.
             </p>
 
             {/* Solution Block 1 */}
@@ -577,7 +582,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     Turning the Prototype Into Macro Studio
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    ScalePods rebuilt the original HTML file as Macro Studio, a hosted multi-user web application engineered specifically for Macro Media&apos;s accounting and finance team. The platform integrates two essential components into one interface: an operational reference guide containing organizational charts, accounting policies, and workflows, alongside an interactive monthly close tracker for tasks, statuses, and deadlines.
+                    Macro Studio unified two core workflows inside one secure portal: a centralized <strong>Work Guide</strong> containing MACRO&apos;s chart data and accounting procedures, paired with a live <strong>Monthly Close Tracker</strong> where process owners, statuses, and deadlines are coordinated without file handoffs.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -608,7 +613,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     A Shared Database Replaced Exchanging Files
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    The decisive technical upgrade was migrating from browser-based localStorage to a centralized, cloud-hosted relational database. Now, every authorized team member logs into a single source of truth. Task updates, status changes, and completion timestamps synchronize across all active users in under two seconds, completely eliminating manual file exchanges between Los Angeles and Manila.
+                    Replacing local browser storage with a shared cloud database ensures that every authorized user sees edits in less than 2 seconds—eliminating manual file sharing between Los Angeles and the Philippines.
                   </p>
                 </div>
               </div>
@@ -656,7 +661,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     A Clearer View of Monthly Close Tasks
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Task ownership and accountability improved dramatically. Out of approximately 90 monthly close tasks tracked, 100% now have designated owners, due dates, and status badges. The platform enables a transparent maker-checker verification system, allowing controllers and managers to review real-time progress instead of spending hours chasing updates.
+                    Macro Studio assigns explicit owners, deadlines, statuses, and completion timestamps across all ~90 finance processes—alongside a maker-checker review workflow where managers track progress directly as part of modern <strong>operations automation</strong>.
                   </p>
                 </div>
               </div>
@@ -673,7 +678,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     Automation Was Scheduled in Steps
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    ScalePods adopted a phased automation roadmap rather than over-engineering the application upfront. Phase 1 focused on stabilizing core data models, authentication, role controls, and live task synchronization. This solid foundation provides the exact operational framework needed for subsequent approval workflow automation and automated reminder sequences.
+                    ScalePods applied <strong>intelligent process automation</strong> in deliberate stages: first building a dependable shared web app, real-time synchronization, and clear owner tracking—laying the foundation for subsequent automated approvals and reminder alerts.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -711,19 +716,19 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Macro Studio coordinates each stage of the monthly financial close through a disciplined 7-step operational architecture:
+              Macro Studio coordinates MACRO&apos;s finance close across seven straightforward stages—demonstrating how <strong>workflow automation tools</strong> connect tasks and keep distributed teams aligned:
             </p>
 
             {/* 7 Steps Horizontal/Grid Cards */}
             <div className="grid grid-cols-1 md:grid-cols-7 gap-3 mb-8">
               {[
-                { num: "01", name: "ACCESS", desc: "Team members sign in via verified corporate email." },
-                { num: "02", name: "FIND", desc: "Open shared operations guide & live close tracker." },
-                { num: "03", name: "ASSIGN", desc: "Every task has explicit owners and due dates." },
-                { num: "04", name: "UPDATE", desc: "Staff update milestones directly in the app." },
-                { num: "05", name: "SYNC", desc: "Changes broadcast to all users in under two seconds." },
-                { num: "06", name: "COORDINATE", desc: "LA & Philippines teams work off identical records." },
-                { num: "07", name: "EXPAND", desc: "Phased rollout of approval & reminder workflows." },
+                { num: "01", name: "LOG IN", desc: "Team members log in using their authorized company email." },
+                { num: "02", name: "ACCESS", desc: "Open the common work guide and monthly close tracker." },
+                { num: "03", name: "ALLOCATE", desc: "Define explicit process owners and due dates." },
+                { num: "04", name: "EDIT", desc: "Staff update process status and close progress." },
+                { num: "05", name: "SYNCHRONIZE", desc: "Active users view edits in under 2 seconds." },
+                { num: "06", name: "COORDINATE", desc: "LA and Philippines teams coordinate from identical data." },
+                { num: "07", name: "EXTEND", desc: "Expand smoothly into automated approvals and alerts." },
               ].map((step, idx) => (
                 <div key={idx} className="premium-card" style={{ padding: "16px 12px", textAlign: "center" }}>
                   <span style={{ fontSize: "11px", fontWeight: 800, color: "var(--color-blue-mid)", display: "block", marginBottom: "4px" }}>
@@ -901,19 +906,28 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                   The Team Didn&apos;t Need Another File. It Needed a Shared System.
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                  Macro Media already had a prototype for its close tracker and reference guide, but the team faced real security and coordination risks. ScalePods focused strictly on the essential needs: shared live data, secure access, sub-2s updates, and total task ownership. Reworking the application eliminated reliance on files and manual file transfers. That is the core value of{" "}
+                  MACRO didn&apos;t need another static spreadsheet—it needed a multi-location system supporting real-time sharing, secure authorization, fast updates, defined owners, and manager visibility. This is the essence of{" "}
                   <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
                     business operations automation
-                  </Link>: improving the exact processes people use every day without introducing unnecessary tool complexity.
+                  </Link>
+                  : pairing practical <strong>operations automation tools</strong> and{" "}
+                  <Link href="/resources/blog/business-process-automation-ai-replace-manual-workflows" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                    <strong>AI business process automation</strong>
+                  </Link>{" "}
+                  to organize daily work without adding unnecessary complexity.
                 </p>
               </div>
 
               <div className="premium-card" style={{ padding: "32px" }}>
                 <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                  Get the Core Right Before Adding More Automation
+                  Develop a Robust System First, Then Expand Automation
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                  The project was delivered in deliberate phases, prioritizing a stable shared web app before layering in complex automation. Centralized cloud storage, authentication, user roles, and full task tracking established a bulletproof foundation. Automated approval sequences and reminder workflows could then follow naturally as the system matured. Start with the problem you need to solve first and build momentum on solid ground.
+                  By establishing Macro Studio&apos;s cloud database, RBAC security, and real-time sync first, MACRO built a reliable base for future approvals and alerts—an effective approach to <strong>automation in operations</strong>. For another cross-functional example, see{" "}
+                  <Link href="/resources/case-studies/victory-energy-business-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                    how Victory Energy automated its 4 core business functions
+                  </Link>
+                  .
                 </p>
               </div>
             </div>
@@ -937,7 +951,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               color: "var(--color-text-bright)",
               marginBottom: "16px"
             }}>
-              Ready to Improve Your Business Operations?
+              Are You Keen to Enhance Your Team&apos;s Daily Operations?
             </h3>
             <p style={{
               fontSize: "15px",
@@ -946,7 +960,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               maxWidth: "680px",
               margin: "0 auto 28px"
             }}>
-              A prototype can be a good starting point. But when a growing team needs to share live information, manage responsibilities, and control access, the underlying system must be built for that purpose. ScalePods turns disconnected files and early-stage prototypes into purpose-built applications tailored to your operational workflows.
+              A local file may work for an individual, but distributed teams need shared real-time visibility and secure access controls. ScalePods builds bespoke workflows and <strong>business AI solutions</strong> that make cross-team work easier to organize, track, and complete.
             </p>
             <div style={{ display: "flex", justifyContent: "center", gap: "16px", flexWrap: "wrap" }}>
               <Link
@@ -967,7 +981,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 }}
                 className="hover:scale-[1.03] active:scale-[0.98]"
               >
-                <span>Book a Free Call</span>
+                <span>Arrange a Free Consultation with ScalePods</span>
                 <ArrowUpRight size={16} />
               </Link>
               <Link

@@ -39,28 +39,32 @@ interface WWRCaseStudyProps {
 
 const defaultFaqs = [
   {
-    q: "What is an AI real estate sales engine and how does it connect to Zoho CRM?",
-    a: "An AI real estate sales engine is an automated system that captures buyer and tenant inquiries across property portals, social ads, website forms, and WhatsApp, creating enriched lead profiles in Zoho CRM within seconds. It automates initial qualification, multi-touch follow-ups, and calendar bookings, escalating only qualified conversations to human sales executives."
+    q: "1. What is an AI real estate sales engine?",
+    a: "An AI real estate sales engine helps property businesses manage buyer and tenant inquiries end to end—capturing leads from portals, social media, websites, and WhatsApp, qualifying requirements, managing multi-touch follow-ups, syncing records into Zoho CRM in seconds, and routing qualified buyers to sales executives."
   },
   {
-    q: "How does the system capture leads from property portals like Property Finder and Qatar Living?",
-    a: "The engine integrates with portal webhooks, email parsers, and direct messaging APIs. When an inquiry is submitted on Property Finder or Qatar Living, lead data is parsed, deduplicated, and synchronized to Zoho CRM in real time, preventing leads from getting trapped in personal WhatsApp inboxes."
+    q: "2. How does the system capture leads from Property Finder and Qatar Living?",
+    a: "The system collects inquiries across Property Finder, Qatar Living, Meta Ads, website forms, emails, phone calls, and WhatsApp—then organizes and logs each lead record inside Zoho CRM within seconds so no inquiry disappears into third-party chats."
   },
   {
-    q: "How does the unified AI persona handle multiple communication channels?",
-    a: "ScalePods configured a single conversational AI persona with unified memory across WhatsApp, voice calls, and email. The AI remembers prospect preferences, budget, property types, and past messages, conversing naturally in WWR's brand voice without losing context across channels."
+    q: "3. How does the AI sales persona handle different communication channels?",
+    a: "ScalePods configured one unified AI sales persona that communicates across WhatsApp, AI voice calls, and email using WWR's approved scripts and persistent conversation history across every touchpoint."
   },
   {
-    q: "How does the system prioritize high-margin internal inventory like Business Centre spaces?",
-    a: "The system applies an intelligent commercial routing layer. Every incoming commercial lead is automatically evaluated against WWR's internal Business Centre inventory first before external broking options are considered, ensuring the company maximizes its highest-margin assets."
+    q: "4. How does the system prioritize WWR's Business Centre inventory?",
+    a: "Whenever a commercial inquiry enters the workflow, the routing rules evaluate WWR's internal Business Centre inventory first before considering external broking options—ensuring high-margin internal spaces receive first priority."
   },
   {
-    q: "How does the 11-touch follow-up cadence work without annoying prospects?",
-    a: "Outreach is spaced strategically over 30 days using gentle, value-first messaging across WhatsApp, email, and voice. The moment a prospect replies or signals intent, the automated sequence halts immediately, and the lead is escalated to a named sales agent with complete conversation history."
+    q: "5. How does the 11-touch follow-up process work?",
+    a: "Prospects receive structured follow-ups over 30 days across WhatsApp, email, and voice. The moment a buyer shows serious interest or replies with buying intent, the automated cadence halts immediately and transfers the complete thread to a sales executive."
   },
   {
-    q: "What results did WWR Qatar achieve from dormant database reactivation?",
-    a: "In the first reactivation cycle of 3,200 previously unworked leads, the AI engine re-engaged 18% of contacts and qualified 6% for active site visits—unlocking significant revenue from historical data with zero additional advertising spend."
+    q: "6. What happened when WWR reactivated its dormant leads?",
+    a: "During the initial rollout, the engine processed 3,200 dormant database leads—returning 18% to active conversations and progressing 6% to qualified site visits without additional ad spend."
+  },
+  {
+    q: "7. Does the AI system replace WWR's sales executives?",
+    a: "No. Automation handles repetitive intake, sub-45-second responses, 30-day follow-ups, and CRM updates so sales executives spend their time with qualified buyers and closing transactions."
   }
 ];
 
@@ -87,29 +91,29 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
     },
     {
       num: "02",
-      title: "Portal Enquiries Leaking to Third-Party Chats",
-      desc: "Inquiries from property portals frequently bypassed central management and went directly to external third-party WhatsApp chats, stripping WWR of visibility, data ownership, and consistent follow-up capability.",
+      title: "Some Enquiries Were Handled Through Personal WhatsApp Chats",
+      desc: "Property portal leads frequently moved into external WhatsApp conversations outside WWR's central sales workflow, breaking conversation visibility and consistent follow-up.",
       image: "/images/case-studies/wwr/challenge-portal-enquiries-third-party-chats.webp",
       alt: "Illustration of property portal inquiries leaking directly into third-party WhatsApp chats."
     },
     {
       num: "03",
-      title: "Missed Follow-Ups & 3,500 Idle Leads",
-      desc: "Sales agents were capped at 5–10 manual calls per day and struggled to keep up with incoming volume. Meanwhile, a database of 3,000–3,500 past leads remained untouched, leaving substantial pipeline revenue on the table.",
+      title: "Follow-Ups Were Missed, and Thousands of Old Leads Untouched",
+      desc: "Representatives averaged only 5–10 manual calls daily while ~3,200–3,500 older leads sat uncontacted in the database without an organized re-engagement workflow.",
       image: "/images/case-studies/wwr/challenge-missed-follow-ups.webp",
       alt: "Graphic illustrating sales representatives overwhelmed by follow-up volume and dormant leads."
     },
     {
       num: "04",
-      title: "Missed Inbound Calls = Lost Revenue",
-      desc: "Calls arriving after hours or during peak periods went unanswered. Without an automated recovery loop, high-intent buyers simply contacted competing real estate agencies in Doha.",
+      title: "Calls Outside Business Hours Went Unanswered",
+      desc: "Evening and peak-hour buyer calls lacked an always-on response process, leaving serious prospects ready to contact competing Doha agencies.",
       image: "/images/case-studies/wwr/challenge-missed-calls-opportunities.webp",
       alt: "Visual of unanswered after-hours inbound property calls and lost opportunities."
     },
     {
       num: "05",
-      title: "Inability to Prioritise High-Margin WWR Inventory",
-      desc: "WWR provides Business Centre, Broking, and Bizsoug services. Lacking automated commercial routing, high-margin Business Centre leads often leaked to lower-margin third-party broker deals.",
+      title: "WWR's Business Centre Inventory Was Not Getting Priority",
+      desc: "Without automated commercial routing rules, high-margin Business Centre inquiries were sometimes passed to external brokers before WWR's own spaces were checked first.",
       image: "/images/case-studies/wwr/challenge-prioritise-wwr-inventory.webp",
       alt: "Comparison diagram showing high-margin Business Centre inventory overlooked without priority routing."
     }
@@ -163,7 +167,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
   const processSteps = [
     { step: "01", name: "Capture", desc: "Property portals, Meta Ads, forms, email, calls, and WhatsApp." },
     { step: "02", name: "Create", desc: "Zoho contact and deal record generated in seconds with zero manual data entry." },
-    { step: "03", name: "Prioritise", desc: "All incoming leads evaluated against internal WWR Business Centre inventory first." },
+    { step: "03", name: "Prioritize", desc: "All incoming leads evaluated against internal WWR Business Centre inventory first." },
     { step: "04", name: "Engage", desc: "Shared AI persona qualifies prospect intent via WhatsApp, voice call, and email." },
     { step: "05", name: "Follow Up", desc: "11-touch structured multi-channel follow-up cadence running over 30 days." },
     { step: "06", name: "Detect Intent", desc: "Real-time intent analysis immediately halts sequences on hot buying signals." },
@@ -245,7 +249,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
             textAlign: "left"
           }}
         >
-          How WWR Qatar Automated Sales With an Always-On AI Engine Integrated with Zoho CRM
+          How WWR Qatar Automated Its Sales Process With an Always-On AI Engine Connected to Zoho CRM
         </h1>
 
         {/* Executive Summary Intro */}
@@ -261,13 +265,13 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
           }}
         >
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            World Wide Real Estate (WWR Qatar) is a premier property service and real estate provider based in Doha, managing high-value residential and commercial properties across Qatar. With multiple lead sources—including Property Finder, Qatar Living, Meta Ads, and direct WhatsApp inquiries—manual data entry and delayed follow-ups began creating severe bottlenecks across their sales operations.
+            Real estate inquiries arrive across property portals, social campaigns, websites, phone calls, and WhatsApp. For World Wide Real Estate (WWR Qatar), manual Zoho CRM entry, off-platform WhatsApp chats, unanswered after-hours calls, unprioritized Business Centre inquiries, and ~3,200–3,500 dormant leads held back sales velocity.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Inquiries leaked into personal third-party WhatsApp chats, inbound calls went unanswered after business hours, and an untouched archive of 3,200 dormant leads remained unworked. Furthermore, without automated routing rules, high-margin internal Business Centre inquiries were frequently misrouted to external brokers instead of being prioritized internally.
+            ScalePods built an <strong>Always-On AI Sales Engine connected to Zoho CRM</strong>—capturing every multi-channel lead in seconds, prioritizing WWR&apos;s own Business Centre inventory before external broking, automating follow-ups across WhatsApp, voice, and email, and reactivating historical contacts.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            ScalePods engineered a centralized, <strong>Always-On AI Sales Engine</strong> integrated directly with Zoho CRM. The system links all lead sources into a single intake pipeline, deploys a unified conversational AI persona across WhatsApp, voice, and email, enforces an 11-touch follow-up cadence over 30 days, and prioritizes internal Business Centre inventory—boosting daily outreach to 140–160 contacts, reducing response times to under 45 seconds, and lifting qualified site visits by 34%.
+            The result: 140–160 automated daily outreach contacts, under-45-second inbound inquiry response times, 18% dormant lead re-engagement, and a 34% increase in monthly qualified site visits.
           </p>
         </div>
 
@@ -1032,7 +1036,11 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 Human-in-the-Loop Handoff
               </h3>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                The AI handles repetitive top-of-funnel intake and reactivation, escalating warm, qualified conversations directly to designated human agents.
+                The AI manages initial inquiries, 30-day follow-ups, and dormant lead reactivation—handing qualified prospects with full conversation context to sales executives. For property teams seeking similar capabilities, explore{" "}
+                <Link href="/solutions/real-estate-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>
+                  ScalePods&apos; AI Automation for Real Estate
+                </Link>
+                .
               </p>
             </div>
           </div>
@@ -1092,7 +1100,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               margin: 0
             }}
           >
-            Discover how ScalePods can integrate your lead sources, automate qualification, and sync directly with Zoho or your existing CRM.
+            Discover how ScalePods connects property portals, AI qualification, multi-channel follow-ups, dormant lead reactivation, and two-way Zoho CRM synchronization around how your agency operates.
           </p>
           <Link
             href="/contact"

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { 
@@ -95,7 +96,15 @@ export default function AIinHREbookPage() {
       title: "Identify high-value HR workflow automation opportunities",
       icon: Target,
       accent: "#a78bfa",
-      description: "Map the employee lifecycle—from talent acquisition and hiring to onboarding, employee support, performance processes, and compliance. Identify where HR process automation can reduce repetitive handoffs, where AI may assist with information-heavy tasks, and where human approval must remain."
+      description: (
+        <>
+          Map the employee lifecycle—from talent acquisition and hiring to onboarding, employee support, performance processes, and compliance. Identify where{" "}
+          <Link href="/resources/blog/hr-operations-automation-10-repetitive-tasks" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+            HR process automation
+          </Link>{" "}
+          can reduce repetitive handoffs, where AI may assist with information-heavy tasks, and where human approval must remain.
+        </>
+      )
     },
     {
       title: "Build a practical 90-day AI-in-HR roadmap",
@@ -286,7 +295,11 @@ export default function AIinHREbookPage() {
                 maxWidth: "920px",
                 margin: "0 0 24px 0"
               }}>
-                Move beyond disconnected HR tools and manual processes. Download the free ScalePods executive playbook to explore how HR automation, AI-supported decision-making, and connected workflows can help improve recruiting, onboarding, employee operations, and workforce planning.
+                Move beyond disconnected HR tools and manual processes. Download the free ScalePods executive playbook to explore how{" "}
+                <Link href="/resources/blog/hr-automation-complete-guide-2026" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  HR automation
+                </Link>
+                , AI-supported decision-making, and connected workflows can help improve recruiting, onboarding, employee operations, and workforce planning.
               </p>
 
               {/* Published Date */}
@@ -327,7 +340,10 @@ export default function AIinHREbookPage() {
                       HR teams manage a complex mix of people, processes, systems, and sensitive information. Recruiters coordinate interviews, hiring teams review applications, HR operations maintain records, and people leaders manage onboarding, compliance, and employee support. When these activities rely on manual updates or disconnected tools, work can stall and visibility can suffer.
                     </p>
                     <p style={{ margin: 0 }}>
-                      <strong>HR workflow automation</strong> connects repeatable tasks into clearer processes. It can route requests, update systems, trigger reminders, and coordinate approvals. AI can add support for summarizing information, extracting document details, classifying requests, and prioritizing work—when configured for the task and reviewed appropriately.
+                      <Link href="/solutions/hr-workflow-automation" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                        <strong>HR workflow automation</strong>
+                      </Link>{" "}
+                      connects repeatable tasks into clearer processes. It can route requests, update systems, trigger reminders, and coordinate approvals. AI can add support for summarizing information, extracting document details, classifying requests, and prioritizing work—when configured for the task and reviewed appropriately.
                     </p>
                     <p style={{ margin: 0 }}>
                       The objective is not to automate every human decision. It is to reduce avoidable administration and give HR professionals more time for judgment, employee relationships, and strategic workforce planning.

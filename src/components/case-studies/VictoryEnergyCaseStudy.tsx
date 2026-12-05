@@ -145,7 +145,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             textAlign: "left"
           }}
         >
-          How Victory Energy Automated Four Core Business Functions with AI Operating Systems
+          How Victory Energy Automated 4 Business Areas Using AI Operating Systems
         </h1>
 
         {/* Executive Summary Intro */}
@@ -161,13 +161,13 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
           }}
         >
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Victory Energy is a premier industrial energy solutions enterprise specializing in the custom design, engineering, and precision manufacturing of industrial boilers, burners, and heat-recovery systems. With operations expanding across 17 distinct business entities, administrative friction began accumulating across every major functional department.
+            Managing four operational areas across 17 separate businesses creates severe manual bottlenecks and information silos. At Victory Energy, recruiters spent 12 minutes per CV, sales took 6 hours to respond to leads, marketing content approvals took up to 5 days, and month-end bookkeeping across 17 entities dragged on for 9 days. Using connected <strong>business process automation tools</strong> removes manual friction and restores cross-department visibility.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Recruiting was overwhelmed by manual resume review and scheduling lag. Sales opportunities were decaying during 6-hour average response delays. Marketing content production was slowed by tedious handoffs and unmonitored ad spend. In accounting, managing books across 17 entities meant manual bank reconciliation, delayed invoice approvals, and a grueling 9-day month-end close.
+            ScalePods delivered <strong>4 customized AI Operating Systems</strong> demonstrating true <strong>AI business process automation</strong> across departments while keeping teams in control of key decisions: <strong>Talent OS</strong> (recruitment and onboarding), <strong>Growth OS for Sales</strong> (lead response, qualification, follow-ups, and bookings), <strong>Growth OS for Marketing</strong> (content creation, approvals, publishing, and campaign analysis), and <strong>Financial OS</strong> (bookkeeping, reconciliation, invoice processing, and collections across all 17 entities).
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            ScalePods engineered four bespoke AI Operating Systems—<strong>Talent OS</strong>, <strong>Growth OS for Sales</strong>, <strong>Growth OS for Marketing</strong>, and <strong>Financial OS</strong>—unifying these operations into a connected, human-in-the-loop workflow engine that slashed resume screening by 74%, increased appointment bookings by 38%, and compressed month-end financial close to just 5 days.
+            Results included a 74% reduction in CV review time, a 38% increase in booked sales appointments, faster marketing production under 6 hours, and a faster 5-day financial month-end close across 17 companies.
           </p>
         </div>
 
@@ -538,7 +538,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 textJustify: "inter-word"
               }}
             >
-              As Victory Energy scaled industrial manufacturing operations across 17 distinct companies, disconnected processes and manual coordination created administrative ceilings in four core operational departments:
+              Dealing with 17 businesses increased manual work and made approvals and performance tracking difficult. Structured <strong>workflow automation</strong> helps coordinate information across departments—resolving four departmental challenges:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -564,10 +564,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     CHALLENGE 01
                   </div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    The Hiring Was Eating Into Recruiting
+                    Recruitment Was Taking Too Long
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    The recruitment team was buried under high-volume manual resume screening across fragmented inboxes, averaging 12 minutes per CV. Scheduling interviews required endless email back-and-forth, post-interview feedback lagged, and hiring data entry introduced costly errors before candidates could be onboarded.
+                    Recruiters averaged 12 minutes per CV alongside duplicate applicant profiles, manual interview scheduling, and slow post-interview feedback. Adopting <strong>recruitment workflow automation</strong>, <strong>HR recruitment automation</strong>, and <strong>talent acquisition automation</strong> eliminates screening and onboarding lag.
                   </p>
                 </div>
               </div>
@@ -594,17 +594,17 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     CHALLENGE 02
                   </div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Sales Follow-Up Slower Than The Leads Wanted
+                    Sales Were Not Responding Quickly Enough
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Sales and marketing operated on disconnected, siloed processes without{" "}
+                    Fragmented workflows and lack of{" "}
                     <Link
                       href="/resources/blog/how-to-implement-sales-workflow-automation"
                       style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
                     >
                       sales and marketing automation software
-                    </Link>
-                    . Inbound leads took an average of 6 hours to receive a response, causing high-intent prospects to go cold. Lead qualification and scoring were absent, meaning sales reps chased cold contacts while warm opportunities slipped through the cracks without automated reminder cadences.
+                    </Link>{" "}
+                    caused 6-hour average reply times and unrated leads. A connected <strong>sales workflow automation</strong> process and organized <strong>sales lead management software</strong> ensure hot prospects receive immediate responses and follow-up.
                   </p>
                 </div>
               </div>
@@ -631,10 +631,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     CHALLENGE 03
                   </div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Promotion Production was Lagging
+                    Marketing Content Development Was Proving Slow
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Creating brand-aligned marketing collateral required up to 5 days per content plan. Manual review handoffs between copywriters, designers, and department heads caused delays in social publishing. Simultaneously, paid ad spend on Meta and Google went unmonitored, burning budget on underperforming campaigns.
+                    Coordinating copywriters, designers, and department approvals took up to 5 days while Meta and Google ad performance lacked timely reviews. <strong>Marketing process automation</strong> and <strong>marketing automation software</strong> streamline creation, approvals, publishing, and campaign monitoring.
                   </p>
                 </div>
               </div>
@@ -661,10 +661,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     CHALLENGE 04
                   </div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    17 Entities' Finance Leads To Excessive Workload
+                    Financial Processes Were Complex for 17 Businesses
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Managing accounting for 17 separate corporations meant manual bank reconciliation, tedious invoice data extraction averaging 15 minutes per bill, and delayed approvals. Overdue receivables lacked systematic follow-up, and month-end close stretched to 9 business days per entity without a unified cash view.
+                    Manual bank reconciliation, ~15-minute manual invoice data extraction, delayed approvals, and manual payment chasing stretched month-end closes across 17 entities to 9 business days—delaying group performance visibility.
                   </p>
                 </div>
               </div>
@@ -699,7 +699,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 textJustify: "inter-word"
               }}
             >
-              ScalePods architected an enterprise automation infrastructure tailored to Victory Energy&apos;s real-world business workflows. Rather than deploying a generic chatbot, four specialized operating systems were engineered around the procedural workflows of each team:
+              ScalePods designed 4 customized AI Operating Systems tailored to how Victory Energy&apos;s departments operate—integrating data, workflows, and approvals while leaving staff in control of human judgment through <strong>intelligent process automation</strong> and <strong>operations automation</strong>:
             </p>
 
             {/* Overview Banner */}
@@ -733,7 +733,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Talent OS: From Candidate Intake to Onboarding
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Talent OS brings the entire applicant journey—from resume ingestion and contextual scoring to self-scheduling and HR compliance—into a single system. Inbound CVs are automatically parsed, deduplicated, and scored against specific job specifications, reducing screening time from 12 minutes to under 3 minutes. Candidates self-schedule interview slots with automated reminder sequences (24h, 2h, 30m), cutting no-shows by 41%. Upon offer acceptance, Gusto integration initiates employee records and payroll compliance in under 1 hour—all while keeping recruiters in complete command of hiring decisions.
+                    Talent OS oversees hiring from CV intake through onboarding—supporting <strong>automated resume screening</strong> and <strong>automated job interview</strong> workflows. It cuts CV analysis time by 74% (from 12 minutes to under 3 minutes), detects duplicate candidates, enables self-scheduled interviews with automated reminders (24h, 2h, 30m) to cut no-shows by 41%, and triggers Gusto onboarding in under an hour while keeping recruiters in full control.
                   </p>
                   <div style={{ marginTop: "14px" }}>
                     <Link
@@ -749,7 +749,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                       }}
                       className="hover:underline"
                     >
-                      View Scale Pods&apos; HR workflow automation solution.
+                      Explore HR Workflow Automation
                       <ArrowUpRight style={{ width: "14px", height: "14px" }} />
                     </Link>
                   </div>
@@ -785,14 +785,21 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Growth OS for Sales: Respond. Qualify. Book. Faster.
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Growth OS unites lead enrichment, multi-channel cadences, calendar booking, and CRM pipeline synchronization into an autonomous engine. Incoming inquiries receive immediate conversational follow-up in under 2 minutes (down from 6 hours) via WhatsApp, SMS, email, or voice. Leads are validated, scored (1–100), and entered into tailored 21-day nurture workflows. Automated pre-call briefs arm sales reps with full prospect context, boosting appointment bookings by 38% and exposing 3.2x more pipeline value to leadership. This operational model mirrors the philosophy demonstrated in the{" "}
+                    Growth OS for Sales cuts lead response times from 6 hours to under 2 minutes across WhatsApp, SMS, email, and telephone. Leads are enriched, scored (1–100), enrolled in 21-day follow-up cadences, and prepared for reps with pre-call briefings—reflecting modern <strong>sales automation software</strong>, <strong>sales pipeline automation</strong>, and{" "}
+                    <Link
+                      href="/solutions/sales-workflow-automation"
+                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
+                    >
+                      Sales Workflow Automation
+                    </Link>{" "}
+                    alongside the{" "}
                     <Link
                       href="/resources/case-studies/asquared-real-estate-sales-automation-dubai"
                       style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
                     >
-                      Scale Pods A Squared Real Estate automation example
+                      A Squared Real Estate automation case study
                     </Link>
-                    —focusing not just on lead volume, but guaranteeing the next appropriate engagement step fires the moment a prospect enters your ecosystem.
+                    , lifting booked appointments by 38% and exposing 3.2x pipeline value.
                   </p>
                 </div>
               </div>
@@ -812,7 +819,14 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Growth OS for Marketing: Publish Your Strategy as Content
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Marketing workflows ingest company documentation, brand guidelines, and competitor positioning to generate contextual campaign assets. An automated maker-checker workflow routes copy and Canva/Figma visual assets for human approval, cutting content plan creation from 5 days to under 6 hours and accelerating approvals by 58%. Approved posts are scheduled automatically across LinkedIn, Instagram, and the website, driving 3x greater posting cadence and 22% higher engagement while flagging underperforming ad campaigns within 48 hours.
+                    Growth OS for Marketing connects brand guidelines and competitive data into content planning, copywriting, Canva/Figma creative prep, maker-checker approvals, cross-channel publishing, and campaign diagnostics (flagging poor paid ads within 48 hours). Cutting content planning under 6 hours and approvals by 58%, it shows how a{" "}
+                    <Link
+                      href="/solutions/marketing-workflow-automation"
+                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
+                    >
+                      marketing automation platform
+                    </Link>{" "}
+                    supports scalable <strong>marketing content automation</strong> and publishing.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -881,19 +895,19 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 textJustify: "inter-word"
               }}
             >
-              The four systems operate across a unified 7-stage operational workflow connecting raw inputs to automated execution and executive analytics:
+              The 4 systems operate along a unified 7-stage <strong>business process automation</strong> workflow where data flows through structured execution with clear human oversight:
             </p>
 
             {/* 7 Workflow Step Cards Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
               {[
-                { step: "01", title: "Capture", desc: "Ingests candidates, inbound sales leads, brand style guides, and multi-entity bank transactions." },
-                { step: "02", title: "Organize", desc: "Combines candidate profiles, scrubs and segments leads, organizes assets, and stages accounting records." },
-                { step: "03", title: "Analyze", desc: "Contextual resume parsing, dynamic lead scoring (1–100), and content research alignment." },
-                { step: "04", title: "Route", desc: "Directs items to the next stage: multi-channel nurture, candidate interview booking, or approval queues." },
-                { step: "05", title: "Engage & Execute", desc: "Dispatches automated follow-ups, interview reminders, scheduled social posts, and invoice workflows." },
-                { step: "06", title: "Review", desc: "Human-in-the-loop review: recruiters hire, sales reps close deals, and finance signs off exceptions." },
-                { step: "07", title: "Measure", desc: "Unified dashboards integrate hiring throughput, pipeline velocity, content metrics, and multi-entity cash." }
+                { step: "01", title: "Capture", desc: "Ingests CVs, inbound sales leads, brand guidelines, and bank transactions across all 17 businesses." },
+                { step: "02", title: "Organization", desc: "Structures candidate profiles, categorizes sales leads, classifies marketing copy, and formats accounting data." },
+                { step: "03", title: "Analysis", desc: "Evaluates candidate fit, scores leads (1–100), validates brand compliance, and identifies accounting matches." },
+                { step: "04", title: "Direction", desc: "Triggers interview booking links, follow-up schedules, approval routing, and financial exception queues." },
+                { step: "05", title: "Action", desc: "Executes interview reminders, sales follow-ups, scheduled social publishing, and invoice processing." },
+                { step: "06", title: "Evaluation", desc: "Teams review and decide: recruiters hire, reps hold key sales calls, marketers approve copy, and finance approves exceptions." },
+                { step: "07", title: "Assessment", desc: "Aggregates executive metrics across recruitment, sales pipeline, marketing, and multi-entity cash positions." }
               ].map((item) => (
                 <div
                   key={item.step}
@@ -1222,10 +1236,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                    From activity to real-time visibility
+                    Enhanced Leadership Insights
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Integrated dashboards transform black-box operations into clear executive oversight, enabling leadership to immediately pinpoint bottlenecks and deploy resources with data-backed certainty.
+                    Integrated dashboards bring together recruitment, sales pipelines, marketing, and multi-entity financials. For industrial firms looking to <strong>automate business operations</strong>, unified <strong>operations automation tools</strong> provide live bottleneck insights without extra admin work.
                   </p>
                 </div>
               </div>
@@ -1259,7 +1273,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 color: "var(--color-blue-mid)"
               }}
             >
-              READY TO CONNECT YOUR BUSINESS WORKFLOWS?
+              READY TO INTEGRATE BUSINESS PROCESSES?
             </span>
             <h3
               style={{
@@ -1272,7 +1286,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 maxWidth: "700px"
               }}
             >
-              Scale Your Operations Without Multiplying Administrative Payroll
+              Scale Businesses Effectively Without Exponential Administrative Work
             </h3>
             <p
               style={{
@@ -1283,7 +1297,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 margin: 0
               }}
             >
-              Whether you are managing multi-channel lead follow-ups, high-volume candidate screening, or multi-entity financial consolidation, ScalePods builds custom AI Operating Systems that drive speed and transparency.{" "}
+              Extending across multiple entities creates heavy manual work in recruitment, sales, marketing, and finance. By combining <strong>AI automation tools</strong> with <strong>enterprise workflow automation</strong> built around your procedures, ScalePods speeds execution while keeping people in control.{" "}
               <Link
                 href="/"
                 style={{
@@ -1292,7 +1306,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   textDecoration: "underline"
                 }}
               >
-                See the Scale Pods site to find out more about how AI workflows can help your business.
+                Explore how ScalePods builds tailored AI Operating Systems.
               </Link>
             </p>
             <div style={{ marginTop: "12px" }}>

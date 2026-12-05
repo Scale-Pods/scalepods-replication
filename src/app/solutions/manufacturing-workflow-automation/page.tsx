@@ -24,6 +24,7 @@ import { submitLead } from "@/lib/leadService";
 import { useCountryDetection } from "@/lib/country";
 import { useTheme } from "@/components/providers/ThemeProvider";
 import { useMobile } from "@/lib/hooks";
+import Link from "next/link";
 import { BeamsBackground } from "@/components/ui/beams-background";
 import dynamic from "next/dynamic";
 
@@ -465,7 +466,10 @@ export default function ManufacturingWorkflowAutomationPage() {
                 Deploy plug-and-play ScalePods workflow pods for sales, inventory operations, HR, and events.
               </p>
               <p style={{ margin: "8px 0 0 0", opacity: 0.85 }}>
-                Automate sales outreach, RFQ pricing, candidate screening, and exhibition lead capture from a single platform.
+                Automate sales outreach, RFQ pricing, candidate screening, and exhibition lead capture from a single platform. How ScalePods created an automation system for{" "}
+                <Link href="/resources/case-studies/zv-steels-recruitment-automation-tool" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  ZV Steels
+                </Link>.
               </p>
             </div>
             
@@ -999,7 +1003,10 @@ export default function ManufacturingWorkflowAutomationPage() {
           <div className="sp-section-eyebrow">Pods Overview</div>
           <h2 className="sp-section-heading">Three Pods. Zero Friction. <span style={{ color: "var(--sp-accent)" }}>Total Growth.</span></h2>
           <p className="sp-section-subheading">
-            AI automation built for manufacturing sales, operations, HR, and events — each pod deploys in under 30 days.
+            AI automation built for manufacturing sales, operations, HR, and events — each pod deploys in under 30 days. Read how we created an automation system for{" "}
+            <Link href="/resources/case-studies/victory-energy-business-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              Victory Energy
+            </Link>.
           </p>
         </div>
 

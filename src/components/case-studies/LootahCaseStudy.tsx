@@ -29,32 +29,36 @@ interface LootahProps {
 
 const defaultFaqs = [
   {
-    q: "What is procurement workflow automation?",
-    a: "Procurement workflow automation centralizes purchasing, purchase-order ingestion, supplier rate tracking, approvals, and reporting into a unified system, replacing manual spreadsheets with automated data validation and audit controls."
+    q: "1. What is procurement automation?",
+    a: "Procurement automation uses technology to automate and manage procurement procedures—including purchase order processing, supplier data handling, price analysis, reporting, and auditing—helping organizations minimize manual effort and gain control over spend data."
   },
   {
-    q: "How does the 3-Step Smart Import Workflow work?",
-    a: "Users paste raw purchase-order logs and material details directly into the platform. The system uses intelligent column matching to reconcile incoming data against historical records and automatically classifies entries as new, updated, or matching in under two minutes."
+    q: "2. How did ScalePods achieve a 95% time saving on Lootah's purchase order processing?",
+    a: "ScalePods deployed a 3-stage Smart Import procedure. Staff paste original purchase order data into the platform, columns and records are automatically aligned against historical files, and items are categorized as new, updated, or aligned—cutting batch processing from 30–45 minutes to under 2 minutes."
   },
   {
-    q: "How does ScalePods flag supplier price increases?",
-    a: "The platform cross-references incoming PO line items against historical supplier quotes, triggering automated alerts for high price variances and multi-change items so teams can prevent unapproved 2–5% cost hikes before payments compound."
+    q: "3. How does automated supplier pricing analysis work?",
+    a: "New supplier pricing is compared automatically against existing procurement records. Multi-Change Item and High Price Variance analyses highlight materials whose prices changed more than once or rose substantially so buyers can review them immediately."
   },
   {
-    q: "Can the procurement platform integrate with existing ERP and inventory systems?",
-    a: "Yes. The centralized architecture is designed to connect with existing ERPs, accounting platforms, inventory management tools, and communication channels like WhatsApp and email for quotation requests."
+    q: "4. What is a procurement management system?",
+    a: "A procurement management system enables businesses to centrally manage purchase order handling, supplier data, pricing variance analysis, reporting, role-based access controls, and audit history from one connected platform."
   },
   {
-    q: "What role permissions are supported?",
-    a: "The system features Role-Based Access Control (RBAC) with three distinct tiers: Admin (full data and system control), Editor (authorized procurement entry and updates), and Viewer (read-only visibility for executive review)."
+    q: "5. How does procurement automation improve data visibility?",
+    a: "A centralized procurement dashboard brings key purchasing metrics together in real time—giving senior management instant visibility into total procurement expenditure, active suppliers, and PO line items instead of waiting days for manual reports."
   },
   {
-    q: "How does the AI-powered audit modal maintain data accountability?",
-    a: "Every creation, modification, or reconciliation action is recorded in an immutable audit history, allowing teams to track who modified data, when changes occurred, and why variations were approved."
+    q: "6. Why is an audit function important?",
+    a: "An audit function monitors data governance by logging who amended procurement records, what changed, and when—promoting staff accountability and making price or order variations easy to investigate."
   },
   {
-    q: "How did ScalePods support Lootah Group of Companies?",
-    a: "ScalePods engineered and deployed a custom procurement workflow automation platform tailored to Lootah's construction and purchasing requirements, delivering ~95% faster PO ingestion, real-time spend dashboards, and automated supplier rate tracking."
+    q: "7. Is it possible to automate procurement workflows for construction and manufacturing businesses?",
+    a: "Yes. Construction and manufacturing businesses process high volumes of purchase orders, supplier pricing, and material specifications. Workflow automation fits your existing purchasing steps to gather data, track rate changes, and improve executive reporting."
+  },
+  {
+    q: "8. How can a business begin to automate procurement workflows?",
+    a: "Start by identifying which procurement workflows consume the most manual effort—reviewing how purchase orders are entered, where supplier rates are tracked, and how management reports are compiled—so you can prioritize the highest-impact automation steps first."
   }
 ];
 
@@ -130,7 +134,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
           letterSpacing: "-0.02em",
           textAlign: "left"
         }}>
-          How Lootah Group Automated Procurement &amp; Slashed PO Processing by 95%
+          Lootah Group Automated Their Purchase Process and Cut the Time to Process Purchase Orders by 95%
         </h1>
 
         {/* Executive Summary Intro */}
@@ -144,16 +148,13 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
           lineHeight: 1.65
         }}>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Lootah Group of Companies is a diversified business group with procurement requirements that demand structured purchasing, supplier management, financial visibility, and operational accountability.
+            Many organizations deal with purchase data—processing purchase orders, analyzing supplier pricing, and maintaining buying records. As the Lootah Group of Companies grew, manually managing purchase data across multiple spreadsheets created backlogs and made expenditure harder to monitor.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            To address these needs, ScalePods developed a centralized workflow automation platform designed to replace disconnected spreadsheets and manual processes with a single source of truth for purchase orders, supplier pricing, reporting, and procurement controls.
-          </p>
-          <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            The platform combines automated data processing, procurement analytics, executive dashboards, role-based access, and AI-powered audit controls in one environment. This approach to operations automation helps reduce repetitive data entry, identify supplier price changes, and make procurement information accessible for faster review and decision-making.
+            ScalePods delivered a centralized procurement automation solution covering purchase order ingestion, supplier pricing analysis, executive reporting, role-based access controls, and AI-powered auditing—reducing batch processing times from 30–45 minutes to under 2 minutes while flagging estimated 2–5% unapproved price increases for review.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            The outcome: transforming fragmented purchasing data into structured, searchable, and actionable business intelligence.
+            This demonstrates <strong>automation in procurement</strong>, where connected workflows eliminate manual effort and give senior management instant clarity over spend.
           </p>
         </div>
 
@@ -310,7 +311,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               About Lootah Group of Companies
             </h4>
             <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-              Lootah Group of Companies is a diversified business group with key operations in construction, procurement, real estate, and industrial trade across Dubai and the UAE, demanding high-volume purchasing oversight and financial rigor.
+              Based in Dubai, UAE, the Lootah Group of Companies is a multi-sector organization across construction, procurement, real estate, and industrial trading—each requiring structured handling of purchase orders, materials data, and <strong>automated procurement</strong> visibility.
             </p>
           </div>
 
@@ -436,7 +437,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Construction procurement generates substantial volumes of purchase orders, supplier rates, material breakdowns, revisions, and quotation information. Before implementation, much of Lootah's process depended on Excel spreadsheets and manual data entry, introducing operational latency and cost blindspots.
+              Prior to automation, Excel was used across Lootah&apos;s procurement process. Staff had to manually input data, transfer records between spreadsheets, carry out comparisons by hand, and compile reports—creating four primary bottlenecks.
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -456,10 +457,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    30–45 Minutes for One PO Batch
+                    1. Processing Batches of Purchase Orders Was Time-Consuming
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Teams had to copy information, match columns, compare records, and reconcile data manually before it could be used for procurement decisions. This created unnecessary administrative work and limited the efficiency of manufacturing operations-style purchasing workflows where structured records are essential.
+                    Purchase order data arrived in varying formats, forcing staff to spend up to 45 minutes per batch transferring spreadsheets, aligning columns, comparing history, and validating entries manually. They needed <strong>automated data processing</strong> to collect and structure records effortlessly.
                   </p>
                 </div>
               </div>
@@ -473,10 +474,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               }}>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Supplier Price Increases Were Easy to Miss
+                    2. Identifying Supplier Pricing Alterations Was Challenging
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Supplier pricing changes across thousands of line items. A small increase in steel, cement, equipment, or frequently purchased materials easily got lost inside a large spreadsheet. Without automated procurement analytics, teams discovered these increases only after costs had already accumulated.
+                    Across thousands of construction and trading materials, even minor unit price hikes significantly raise total spend—yet small changes easily hid inside huge spreadsheets. Lootah needed <strong>supply chain workflow automation</strong> to detect rate shifts and alert the team immediately.
                   </p>
                 </div>
                 <div style={{ width: "100%", height: "200px", borderRadius: "16px", overflow: "hidden" }}>
@@ -504,10 +505,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Executives Had to Wait for the Numbers
+                    3. Senior Management Waited Days for Procurement Reports
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Preparing consolidated reports from separate spreadsheets delayed access to vital purchasing information by two to three days. Leadership needed immediate visibility into total spend, active suppliers, and line-item data without waiting for manually compiled month-end spreadsheets.
+                    Leadership needed visibility into total procurement spend, active suppliers, PO line items, and material pricing—yet compiling consolidated spreadsheets took 2–3 days, leaving insights outdated on arrival. They required one central reporting dashboard.
                   </p>
                 </div>
               </div>
@@ -521,10 +522,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               }}>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Who Changed the Data? (Audit &amp; Accountability)
+                    4. Data Governance and Staff Accountability Were Challenging
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Shared spreadsheets created another critical risk: zero accountability. When multiple stakeholders accessed and edited records, tracking who changed what became impossible. Lootah needed clear role permissions and an unalterable audit trail across all purchasing activity.
+                    Because multiple team members could alter shared spreadsheets, tracking who changed supplier pricing, what data was modified, or when edits happened was nearly impossible. Controlled role access and a verifiable audit function were critical.
                   </p>
                 </div>
                 <div style={{ width: "100%", height: "200px", borderRadius: "16px", overflow: "hidden" }}>
@@ -563,11 +564,11 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              ScalePods built a procurement system around the way Lootah's teams already worked, applying{" "}
-              <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
-                AI business process automation
+              ScalePods built a central buying automation system that fits how Lootah already operates—uniting procurement, supplier pricing, categorization, analysis, executive reporting, access controls, and auditing while applying principles from{" "}
+              <Link href="/solutions/manufacturing-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                AI automation for manufacturing
               </Link>{" "}
-              principles to connect operational purchasing with financial oversight without simply replacing one spreadsheet with another database.
+              and <strong>manufacturing process automation</strong>.
             </p>
 
             {/* Solution Block 1 */}
@@ -578,14 +579,14 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <Workflow style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    A Procurement System Built Around the Way Teams Already Work
+                    1. Centralized Procurement Data
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    The platform brings together purchase-order data, supplier pricing, material information, procurement analytics, executive reporting, user permissions, audit records, and data reconciliation. This workflow automation platform applies{" "}
-                    <Link href="/solutions/manufacturing-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
-                      AI Automation for manufacturing
+                    Instead of switching between separate spreadsheets, staff check every purchase order, alignment rule, supplier rate change, and audit log in one place. Clear standardization builds a strong foundation for <strong>workflow automation</strong>, creating a central{" "}
+                    <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                      workflow automation platform
                     </Link>{" "}
-                    principles: standardizing how information enters the system, how records are matched, and how pricing changes are reviewed.
+                    that connects daily <strong>operations automation</strong> tasks across teams.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -613,20 +614,20 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <FileCheck style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    The 3-Step Smart Import Workflow
+                    2. 3-Stage Smart Import Procedure
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, marginBottom: "16px" }}>
-                    The most time-consuming part of the previous process was getting procurement data into a usable format. The 3-Step Smart Import Workflow turns a manual exercise into automated data processing:
+                    Entering buying data used to take 30–45 minutes per batch. ScalePods deployed <strong>intelligent process automation</strong> and structured <strong>business process automation tools</strong> to process batches in under 2 minutes (~95% time saved):
                   </p>
                   <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "10px" }}>
                     <li style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.5 }}>
-                      <strong style={{ color: "var(--color-text-bright)" }}>01 — COPY &amp; PASTE:</strong> Paste raw PO logs, rate details, and material breakdowns directly into the platform with zero re-keying.
+                      <strong style={{ color: "var(--color-text-bright)" }}>Stage 1 – Paste:</strong> Staff paste raw purchase order logs directly into the system, eliminating manual cell-by-cell data entry.
                     </li>
                     <li style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.5 }}>
-                      <strong style={{ color: "var(--color-text-bright)" }}>02 — SMART MATCH:</strong> Column matching algorithms reconcile incoming information against historical records.
+                      <strong style={{ color: "var(--color-text-bright)" }}>Stage 2 – Smart Align:</strong> Columns and line items automatically align against historical procurement records to detect modifications and support data governance.
                     </li>
-                    <li style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.5 }}>
-                      <strong style={{ color: "var(--color-text-bright)" }}>03 — CLASSIFY:</strong> Automatically flags records as New, Updated, or Matching in under 2 minutes (~95% processing time reduction).
+                    <li style={{ fontSize: "13.5px", color: "var(--color-text-bright)" }}>
+                      <strong style={{ color: "var(--color-text-bright)" }}>Stage 3 – Categorize:</strong> Every record is categorized automatically as <strong>New</strong> (never seen before), <strong>Updated</strong> (modified pricing/terms), or <strong>Aligned</strong> (matches historical entries).
                     </li>
                   </ul>
                 </div>
@@ -641,26 +642,26 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <AlertTriangle style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Price Variance Is Flagged Automatically
+                    3. Automatic Supplier Pricing Analysis
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, marginBottom: "14px", textAlign: "justify", textJustify: "inter-word" }}>
-                    Price tracking becomes difficult when procurement data spans thousands of items. The PR Order Request and Review Data modules identify supplier price changes the moment they enter the system:
+                    Checking supplier prices across thousands of materials manually is error-prone. Two automated tools support <strong>supply chain automation</strong> by making rate shifts clear immediately:
                   </p>
                   <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                     <div className="internal-panel" style={{ padding: "12px 16px", borderRadius: "10px" }}>
                       <div style={{ fontSize: "13.5px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "4px" }}>
-                        Multi-Change Item Analytics
+                        Multi-Change Item Analysis
                       </div>
                       <div style={{ fontSize: "12.5px", color: "var(--color-text-muted)" }}>
-                        Highlights materials and line items where supplier rates have shifted multiple times across procurement cycles.
+                        Flags materials whose supplier prices changed more than once across buying runs so staff can quickly inspect repeat variances.
                       </div>
                     </div>
                     <div className="internal-panel" style={{ padding: "12px 16px", borderRadius: "10px" }}>
                       <div style={{ fontSize: "13.5px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "4px" }}>
-                        High Price Variance Analytics
+                        High Price Variance Analysis
                       </div>
                       <div style={{ fontSize: "12.5px", color: "var(--color-text-muted)" }}>
-                        Pinpoints steep rate hikes to help procurement officers challenge an estimated 2–5% in unapproved price increases before payments compound.
+                        Identifies significant supplier rate increases so buyers can review estimated 2–5% unapproved price hikes before further spend occurs.
                       </div>
                     </div>
                   </div>
@@ -690,10 +691,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <BarChart3 style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    A Live View of Procurement Spend
+                    4. Live Procurement Data Visibility
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    The PR Quote Data Dashboard gives executives a centralized, live view of purchasing commitments. Instead of waiting two to three days for manually compiled reports, management accesses real-time KPI cards for Total Spend, Active Suppliers, and Total Line Items across daily, monthly, and yearly time horizons.
+                    Instead of waiting 2–3 days for manual reports, leadership monitors Total Spend, Active Suppliers, and Purchase Order Line Items across daily, monthly, and yearly horizons in the PR Quote Data Dashboard—demonstrating how <strong>business AI solutions</strong> and <strong>AI and manufacturing</strong> data connectivity enhance executive oversight.
                   </p>
                 </div>
               </div>
@@ -802,15 +803,15 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
             {/* 9 Workflow Step Badges */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
               {[
-                { step: "01", title: "Import", desc: "Raw PO logs, rate details, and material breakdowns enter the platform." },
-                { step: "02", title: "Match", desc: "Smart column matching reconciles incoming data with existing records." },
-                { step: "03", title: "Classify", desc: "Records are automatically identified as new, updated, or matching." },
-                { step: "04", title: "Analyze", desc: "Supplier rates and procurement information are analyzed for changes." },
-                { step: "05", title: "Flag", desc: "High Price Variance and Multi-Change Item analytics highlight cost shifts." },
-                { step: "06", title: "Report", desc: "Executive dashboards provide real-time visibility into spend and suppliers." },
-                { step: "07", title: "Control", desc: "Role-Based Access Control determines who views or modifies data." },
-                { step: "08", title: "Audit", desc: "The AI-powered audit system records all procurement activities." },
-                { step: "09", title: "Decide", desc: "Teams investigate discrepancies and make faster purchasing decisions." }
+                { step: "01", title: "Input", desc: "Original data on purchase orders, suppliers, and materials enters the platform." },
+                { step: "02", title: "Align", desc: "New columns and records are automatically aligned with existing procurement data." },
+                { step: "03", title: "Categorize", desc: "Records are labeled clearly as new, updated, or aligned." },
+                { step: "04", title: "Analyze", desc: "Supplier pricing and procurement rates are analyzed to spot variations." },
+                { step: "05", title: "Highlight", desc: "Multi-Change Item and High Price Variance analyses surface items needing review." },
+                { step: "06", title: "Report", desc: "Executive dashboards show total spend, active suppliers, and PO line items live." },
+                { step: "07", title: "Access Control", desc: "Role-Based Access Control governs who can view or amend purchasing records." },
+                { step: "08", title: "Audit", desc: "The AI-based audit function logs every data and alignment modification." },
+                { step: "09", title: "Decide", desc: "Teams review flagged variations and make faster, evidence-backed decisions." }
               ].map((item) => (
                 <div 
                   key={item.step} 
@@ -990,7 +991,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              Why ScalePods?
+              Why Choose ScalePods for Procurement Automation?
             </h2>
             <p style={{
               fontSize: "16px",
@@ -1001,7 +1002,19 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Excel wasn't the problem by itself. The problem was asking spreadsheets to perform the work of a connected procurement system.
+              For organizations scaling past manual spreadsheets, <strong>automation tools for business</strong> connect routine tasks and information so teams can <strong>automate business operations</strong> smoothly. Explore our{" "}
+              <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                ScalePods Operations Workflow Automation solution page
+              </Link>
+              , read how{" "}
+              <Link href="/resources/blog/business-process-automation-ai-replace-manual-workflows" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                AI business process automation
+              </Link>{" "}
+              eliminates manual bottlenecks, or explore our{" "}
+              <Link href="/resources/blog/operations-automation-guide-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                Operations Automation Guide for 2026
+              </Link>
+              .
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -1016,10 +1029,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 gap: "10px"
               }}>
                 <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
-                  The Spreadsheet Wasn't the Real Problem
+                  Built Around Real Business Workflows
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  As purchasing data grows across thousands of construction items, manual spreadsheets make manufacturing operations, supply chain tracking, and reporting increasingly difficult to manage. ScalePods built the missing operational layer between raw procurement data and executive decisions.
+                  ScalePods integrates purchase order ingestion, supplier pricing analysis, procurement reporting, and auditing inside a centralized platform—solving real operational friction rather than forcing teams into rigid generic tools.
                 </p>
               </div>
 
@@ -1034,10 +1047,14 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 gap: "10px"
               }}>
                 <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
-                  Automation That Works With the Existing Data
+                  Manufacturing &amp; Supply Chain Readiness
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  The biggest advantage isn't simply moving away from Excel. It's creating an intelligent system that imports procurement data, matches existing records, identifies price changes, flags variance, controls access, and preserves audit trails without disrupting how teams already operate.
+                  For construction and industrial leaders managing high PO volumes and supplier quotes, our{" "}
+                  <Link href="/solutions/manufacturing-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                    AI Automation for Manufacturing solution
+                  </Link>{" "}
+                  connects data cleanly across purchasing and operations.
                 </p>
               </div>
             </div>
@@ -1091,7 +1108,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 marginBottom: "16px",
                 letterSpacing: "-0.02em"
               }}>
-                Ready to Automate Your Procurement Operations?
+                Make Procurement More Efficient
               </h3>
               
               <p style={{
@@ -1103,7 +1120,11 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 marginLeft: "auto",
                 marginRight: "auto"
               }}>
-                Stop letting critical purchasing data disappear into spreadsheets. Build a centralized workflow automation platform that connects procurement data, supplier pricing, reporting, access control, and operational visibility in one place.
+                If your team spends too much time on purchase orders, price checks, or reports, explore our{" "}
+                <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                  ScalePods Operations Workflow Automation page
+                </Link>{" "}
+                to see how a centralized buying system cuts manual work and makes spend data easy to track.
               </p>
 
               <div style={{ display: "inline-block" }}>

@@ -113,42 +113,42 @@ const opsJsonLd = {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is enterprise operations and process workflow automation?",
+          "name": "What is document audit automation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Enterprise operations and process workflow automation replaces manual data entry, disconnected spreadsheets, and sluggish email approvals with intelligent, automated execution pipelines. ScalePods builds tailored architectures that ingest unstructured documents (invoices, POs, contracts), route tasks cross-departmentally via logic decision trees, and synchronize directly with core ERPs, WMS, and CRMs without human latency or data entry errors."
+            "text": "Document audit automation uses technology and AI to check, validate, and compare business records such as supplier invoices, E-Way Bills, Lorry Receipts (LR), and Goods Received Notes (GRN). The system extracts information from each document, checks it against other records while handling varying date formats and supplier name variations, and highlights issues like GSTIN mismatches and missing details. Unlike manual spot-checking, automated checks cover every transaction."
           }
         },
         {
           "@type": "Question",
-          "name": "How does intelligent process automation (IPA) differ from traditional RPA or manual work?",
+          "name": "What are the benefits of audit automation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Traditional RPA relies on brittle screen-scraping and static rules that break whenever document formats or software UIs change. Intelligent Process Automation (IPA) integrates advanced AI vision parsing and contextual decision engines that comprehend variable layouts, extract unstructured information with precision, normalize disparate data formats, and self-heal across unexpected edge cases. Normal records process automatically in seconds, while rare discrepancies route to human reviewers."
+            "text": "Audit automation helps businesses reduce compliance risks and speed up operational work. It reduces manual data entry, checks documents across every transaction, verifies more than 14 fields including HSN codes, weight, and tax details, completes checks in under 60 seconds per transaction, reduces manual document comparison time by up to 90%, and identifies errors before they affect operations."
           }
         },
         {
           "@type": "Question",
-          "name": "How secure is enterprise operational data when using ScalePods automation tools?",
+          "name": "How secure is my data when using AI automation tools?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ScalePods protects enterprise operational data using end-to-end encryption in transit and at rest, zero-retention private tenancies, and strict role-based access controls. Proprietary financial records, supplier contracts, and internal databases are never used to train public AI models. All automated steps, approvals, and exception overrides generate immutable, timestamped audit logs to maintain regulatory compliance."
+            "text": "Data security is an important part of enterprise automation. AI automation tools can use encryption, role-based access controls, and isolated data processing environments to protect business information. ScalePods uses secure workflows and access controls to support the audit process and ensures proprietary records are never used to train public AI models."
           }
         },
         {
           "@type": "Question",
-          "name": "Can Operations Pod integrate with our existing ERP, WMS, CRM, and internal databases?",
+          "name": "Can Operations Pod work for businesses outside steel and manufacturing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Operations Pod is built to sit natively atop your existing technology stack without requiring you to rip and replace legacy software. It connects seamlessly via standard REST APIs, webhooks, and secure database connectors with major ERPs (SAP, Oracle, NetSuite, Microsoft Dynamics), logistics systems, WMS platforms, accounting systems (Tally, QuickBooks, Zoho Books), and CRMs."
+            "text": "Yes. Operations Pod can support businesses that handle large volumes of logistics, procurement, and supply chain documents—comparing quantities, dates, and supplier information across industries including FMCG, retail distribution, logistics, pharmaceuticals, and manufacturing."
           }
         },
         {
           "@type": "Question",
-          "name": "How does exception routing and the approval audit trail work?",
+          "name": "How does the approval and audit trail system work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When the automated ingestion engine detects data anomalies—such as tax ID mismatches, line-item price variances exceeding predefined tolerances, or missing compliance certificates—the system automatically flags the record as an exception. It presents managers with a unified, dual-view comparison highlighting the discrepancy and enables one-click approval or rejection. Every decision is logged with an immutable timestamp and user identifier for complete accountability."
+            "text": "The approval system gives decision-makers a central place to review audit results. When a transaction is checked, users can view a summary alongside underlying records, then approve or reject with one click. The system records each decision with a timestamp and user details, creating a searchable history for every shipment."
           }
         }
       ]

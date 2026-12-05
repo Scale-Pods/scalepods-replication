@@ -671,7 +671,10 @@ export default function ZVSteelsCaseStudy({ faqs }: ZVSteelsProps) {
                   marginBottom: "12px",
                   lineHeight: 1.3
                 }}>
-                  System 3: Operations Automation Software &amp; Sales Process Automation with a Sales Automation Platform
+                  System 3: Operations Automation Software &amp; Sales Process Automation with a{" "}
+                  <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                    Sales Automation Platform
+                  </Link>
                 </h3>
 
                 <p style={{
