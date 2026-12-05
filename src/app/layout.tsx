@@ -144,7 +144,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark" data-theme="dark" suppressHydrationWarning data-scroll-behavior="smooth">
       <head>
-        <JsonLd data={globalSchema} />
+        <JsonLd id="scalepods-global-jsonld" data={globalSchema} />
 
       </head>
       <body

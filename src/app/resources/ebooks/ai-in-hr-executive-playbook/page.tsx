@@ -243,6 +243,7 @@ export default function AIinHREbookPage() {
     <div style={{ background: "var(--color-bg-page)", minHeight: "100vh", color: "var(--color-text-body)" }}>
       {/* Structured Data Script */}
       <script
+        id="ebook-hr-playbook-faq-jsonld"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />

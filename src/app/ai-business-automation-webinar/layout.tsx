@@ -159,7 +159,7 @@ export default function WebinarLayout({
 }) {
   return (
     <>
-      <JsonLd data={webinarSchema} />
+      <JsonLd id="webinar-page-jsonld" data={webinarSchema} />
       {children}
     </>
   );

@@ -8,6 +8,12 @@ import { BLOG_SLUG_DB_ALIASES, EXCLUDED_BLOG_SLUGS } from "@/lib/slugConfig";
 import BlogFaqAccordion from "@/components/ui/BlogFaqAccordion";
 import BlogBodyClient, { BlogHeroImage } from "@/components/ui/BlogBodyClient";
 import JsonLd from "@/components/SEO/JsonLd";
+import {
+  ARTICLE_DATE_MODIFIED,
+  CASE_STUDY_IMAGES,
+  buildArticleSchemaGraph,
+  toIsoDate,
+} from "@/lib/seoSchema";
 import { BeamsBackground } from "@/components/ui/beams-background";
 import ZVSteelsCaseStudy from "@/components/case-studies/ZVSteelsCaseStudy";
 import ASquaredCaseStudy from "@/components/case-studies/ASquaredCaseStudy";
@@ -150,7 +156,10 @@ export default async function ArticlePageRenderer({
       displayData = {
         title: post.title,
         excerpt: post.excerpt,
+        metaDescription: bodyMeta.metaDescription || post.excerpt,
         date: new Date(post.published_at).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }),
+        rawDate: post.published_at,
+        rawDateModified: bodyMeta.dateModified || post.updated_at,
         category: post.category || "Article",
         image: post.hero_image,
         imageDark: post.hero_image_dark || bodyMeta.bannerUrlDark || bodyMeta.banner_url_dark || post.hero_image,
@@ -179,49 +188,44 @@ export default async function ArticlePageRenderer({
     ? `https://www.scalepods.co/resources/case-studies/${slug}`
     : `https://www.scalepods.co/resources/blog/${slug}`;
 
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    mainEntityOfPage: {
-      "@type": "WebPage",
-      "@id": pageCanonicalUrl,
-    },
-    headline: displayData.title,
-    description: displayData.excerpt,
-    image: (displayData.image || "").startsWith("http")
-      ? displayData.image
-      : `https://www.scalepods.co${displayData.image || "/scalepods-logo.png"}`,
-    datePublished: displayData.date ? new Date(displayData.date).toISOString() : new Date().toISOString(),
-    author: {
-      "@type": "Organization",
-      name: "ScalePods",
-      url: "https://www.scalepods.co",
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "ScalePods",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.scalepods.co/scalepods-logo.png",
-      },
-    },
-  };
+  const sectionImages = Array.isArray(displayData.sections)
+    ? displayData.sections.flatMap((s: any) =>
+        [s?.image, s?.imageDark, s?.imageLight].filter(
+          (v): v is string => typeof v === "string" && v.trim().length > 0
+        )
+      )
+    : [];
 
-  const faqSchema =
-    displayData.faqs && displayData.faqs.length > 0
-      ? {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: displayData.faqs.map((f: any) => ({
-            "@type": "Question",
-            name: f.q,
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: f.a,
-            },
-          })),
-        }
-      : null;
+  const schemaImages = [
+    displayData.image,
+    displayData.imageDark,
+    displayData.imageLight,
+    ...(CASE_STUDY_IMAGES[slug] || []),
+    ...sectionImages,
+  ].filter((v): v is string => typeof v === "string" && v.trim().length > 0);
+
+  const normalizedSchemaFaqs = Array.isArray(displayData.faqs)
+    ? displayData.faqs.map((f: any) => ({
+        q: String(f?.q ?? f?.question ?? ""),
+        a: String(f?.a ?? f?.answer ?? ""),
+      }))
+    : [];
+
+  const datePublished = toIsoDate(displayData.rawDate || displayData.date);
+  const dateModified =
+    toIsoDate(displayData.rawDateModified || ARTICLE_DATE_MODIFIED[slug]) ||
+    datePublished;
+
+  const articleGraph = buildArticleSchemaGraph({
+    canonicalUrl: pageCanonicalUrl,
+    isCaseStudy: isCaseStudyPost,
+    title: displayData.title,
+    description: displayData.metaDescription || displayData.excerpt || "",
+    images: schemaImages,
+    datePublished,
+    dateModified,
+    faqs: normalizedSchemaFaqs,
+  });
 
   const isLotusManorCaseStudy = slug === "lotus-manor-real-estate-sales-automation-dubai";
   const isZVSteelsCaseStudy = slug === "zv-steels-recruitment-automation-tool";
@@ -252,8 +256,7 @@ export default async function ArticlePageRenderer({
 
   return (
     <main style={{ minHeight: "100vh", color: "var(--color-text-body)" }}>
-      <JsonLd data={articleSchema} />
-      {faqSchema && <JsonLd data={faqSchema} />}
+      <JsonLd id="article-jsonld" data={articleGraph} />
       <style>{`
         .workflow-preview-dark { display: none !important; }
         .workflow-preview-light { display: block !important; }
