@@ -1436,7 +1436,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "The Results",
-        body: "By centralizing procurement into one system, Lootah achieved measurable improvements:\n\n• ~95% Faster Batch Processing: Cut PO processing time from 30–45 minutes to under 2 minutes.\n• 2–5% Unapproved Price Increases Flagged: Surfacing hidden supplier rate shifts early for buyer review.\n• Instant Live Visibility: Eliminating 2–3 day waits for manual procurement reports.\n• Strengthened Data Governance: Enforcing role permissions and immutable audit trails across every PO cycle."
+        body: "By centralizing procurement into one system, Lootah achieved measurable improvements:\n\n• ~95% Faster Batch Processing: Cut PO processing time from 30–45 minutes to under 2 minutes.\n• 2–5% Unapproved Price Increases Flagged: Surfacing hidden supplier rate shifts early for buyer review (note: estimated price increases flagged for analysis, not a definite cost-saving figure).\n• Instant Live Visibility: Eliminating 2–3 day waits for manual procurement reports.\n• Strengthened Data Governance: Enforcing role permissions and immutable audit trails across every PO cycle."
       }
     ],
     faqs: [
@@ -1560,7 +1560,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Outcomes: Faster Replies & Less Admin",
-        body: "Across comparable brokerage rollouts, Growth OS delivers:\n\n• Under 2 Minutes Query Reply: Down from a 4-hour manual average.\n• 35% Increase in Booking Arrangements: More qualified prospects converted straight to agent calendars.\n• 8–10 Hours Admin Saved per Deal: Eliminating manual status updates and checklist chasing.\n• ~90% Fewer Missed Deadlines: Proactive milestone alerts keeping deals on track.\n• 5–7 Hours/Week Saved for Senior Staff: AI coach resolving ~60% of routine agent inquiries while agent onboarding drops below 10 days."
+        body: "Across comparable brokerage rollouts, Growth OS delivers:\n\n• Under 2 Minutes Query Reply: Down from a 4-hour manual average.\n• 35% Increase in Booking Arrangements: More qualified prospects converted straight to agent calendars.\n• 8–10 Hours Admin Saved per Deal: Eliminating manual status updates and checklist chasing.\n• ~90% Fewer Missed Deadlines: Proactive milestone alerts keeping deals on track.\n• 5–7 Hours/Week Saved for Senior Staff: AI coach resolving ~60% of routine agent inquiries while agent onboarding drops below 10 days.\n\nNote: These outcome figures are estimates based on similar real estate business projects; actual results depend on business processes, query volume, setup, and staff use."
       }
     ],
     faqs: [
@@ -1614,7 +1614,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "The Results",
-        body: "All four operational areas achieved verifiable gains:\n\n• Talent OS: 74% less CV review time, 41% fewer interview no-shows, 14-day offers, <1-hour onboarding, 3x candidate capacity.\n• Growth OS (Sales): Under 2-minute lead responses, 38% more booked appointments, 44% fewer no-shows, 27% lower CPL, 3.2x pipeline value.\n• Growth OS (Marketing): Content planning under 6 hours, 58% faster approvals, 3x output, 22% higher engagement, 19% lower lead cost.\n• Financial OS: 70% lower daily processing time, >90% auto-reconciled bank transactions, 18% lower DSO, and 5-day month-end close across 17 businesses.\n\nExplore the business case further in [AI Automation ROI: Real Business Impact](/resources/blog/ai-automation-roi-real-business-impact)."
+        body: "All four operational areas achieved verifiable gains:\n\n• Talent OS: 74% less CV review time, 41% fewer interview no-shows, 14-day offers, <1-hour onboarding, 3x candidate capacity.\n• Growth OS (Sales): Under 2-minute lead responses, 38% more booked appointments, 44% fewer no-shows, 27% lower CPL, 3.2x pipeline value.\n• Growth OS (Marketing): Content planning under 6 hours, 58% faster approvals, 3x output, 22% higher engagement, 19% lower lead cost.\n• Financial OS: 70% lower daily processing time, >90% auto-reconciled bank transactions, 18% lower DSO, and a 50% faster month-end close (4 days sooner, down from 9 days to 5 days) across 17 businesses.\n\nNote: Figures relate to live campaigns and multi-business implementations for Victory Energy compared against pre-automation performance. Explore the business case further in [AI Automation ROI: Real Business Impact](/resources/blog/ai-automation-roi-real-business-impact)."
       }
     ],
     faqs: [
@@ -1648,7 +1648,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "What were the primary ROI metrics achieved by Victory Energy?",
-        a: "Results included a 74% reduction in resume screening time, a 38% increase in booked sales appointments, a 65% reduction in manual marketing production hours, 70% less routine finance processing time, and shortening month-end close from 9 days to 5 days across 17 entities."
+        a: "Results included a 74% reduction in resume screening time (under 3 minutes per CV), a 38% increase in booked sales appointments, marketing content planning cut from 5 days to under 6 hours with 58% quicker approvals, 70% less routine financial processing time, and a 50% reduction in month-end close time from 9 days to 5 days across 17 businesses."
       }
     ]
   },
@@ -1735,32 +1735,32 @@ export const blogPosts: BlogPost[] = [
     ],
     faqs: [
       {
-        q: "1. What is an AI-led clinic lead generation tool?",
-        a: "An AI-led clinic lead generation tool helps businesses discover and contact prospective clinics—collecting clinic data, finding social profiles and contact details, creating personalized outreach messages, managing automated follow-ups, qualifying interested leads via BANT, and syncing bookings into Pipedrive CRM and Calendly."
+        q: "1. What Is an AI-led Clinic Lead Generation Tool?",
+        a: "An AI-led clinic lead generation tool helps businesses find and contact potential clinic customers—collecting and reviewing clinic data, finding social media profiles and contact details, creating personal messages, managing follow-ups, and qualifying leads. In Miguel's project, the tool also connected LinkedIn, Pipedrive CRM, and Calendly."
       },
       {
-        q: "2. How were 47 clinics identified?",
-        a: "A central sheet defined the target cities and clinic categories. An automated scraper collected clinic records from public and commercial directories while licensed data tools added social media links and staff contacts—identifying and processing 47 of 50 target clinics automatically, with 3 flagged for manual review."
+        q: "2. How Were 47 Clinics Identified?",
+        a: "A central sheet was used to select the areas and clinic types. An automated scraper collected clinic data from open and commercial directories while licensed data tools added social media profiles and staff contact details. In total, 47 of the 50 target clinics were fully identified and processed, with 3 clinic records marked for manual review."
       },
       {
-        q: "3. How did AI create personalized messages for clinics?",
-        a: "The AI reviewed each clinic's website and recent social posts to extract services, positioning, staff credentials, and clinic achievements—generating tailored opening hooks that a human team member reviewed and approved before sending."
+        q: "3. How Did AI Create Personal Messages for Clinics?",
+        a: "The AI reviewed clinic websites and recent social media posts looking for services, how each clinic presents its services, staff profiles and qualifications, and clinic achievements. It used those details to create a personal introductory message, and a staff member then reviewed, approved, or changed each message."
       },
       {
-        q: "4. How was LinkedIn engagement managed?",
-        a: "Approved messages were sent via Unipile's LinkedIn API using randomized timing and strict daily caps of 15–20 actions per account. While no technical setup guarantees permanent platform immunity, these limits gave the team tighter outreach control with zero accounts restricted during the pilot."
+        q: "4. How Was LinkedIn Engagement Managed?",
+        a: "Approved messages were sent using Unipile's LinkedIn API with a daily limit of around 15–20 actions per account sent at randomized intervals. While these limits gave the team tighter control over outreach with zero accounts restricted during the pilot, they cannot guarantee that LinkedIn will never restrict an account."
       },
       {
-        q: "5. How did the AI Concierge qualify leads using BANT?",
-        a: "When a clinic expressed interest, the AI Concierge responded in under 60 seconds to qualify Budget, Authority, Need, and Timeline conversationally—then passed verified qualification details directly into Pipedrive CRM."
+        q: "5. How Did the AI Concierge Qualify Leads Using BANT?",
+        a: "When a clinic showed interest, the AI Concierge replied in under 60 seconds and used the BANT method to check Budget, Authority, Need, and Timeline conversationally—sending verified qualification details directly to Pipedrive CRM."
       },
       {
-        q: "6. What tools were integrated into the lead generation workflow?",
-        a: "The workflow connected Unipile (LinkedIn outreach), Pipedrive CRM (lead and qualification tracking), Calendly (appointment booking), a central targeting sheet, and AI models to personalize outreach, filter out-of-office replies, and qualify buyers."
+        q: "6. What Tools Were Used in the Lead Generation Tool?",
+        a: "The workflow connected Unipile (LinkedIn activity), Pipedrive CRM (lead and qualification storage), Calendly (appointment booking), a central targeting sheet (target areas, clinic types, and input details), and AI models to personalise messages, classify replies, and qualify buyers."
       },
       {
-        q: "7. Can this lead generation tool scale to additional regions and markets?",
-        a: "Yes. Miguel can target new geographic areas or clinic types simply by adding rows to the central control sheet—and the same outbound architecture can be adapted across other B2B verticals."
+        q: "7. Can This Lead Generation Tool Be Used in More Areas?",
+        a: "Yes. Miguel could add new areas and clinic types through the central sheet so the same process could find clinics, enhance their data, create personal messages, and manage outreach. The same approach can also support lead generation across other B2B markets."
       }
     ]
   },

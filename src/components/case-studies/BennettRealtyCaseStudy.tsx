@@ -169,10 +169,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
           {/* Metric 1 */}
           <div className="w-[48%] md:w-auto flex flex-col items-start text-left">
             <div style={{ fontSize: "clamp(32px, 3.5vw, 42px)", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px", letterSpacing: "-0.02em" }}>
-              &lt; <AnimatedMetric value={2} suffix=" Mins" />
+              Under 2 Mins
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              Target time to respond to leads
+              Faster response time
             </div>
           </div>
 
@@ -182,7 +182,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               +<AnimatedMetric value={35} suffix="%" />
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
-              Increase in booked appointments
+              Increase in bookings
             </div>
           </div>
 
@@ -192,7 +192,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               <AnimatedMetric value={8} suffix="–10 Hrs" />
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              Time saved on each transaction
+              Saved per property transaction
             </div>
           </div>
 
@@ -202,7 +202,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               ~<AnimatedMetric value={90} suffix="%" />
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              Potential decrease in missing deadlines
+              Fewer missed transaction deadlines
             </div>
           </div>
         </div>
@@ -464,7 +464,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               }}>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    2. Agents Spent Too Much Time on Admin
+                    2. Agents Spend Too Much Time on Admin
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     Entering client details, updating records, sending reminders, and tracking follow-ups pulled agents away from closing deals. A <strong>CRM for real estate</strong> teams combined with automated <strong>real estate lead management</strong> removes repetitive data work and frees agents for high-value conversations.
@@ -542,7 +542,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              The Solution: Bennett Realty Growth OS
+              Solution – Bennett Realty Growth OS
             </h2>
             
             <p style={{
@@ -657,7 +657,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              The 9-Stage Growth Workflow: From Lead Generation to Closed Transaction
+              9-Stage Process – From Lead Generation to Deal Completion
             </h2>
             <p style={{
               fontSize: "16px",
@@ -668,21 +668,21 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              The Growth OS connects the brokerage&apos;s commercial parts through a planned 9-stage operational process:
+              Bennett Realty Growth OS links nine key operational stages—connecting <strong>real estate lead generation</strong>, <strong>real estate lead management</strong>, property deals, and agent support in one unified process:
             </p>
 
             {/* 9 Workflow Step Pills Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
               {[
-                { step: "01", title: "Generate", desc: "Collects client queries across websites, landing pages, Meta ads, and SMS inside one real estate lead generation system." },
-                { step: "02", title: "Resolve", desc: "Uses chat and SMS automation to reply within 2 minutes while client interest is highest." },
-                { step: "03", title: "Assess", desc: "Qualifies buying/selling intent, budget, property type, and mortgage pre-approval for organized real estate lead management." },
-                { step: "04", title: "Arrange", desc: "Enables qualified prospects to book consultations and property viewings via an integrated calendar." },
-                { step: "05", title: "Engage", desc: "Runs automated email and text real estate lead nurturing so early-stage prospects never go cold." },
-                { step: "06", title: "Manage", desc: "Tracks inspection dates, appraisals, and closing documents while notifying stakeholders automatically." },
-                { step: "07", title: "Coach", desc: "Provides 24/7 AI-based guidance on real estate workflows, contracts, and compliance rules." },
-                { step: "08", title: "Recruit", desc: "Screens agent candidates, sends onboarding forms, and books interviews to accelerate hiring." },
-                { step: "09", title: "Ensure Uniformity", desc: "Repurposes media across channels while live dashboards give managers clear visibility into operations." }
+                { step: "01", title: "STEP 01 – Generate", desc: "Collects client queries across websites, landing pages, Meta ads, and SMS inside one real estate lead generation system." },
+                { step: "02", title: "STEP 02 – Resolve", desc: "Uses chat and text tools to reply ideally within 2 minutes while client interest is highest." },
+                { step: "03", title: "STEP 03 – Assess", desc: "Asks questions on buy/sell intent, budget, property type, and mortgage pre-approval for organized real estate lead management." },
+                { step: "04", title: "STEP 04 – Arrange", desc: "Clients book meetings or property viewings directly through the integrated agent calendar." },
+                { step: "05", title: "STEP 05 – Engage", desc: "Uses automated email and text real estate lead nurturing so early-stage buyers and sellers never go cold." },
+                { step: "06", title: "STEP 06 – Manage", desc: "Tracks inspection dates, appraisals, and closing documents while sending alerts to keep everyone updated." },
+                { step: "07", title: "STEP 07 – Coach", desc: "Gives agents 24/7 AI-based guidance on real estate workflows, contracts, and compliance rules." },
+                { step: "08", title: "STEP 08 – Recruit", desc: "Checks candidates, sends forms, and automates interview booking to speed up hiring and onboarding." },
+                { step: "09", title: "STEP 09 – Ensure Uniformity", desc: "Reuses and shares media across channels while live dashboards help managers spot areas needing action." }
               ].map((item) => (
                 <div 
                   key={item.step} 
@@ -755,7 +755,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              The Results: Performance Benchmarks and Brokerage Capacity
+              Outcomes – Faster Query Replies and Less Admin
             </h2>
             
             <p style={{
@@ -767,7 +767,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Based on comparative brokerage rollouts, Bennett Realty Growth OS demonstrates how structured workflow automation eliminates administrative ceilings and accelerates revenue generation:
+              Bennett Realty Growth OS helped address the brokerage&apos;s key issues—making it faster to reply to client queries, manage property deals, and reduce administrative labour:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -783,10 +783,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Faster lead response
+                    Under 2 Minutes
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Target lead reply times dropped from an average of four hours to under 2 minutes, engaging prospects while their purchasing intent is highest.
+                    Average query reply times fell from 4 hours to under 2 minutes—helping Bennett Realty reach prospective buyers and sellers sooner while they were still keen.
                   </p>
                 </div>
               </div>
@@ -803,10 +803,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    More appointment booking opportunities
+                    35% Increase in Booking Arrangements
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Consistent follow-up cadences and instant calendar reservation converted 35% more incoming inquiries into scheduled consultations.
+                    Faster replies and clearer client updates helped increase booking arrangements by 35%, allowing agents to speak with more buyers and sellers about their property needs.
                   </p>
                 </div>
               </div>
@@ -823,10 +823,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Less manual transaction administration
+                    8–10 Hours Saved
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Automated status broadcasts and proactive task reminders saved 8–10 administrative hours per transaction on document chasing and updates.
+                    Automation helped Bennett Realty manage property deals with less manual effort—saving around 8–10 hours of admin time per property deal on document checks and routine updates.
                   </p>
                 </div>
               </div>
@@ -843,10 +843,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Fewer missed transaction deadlines
+                    Around 90% Fewer Missed Deadlines
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Proactive background milestone alerts provided close to a 90% reduction in missed deadline incidents across buyer and seller files.
+                    Automated tracking of key dates, inspection contingencies, and alerts helped staff act on time—reducing missed deadlines across property deals by around 90%.
                   </p>
                 </div>
               </div>
@@ -862,10 +862,10 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 gap: "8px"
               }}>
                 <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
-                  Beyond the headline metrics: Leadership time and agent onboarding
+                  Additional Benefits – Agent Training and Hiring
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  In addition to core sales and transaction gains, the AI coaching assistant resolved ~60% of routine procedural questions, freeing 5–7 hours of weekly leadership time. Furthermore, automated recruitment workflows compressed new agent screening and onboarding timelines from three weeks to under 10 days.
+                  The system also helped with agent training and hiring. The AI-based coach resolved around 60% of common agent queries—saving senior staff around 5–7 hours each week—while automated candidate checking, form delivery, and interview booking reduced new agent onboarding time from 3 weeks to under 10 days.
                 </p>
               </div>
             </div>
@@ -882,7 +882,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
             }}>
               <Info style={{ width: "18px", height: "18px", color: "var(--color-blue-mid)", flexShrink: 0, marginTop: "2px" }} />
               <div style={{ fontSize: "12.5px", color: "var(--color-text-muted)", lineHeight: 1.5 }}>
-                <strong style={{ color: "var(--color-text-bright)" }}>Measurement note:</strong> Figures represent indicative benchmarks from comparable brokerage rollouts. Voice outreach benchmarks indicate potential for 15–20 additional booked calls per agent each month based on 20–25% qualified contacts.
+                <strong style={{ color: "var(--color-text-bright)" }}>Note:</strong> These outcome figures are estimates based on similar real estate business projects. Actual results may vary depending on business processes, the number of client queries, system setup, and staff use.
               </div>
             </div>
           </div>
@@ -900,7 +900,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              Why ScalePods for Real Estate Workflow Automation?
+              Why Choose ScalePods for Real Estate Business Process Automation?
             </h2>
             <p style={{
               fontSize: "16px",
@@ -990,7 +990,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               marginBottom: "32px",
               letterSpacing: "-0.02em"
             }}>
-              FAQs About Real Estate Workflow Automation
+              FAQs – Real Estate Business Process Automation
             </h2>
             <BlogFaqAccordion faqData={activeFaqs} />
           </div>

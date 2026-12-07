@@ -313,7 +313,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               letterSpacing: "0.05em",
               marginBottom: "8px"
             }}>
-              About MACRO Media &amp; Macro Studio
+              About MACRO Media and Macro Studio
             </h4>
             <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
               MACRO is a Los Angeles-based media and entertainment company spanning film, television, and digital content. ScalePods partnered with MACRO&apos;s finance leaders to build Macro Studio—showing how <strong>business process automation tools</strong> help multi-location teams coordinate procedures, deadlines, reviews, and close tracking in one secure application.
@@ -481,7 +481,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    1. The Previous Finance File Was Built for Individual Use Only
+                    1. The Previous Finance File Was Designed for Individual Use Only
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     Data lived locally in browser storage, so updates made by one user were invisible to teammates unless files were manually exchanged. Using shared <strong>automation tools for business</strong> keeps critical process records consistent in one centralized location.
@@ -505,7 +505,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    2. Finance Data Required Stronger Security &amp; Ownership
+                    2. Finance Data Requires Increased Security
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     The legacy file lacked user authentication, edit vs. review permissions, and consistent owner/deadline tracking. <strong>Intelligent automation tools</strong> help teams manage recurring close steps while keeping access and responsibilities clearly defined.
@@ -529,7 +529,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    3. Multi-Location Teams Needed Real-Time Updates
+                    3. Multi-Location Teams Require Real-Time Updates
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     With finance teams split between Los Angeles and the Philippines across time zones, waiting for manual file transfers delayed dependent close tasks. MACRO needed a shared cloud web app where every authorized staff member sees updates immediately.
@@ -552,7 +552,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              Our Solution: Turning the Prototype Into Macro Studio
+              The Solution: Converting the Previous Finance File into Macro Studio
             </h2>
             
             <p style={{
@@ -579,10 +579,10 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     <Workflow style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Turning the Prototype Into Macro Studio
+                    1. Work Guide &amp; 2. Monthly Close Tracker
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Macro Studio unified two core workflows inside one secure portal: a centralized <strong>Work Guide</strong> containing MACRO&apos;s chart data and accounting procedures, paired with a live <strong>Monthly Close Tracker</strong> where process owners, statuses, and deadlines are coordinated without file handoffs.
+                    Macro Studio unified two core workflows inside one secure portal: a centralized <strong>1) Work Guide</strong> providing MACRO&apos;s chart data and accounting procedures in one place, paired with a shared <strong>2) Monthly Close Tracker</strong> where processes are coordinated, owners allocated, deadlines set, and progress monitored without file handoffs.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -610,7 +610,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     <Database style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    A Shared Database Replaced Exchanging Files
+                    1. A Cloud Database Was Introduced So Team Members Could Access Common Data
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
                     Replacing local browser storage with a shared cloud database ensures that every authorized user sees edits in less than 2 seconds—eliminating manual file sharing between Los Angeles and the Philippines.
@@ -627,7 +627,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     <Lock style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Login and User Roles Were Built Into the Application
+                    2. A Secure Login Facility Was Introduced to Regulate Team Member Access
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
                     Addressing the lack of security in the prototype, ScalePods implemented Clerk for corporate authentication and Role-Based Access Control (RBAC). Access is restricted strictly to verified company emails, with clear separation between Edit roles (for accounting staff making updates) and View roles (for management and oversight), ensuring confidential financial workflows remain protected.
@@ -658,7 +658,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     <CalendarCheck style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    A Clearer View of Monthly Close Tasks
+                    3. Process Owners Were Defined
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
                     Macro Studio assigns explicit owners, deadlines, statuses, and completion timestamps across all ~90 finance processes—alongside a maker-checker review workflow where managers track progress directly as part of modern <strong>operations automation</strong>.
@@ -675,7 +675,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     <Layers style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Automation Was Scheduled in Steps
+                    4. Gradual Automation Was Introduced
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
                     ScalePods applied <strong>intelligent process automation</strong> in deliberate stages: first building a dependable shared web app, real-time synchronization, and clear owner tracking—laying the foundation for subsequent automated approvals and reminder alerts.
@@ -705,7 +705,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              The 7-Step Workflow Architecture
+              The Seven Stage Workflow
             </h2>
             <p style={{
               fontSize: "16px",
@@ -716,19 +716,19 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Macro Studio coordinates MACRO&apos;s finance close across seven straightforward stages—demonstrating how <strong>workflow automation tools</strong> connect tasks and keep distributed teams aligned:
+              Macro Studio enables MACRO&apos;s finance close to be coordinated across seven straightforward stages—demonstrating how <strong>workflow automation tools</strong> connect tasks and keep distributed teams working from the same information:
             </p>
 
             {/* 7 Steps Horizontal/Grid Cards */}
             <div className="grid grid-cols-1 md:grid-cols-7 gap-3 mb-8">
               {[
-                { num: "01", name: "LOG IN", desc: "Team members log in using their authorized company email." },
-                { num: "02", name: "ACCESS", desc: "Open the common work guide and monthly close tracker." },
-                { num: "03", name: "ALLOCATE", desc: "Define explicit process owners and due dates." },
-                { num: "04", name: "EDIT", desc: "Staff update process status and close progress." },
-                { num: "05", name: "SYNCHRONIZE", desc: "Active users view edits in under 2 seconds." },
-                { num: "06", name: "COORDINATE", desc: "LA and Philippines teams coordinate from identical data." },
-                { num: "07", name: "EXTEND", desc: "Expand smoothly into automated approvals and alerts." },
+                { num: "01", name: "LOG IN", desc: "Team members log in using their authorised company email address." },
+                { num: "02", name: "ACCESS", desc: "Staff access the common work guide and monthly close tracker." },
+                { num: "03", name: "ALLOCATE", desc: "Process owners and deadlines can be defined." },
+                { num: "04", name: "EDIT", desc: "Members of staff edit process status and close progress." },
+                { num: "05", name: "SYNCHRONISE", desc: "Other current users view process edits in less than 2 seconds." },
+                { num: "06", name: "CO-ORDINATE", desc: "Teams in Los Angeles and the Philippines co-ordinate using common data." },
+                { num: "07", name: "EXTEND", desc: "Expand smoothly into additional automated functions such as approvals and alerts." },
               ].map((step, idx) => (
                 <div key={idx} className="premium-card" style={{ padding: "16px 12px", textAlign: "center" }}>
                   <span style={{ fontSize: "11px", fontWeight: 800, color: "var(--color-blue-mid)", display: "block", marginBottom: "4px" }}>
@@ -788,7 +788,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              The Results
+              The Outcomes: Enhanced Finance Function and Reduced Coordination Time
             </h2>
             <p style={{
               fontSize: "16px",
@@ -799,7 +799,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              Macro Studio went live as a shared web application, replacing the isolated browser prototype. Within the first month of live deployment, the team reported clear qualitative and quantitative improvements:
+              Macro Studio replaced MACRO&apos;s previous finance file with a collaborative online application. Within the first month of operation, MACRO saw measurable gains in coordination, data accessibility, and process monitoring—highlighting how <strong>AI business process automation</strong> improves operations without unnecessary complexity:
             </p>
 
             {/* 6 Results Cards Grid */}
@@ -807,78 +807,78 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               {/* Result 1 */}
               <div className="premium-card" style={{ padding: "28px" }}>
                 <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
-                  6 Concurrent Users
+                  Six Users
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Global Collaboration
+                  Improved Multi-Location Team Coordination
                 </h4>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
-                  The tracker seamlessly supported six concurrent users across onshore (Los Angeles) and offshore (Philippines) teams during the very first month of live operations.
+                  Six team members could work on Macro Studio simultaneously across Los Angeles and the Philippines, editing the common monthly close tracker without physical file sharing.
                 </p>
               </div>
 
               {/* Result 2 */}
               <div className="premium-card" style={{ padding: "28px" }}>
                 <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
-                  &lt; 2 Seconds
+                  Under 2 Seconds
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Sub-2s Synchronization
+                  Rapid Process Updates
                 </h4>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
-                  Task status updates and completion milestones synchronized across all logged-in team members in under two seconds, keeping everyone on identical information.
+                  Logged-in users could view process edits and completions in less than 2 seconds, ensuring every team member worked from identical, up-to-date information.
                 </p>
               </div>
 
               {/* Result 3 */}
               <div className="premium-card" style={{ padding: "28px" }}>
                 <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
-                  0 Incidents
+                  No Data Loss
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Zero Data Loss
+                  Enhanced Data Security
                 </h4>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
-                  Zero data loss incidents recorded during the first month after transitioning from volatile browser localStorage to an enterprise-grade cloud database.
+                  Throughout the first month of operation, zero data loss incidents occurred after shifting from local files to the shared cloud database—giving MACRO dependable data management.
                 </p>
               </div>
 
               {/* Result 4 */}
               <div className="premium-card" style={{ padding: "28px" }}>
                 <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
-                  100% Coverage
+                  100% Defined
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Complete Task Ownership
+                  Defined Roles and Responsibilities
                 </h4>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
-                  All ~90 monthly close tasks tracked in the application had assigned owners and explicit deadlines, up from partial and ambiguous coverage in the prototype.
+                  100% of process owners defined: around 90 MACRO finance processes gained explicit owners and deadlines so staff clearly recognized accountability for each workflow.
                 </p>
               </div>
 
               {/* Result 5 */}
               <div className="premium-card" style={{ padding: "28px" }}>
                 <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
-                  ~30% Less Time
+                  ~30% Reduction
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Coordination Efficiency
+                  Reduced Resources Dedicated to Coordination
                 </h4>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
-                  Teams reported an estimated 30% reduction in coordination overhead, eliminating repetitive email threads and file sharing just to confirm task progress.
+                  Because team members shared the same Macro Studio workspace, staff spent around 30% less coordination time exchanging files and sending status-check emails.
                 </p>
               </div>
 
               {/* Result 6 */}
               <div className="premium-card" style={{ padding: "28px" }}>
                 <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
-                  Strict RBAC
+                  Authorised Access
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Verified Authentication
+                  Improved Data Security &amp; Governance
                 </h4>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
-                  Access was locked down to verified corporate emails, establishing clean audit boundaries and protecting confidential financial information.
+                  Only team members with recognized corporate email addresses could log in, while separate Edit and View roles controlled who could modify or review finance data.
                 </p>
               </div>
             </div>
@@ -903,14 +903,14 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="premium-card" style={{ padding: "32px" }}>
                 <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                  The Team Didn&apos;t Need Another File. It Needed a Shared System.
+                  Why ScalePods? Developing a Suitable System
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                  MACRO didn&apos;t need another static spreadsheet—it needed a multi-location system supporting real-time sharing, secure authorization, fast updates, defined owners, and manager visibility. This is the essence of{" "}
+                  MACRO didn&apos;t need another static spreadsheet—it needed a collaborative multi-location system supporting real-time data sharing, secure authorisation, fast updates, defined process owners, and manager visibility. This is the essence of{" "}
                   <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
                     business operations automation
                   </Link>
-                  : pairing practical <strong>operations automation tools</strong> and{" "}
+                  : pairing practical <strong>operations automation tools</strong> and <strong>operations and automation</strong> strategies with{" "}
                   <Link href="/resources/blog/business-process-automation-ai-replace-manual-workflows" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
                     <strong>AI business process automation</strong>
                   </Link>{" "}
@@ -920,7 +920,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
 
               <div className="premium-card" style={{ padding: "32px" }}>
                 <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                  Develop a Robust System First, Then Expand Automation
+                  Develop a Robust System and Then Introduce Further Automation
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
                   By establishing Macro Studio&apos;s cloud database, RBAC security, and real-time sync first, MACRO built a reliable base for future approvals and alerts—an effective approach to <strong>automation in operations</strong>. For another cross-functional example, see{" "}

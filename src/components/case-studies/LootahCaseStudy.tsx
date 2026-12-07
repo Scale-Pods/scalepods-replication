@@ -426,7 +426,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              The Challenges
+              Challenge
             </h2>
             <p style={{
               fontSize: "16px",
@@ -505,7 +505,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 </div>
                 <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
                   <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    3. Senior Management Waited Days for Procurement Reports
+                    3. Senior Management Had to Wait Several Days for Procurement Reports
                   </h3>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     Leadership needed visibility into total procurement spend, active suppliers, PO line items, and material pricing—yet compiling consolidated spreadsheets took 2–3 days, leaving insights outdated on arrival. They required one central reporting dashboard.
@@ -579,7 +579,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <Workflow style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    1. Centralized Procurement Data
+                    1. Centralised Data
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
                     Instead of switching between separate spreadsheets, staff check every purchase order, alignment rule, supplier rate change, and audit log in one place. Clear standardization builds a strong foundation for <strong>workflow automation</strong>, creating a central{" "}
@@ -614,7 +614,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <FileCheck style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    2. 3-Stage Smart Import Procedure
+                    2. 3 Stage Smart Import Procedure
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, marginBottom: "16px" }}>
                     Entering buying data used to take 30–45 minutes per batch. ScalePods deployed <strong>intelligent process automation</strong> and structured <strong>business process automation tools</strong> to process batches in under 2 minutes (~95% time saved):
@@ -715,12 +715,17 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                   <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px", color: "var(--color-blue-mid)" }}>
                     <Lock style={{ width: "20px", height: "20px" }} />
                     <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                      Access Is Controlled by Role
+                      5. Access Controls
                     </h3>
                   </div>
-                  <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Three access levels are enforced: <strong>Admin</strong> (full control), <strong>Editor</strong> (procurement entry &amp; reconciliation), and <strong>Viewer</strong> (read-only visibility). This prevents procurement data from becoming an uncontrolled shared resource.
+                  <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: "0 0 10px 0", textAlign: "justify", textJustify: "inter-word" }}>
+                    Different staff members require tailored access controls across procurement data:
                   </p>
+                  <div style={{ fontSize: "12.5px", color: "var(--color-text-muted)", lineHeight: 1.55, display: "flex", flexDirection: "column", gap: "4px" }}>
+                    <div><strong style={{ color: "var(--color-text-bright)" }}>Admin:</strong> Full system access</div>
+                    <div><strong style={{ color: "var(--color-text-bright)" }}>Editor:</strong> Procurement data input and alignment</div>
+                    <div><strong style={{ color: "var(--color-text-bright)" }}>Viewer:</strong> Read-only access</div>
+                  </div>
                 </div>
               </div>
 
@@ -737,11 +742,11 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                   <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px", color: "var(--color-blue-mid)" }}>
                     <History style={{ width: "20px", height: "20px" }} />
                     <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                      Every Change Has an Unalterable Record
+                      6. Audit Function
                     </h3>
                   </div>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    The AI-powered Audit Modal preserves a complete history of data changes, modifications, and reconciliation actions, introducing corporate accountability across every purchase cycle.
+                    The AI-based audit function monitors and logs data and alignment amendments so staff can establish <strong>what</strong> data was amended, <strong>when</strong> it occurred, <strong>who</strong> effected the amendment, and <strong>how</strong> procurement data was altered.
                   </p>
                 </div>
               </div>
@@ -786,7 +791,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              How Procurement Automation Works
+              How the Procurement Automation Workflow Operates
             </h2>
             <p style={{
               fontSize: "16px",
@@ -797,21 +802,21 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              The platform organizes procurement operations into a connected, nine-stage sequential workflow:
+              Elements of procurement data handling work together in a connected nine-stage workflow—demonstrating <strong>automation in operations</strong> where structured processes support daily business activities:
             </p>
 
             {/* 9 Workflow Step Badges */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
               {[
-                { step: "01", title: "Input", desc: "Original data on purchase orders, suppliers, and materials enters the platform." },
-                { step: "02", title: "Align", desc: "New columns and records are automatically aligned with existing procurement data." },
-                { step: "03", title: "Categorize", desc: "Records are labeled clearly as new, updated, or aligned." },
-                { step: "04", title: "Analyze", desc: "Supplier pricing and procurement rates are analyzed to spot variations." },
-                { step: "05", title: "Highlight", desc: "Multi-Change Item and High Price Variance analyses surface items needing review." },
-                { step: "06", title: "Report", desc: "Executive dashboards show total spend, active suppliers, and PO line items live." },
-                { step: "07", title: "Access Control", desc: "Role-Based Access Control governs who can view or amend purchasing records." },
-                { step: "08", title: "Audit", desc: "The AI-based audit function logs every data and alignment modification." },
-                { step: "09", title: "Decide", desc: "Teams review flagged variations and make faster, evidence-backed decisions." }
+                { step: "01", title: "1. Input", desc: "Original data on purchase orders, suppliers, and materials is input." },
+                { step: "02", title: "2. Align", desc: "New columns and data are aligned with extant data." },
+                { step: "03", title: "3. Categorise", desc: "Data is labelled as new, updated, or aligned." },
+                { step: "04", title: "4. Analyze", desc: "Supplier pricing and procurement data are analyzed to recognize any alterations." },
+                { step: "05", title: "5. Highlight", desc: "Multi-Change Item and High Price Variance Analysis identify data that may require further analysis." },
+                { step: "06", title: "6. Report", desc: "Key procurement data—total expenditure, current suppliers, and PO line items—appears on the executive dashboard." },
+                { step: "07", title: "7. Access control", desc: "Access to, and amendment of, procurement data is determined via the Role-Based Access Control function." },
+                { step: "08", title: "8. Audit", desc: "The AI-based audit function logs data and alignment amendments." },
+                { step: "09", title: "9. Decide", desc: "Staff analyze data variations and utilize this to inform procurement decision-making." }
               ].map((item) => (
                 <div 
                   key={item.step} 
@@ -884,7 +889,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               marginBottom: "16px",
               letterSpacing: "-0.02em"
             }}>
-              The Results
+              Results
             </h2>
             
             <p style={{
@@ -896,7 +901,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               textAlign: "justify",
               textJustify: "inter-word"
             }}>
-              By centralizing purchasing operations into an automated single source of truth, Lootah achieved measurable improvements across speed, cost control, and organizational transparency:
+              Implementing a centralised procurement automation solution in place of individual spreadsheets enabled the Lootah Group of Companies to enhance and increase visibility across procurement operations:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -907,10 +912,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    PO Ingestion Time Reduced
+                    A 95% Time Saving on Batch PO Processing
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Batch processing time dropped from approximately 30–45 minutes to under two minutes per batch, freeing procurement personnel from manual spreadsheet entry.
+                    Batch purchase order processing fell from 30–45 minutes to under 2 minutes, letting staff collate and review well-structured buying data with less manual effort.
                   </p>
                 </div>
               </div>
@@ -922,10 +927,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Unapproved Price Hikes Flagged
+                    Identification of Estimated 2–5% Supplier Pricing Increases
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Automated variance detection highlights hidden supplier rate increases across thousands of line items before costs compound into payments.
+                    Multi-Change Item and High Price Variance analyses automatically flag estimated 2–5% unapproved supplier rate hikes across materials for buyer analysis before payments proceed.
                   </p>
                 </div>
               </div>
@@ -933,14 +938,14 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               {/* Result 3 */}
               <div className="premium-card" style={{ padding: "24px", display: "flex", flexDirection: "column", gap: "12px" }}>
                 <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
-                  Real-Time
+                  Live Access
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Live Spend &amp; Supplier Visibility
+                    Live Data Visibility &amp; Instant Procurement Access
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Executive reporting shifted from a 2–3 day manual compilation process to live dashboard access with daily, monthly, and yearly insights.
+                    Senior staff view total expenditure, current suppliers, and PO line items directly on the PR Quote Data Dashboard instead of waiting 2–3 days for manual reports.
                   </p>
                 </div>
               </div>
@@ -948,14 +953,14 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               {/* Result 4 */}
               <div className="premium-card" style={{ padding: "24px", display: "flex", flexDirection: "column", gap: "12px" }}>
                 <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
-                  Zero-Error
+                  Governance
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Automated Reconciliation &amp; Audit Control
+                    Improved Data Governance &amp; Audit Accountability
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Backend matching eliminates duplicate orders, prevents double payments, and maintains an unalterable history of every procurement modification.
+                    Admin, Editor, and Viewer role permissions alongside the AI-based audit trail record what data changed, when, who made it, and how it was altered.
                   </p>
                 </div>
               </div>
@@ -973,7 +978,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
             }}>
               <Info style={{ width: "18px", height: "18px", color: "var(--color-blue-mid)", flexShrink: 0, marginTop: "2px" }} />
               <div style={{ fontSize: "12.5px", color: "var(--color-text-muted)", lineHeight: 1.5 }}>
-                <strong style={{ color: "var(--color-text-bright)" }}>Understanding the Reported Results:</strong> The purchase-order processing improvement is based on the stated comparison between previous manual processing times (30–45 mins per batch) and the new automated workflow (&lt; 2 mins). The supplier price-variance figure represents an estimated range of unapproved rate changes the system is designed to identify before payments compound.
+                <strong style={{ color: "var(--color-text-bright)" }}>Understanding the Results:</strong> The 95% time saving figure compares the previous manual batch processing time (30–45 minutes) against the new under 2-minute workflow. The 2–5% figure relates to estimated supplier pricing increases highlighted for further analysis; it is not a definite cost-saving figure.
               </div>
             </div>
           </div>
@@ -1145,7 +1150,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     transition: "all 0.2s ease-in-out",
                     boxShadow: "0 4px 12px rgba(109, 182, 255, 0.25)"
                   }}>
-                    <span>Book A Free Call</span>
+                    <span>Contact Our ScalePods Team</span>
                     <ArrowUpRight style={{ width: "16px", height: "16px" }} />
                   </div>
                 </Link>

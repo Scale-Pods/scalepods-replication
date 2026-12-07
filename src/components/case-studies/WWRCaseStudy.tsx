@@ -84,36 +84,36 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
   const challenges = [
     {
       num: "01",
-      title: "Multiple Lead Sources Causing Delays & Errors with Zoho",
-      desc: "WWR receives inquiries from Property Finder, Qatar Living, Meta Ads, Forms, Email, Calls, and WhatsApp. Leads were downloaded manually and re-entered into Zoho CRM, creating communication lag and transcription errors.",
+      title: "1. Leads Came from Different Sources and Had to Be Entered Manually",
+      desc: "WWR received enquiries across Property Finder, Qatar Living, Meta Ads, website forms, email, phone calls, and WhatsApp. Sales representatives collected lead details and entered them into Zoho CRM manually—taking time, risking data-entry errors, and delaying team visibility.",
       image: "/images/case-studies/wwr/challenge-multiple-lead-sources-zoho-delays.webp",
       alt: "Diagram showing multiple lead sources causing delays and entry errors in Zoho CRM."
     },
     {
       num: "02",
-      title: "Some Enquiries Were Handled Through Personal WhatsApp Chats",
-      desc: "Property portal leads frequently moved into external WhatsApp conversations outside WWR's central sales workflow, breaking conversation visibility and consistent follow-up.",
+      title: "2. Some Enquiries Were Handled Through Personal WhatsApp Chats",
+      desc: "Some property portal enquiries moved directly into external WhatsApp conversations instead of staying inside WWR's central sales process—creating visibility gaps and spreading customer details across scattered chats.",
       image: "/images/case-studies/wwr/challenge-portal-enquiries-third-party-chats.webp",
       alt: "Illustration of property portal inquiries leaking directly into third-party WhatsApp chats."
     },
     {
       num: "03",
-      title: "Follow-Ups Were Missed, and Thousands of Old Leads Untouched",
-      desc: "Representatives averaged only 5–10 manual calls daily while ~3,200–3,500 older leads sat uncontacted in the database without an organized re-engagement workflow.",
+      title: "3. Follow-Ups Were Missed, and Thousands of Old Leads Remained Untouched",
+      desc: "Sales representatives could manage only around 5–10 manual calls per day, making consistent follow-up difficult while approximately 3,200–3,500 older database leads sat untouched with no organized re-engagement process.",
       image: "/images/case-studies/wwr/challenge-missed-follow-ups.webp",
       alt: "Graphic illustrating sales representatives overwhelmed by follow-up volume and dormant leads."
     },
     {
       num: "04",
-      title: "Calls Outside Business Hours Went Unanswered",
-      desc: "Evening and peak-hour buyer calls lacked an always-on response process, leaving serious prospects ready to contact competing Doha agencies.",
+      title: "4. Calls Outside Business Hours Went Unanswered",
+      desc: "Real estate buyers frequently enquire outside standard working hours. When calls went unanswered, opportunities cooled down quickly as serious prospects could contact competing agencies instead.",
       image: "/images/case-studies/wwr/challenge-missed-calls-opportunities.webp",
       alt: "Visual of unanswered after-hours inbound property calls and lost opportunities."
     },
     {
       num: "05",
-      title: "WWR's Business Centre Inventory Was Not Getting Priority",
-      desc: "Without automated commercial routing rules, high-margin Business Centre inquiries were sometimes passed to external brokers before WWR's own spaces were checked first.",
+      title: "5. WWR's Own Business Centre Inventory Was Not Getting Priority",
+      desc: "When commercial enquiries arrived, requests were sometimes routed to external brokers before WWR's own Business Centre inventory was considered—even though prioritizing internal inventory first offered higher-margin commercial value.",
       image: "/images/case-studies/wwr/challenge-prioritise-wwr-inventory.webp",
       alt: "Comparison diagram showing high-margin Business Centre inventory overlooked without priority routing."
     }
@@ -122,58 +122,58 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
   const solutionPillars = [
     {
       num: "01",
-      title: "All Lead Sources Into One Unified System",
-      desc: "The engine captures inquiries across Property Finder, Qatar Living, Meta ads, website forms, direct emails, calls, and WhatsApp. Each lead is instantly organized, enriched, and synchronized to Zoho CRM in seconds—guaranteeing consistent real-time lead capture.",
+      title: "Pillar 1: Bring All Lead Sources into One System",
+      desc: "The engine collects enquiries from Property Finder, Qatar Living, Meta Ads, website forms, direct emails, phone calls, and WhatsApp—organizing and adding every new lead to Zoho CRM within seconds without manual downloading or entry errors.",
       image: "/images/case-studies/wwr/solution-all-lead-sources-one-system.webp",
       alt: "Unified ingestion capturing leads from property portals, Meta ads, and WhatsApp into Zoho CRM."
     },
     {
       num: "02",
-      title: "Single AI Sales Persona With Persistent Memory",
-      desc: "One dedicated AI sales representative is configured to speak to prospects across WhatsApp, voice calls, and email. Operating with WWR's verified scripts and tone, the AI retains a single persistent memory per prospect, maintaining context across multi-channel touchpoints.",
+      title: "Pillar 2: One AI Sales Persona Across WhatsApp, Voice, and Email",
+      desc: "ScalePods configured one unified AI sales persona to communicate with prospects across WhatsApp, voice calls, and email using WWR's approved scripts and style—maintaining complete conversation history even when dialogue shifts channels.",
       image: "/images/case-studies/wwr/solution-one-ai-persona.webp",
       alt: "Single AI sales representative persona engaging across WhatsApp, voice, and email with persistent memory."
     },
     {
       num: "03",
-      title: "Business Centre Inventory Priority Routing",
-      desc: "Every incoming commercial requirement is automatically evaluated against WWR's internal Business Centre inventory first before external broking options are considered. This rules-based routing ensures WWR always prioritizes its own highest-margin corporate spaces.",
+      title: "Pillar 3: Give WWR's Business Centre Inventory First Priority",
+      desc: "When a commercial requirement arrives, the workflow evaluates WWR's own Business Centre inventory against the prospect's needs first—considering external broking options only after checking internal spaces.",
       image: "/images/case-studies/wwr/solution-business-centre-priority.webp",
       alt: "Intelligent commercial routing logic prioritizing internal Business Centre inventory over external broking."
     },
     {
       num: "04",
-      title: "11-Touch Automated Cadence Over 30 Days",
-      desc: "Prospects receive strategically timed, value-first follow-ups across channels for 30 days. The moment a valuable response or hot buying signal is detected, the automated cadence pauses instantly and escalates the opportunity with complete conversation context to a sales executive.",
+      title: "Pillar 4: Follow Up Automatically Over 30 Days",
+      desc: "An 11-touch follow-up sequence runs across channels over 30 days, sending planned messages and monitoring replies. When a prospect shows strong buying interest, the automated sequence stops and hands the conversation with full history to a sales executive.",
       image: "/images/case-studies/wwr/solution-11-touch-follow-up-30-days.webp",
       alt: "Timeline diagram of an 11-touch, 30-day automated outreach cadence with instant human escalation."
     },
     {
       num: "05",
-      title: "Systematic Dormant Database Reactivation",
-      desc: "WWR's historical database was segmented and systematically activated through personalized revival sequences. In the initial rollout, 3,200 dormant leads were processed, achieving an 18% direct re-engagement rate and converting 6% into active qualified site visits.",
+      title: "Pillar 5: Bring 3,200 Dormant Leads Back into the Sales Process",
+      desc: "Older database contacts were segmented into groups with personalised follow-up sequences. During the initial rollout, 3,200 dormant leads were processed, returning 18% to active conversations and progressing 6% to qualified site visits without extra ad spend.",
       image: "/images/case-studies/wwr/solution-thousands-leads-re-engaged.webp",
       alt: "Database reactivation workflow showing 3,200 dormant leads segmented and re-engaged."
     },
     {
       num: "06",
-      title: "Zoho as Single Source of Truth & Live Dashboard",
-      desc: "All activities, conversations, follow-up milestones, and pipeline updates sync bi-directionally with Zoho CRM in real time. Leadership monitors an executive analytics dashboard displaying lead pipeline velocity, conversation volume, follow-up health, and deal progression.",
+      title: "Pillar 6: Connect All Activities with Zoho CRM and a Live Dashboard",
+      desc: "All lead records, conversations, follow-ups, and pipeline updates sync bi-directionally with Zoho CRM while an executive dashboard lets leadership monitor incoming lead volume, daily outreach, conversation volume, follow-up progress, qualified opportunities, and deal movement.",
       image: "/images/case-studies/wwr/solution-zoho-one-source-truth.webp",
       alt: "Centralized Zoho CRM dashboard displaying real-time lead progression and sales conversions."
     }
   ];
 
   const processSteps = [
-    { step: "01", name: "Capture", desc: "Property portals, Meta Ads, forms, email, calls, and WhatsApp." },
-    { step: "02", name: "Create", desc: "Zoho contact and deal record generated in seconds with zero manual data entry." },
-    { step: "03", name: "Prioritize", desc: "All incoming leads evaluated against internal WWR Business Centre inventory first." },
-    { step: "04", name: "Engage", desc: "Shared AI persona qualifies prospect intent via WhatsApp, voice call, and email." },
-    { step: "05", name: "Follow Up", desc: "11-touch structured multi-channel follow-up cadence running over 30 days." },
-    { step: "06", name: "Detect Intent", desc: "Real-time intent analysis immediately halts sequences on hot buying signals." },
-    { step: "07", name: "Hand Over", desc: "Named sales executive receives warm lead with full conversation context and history." },
-    { step: "08", name: "Re-activate", desc: "Dormant past leads revived systematically through structured segmentation campaigns." },
-    { step: "09", name: "Report", desc: "Live synchronization to Zoho CRM pipeline and executive analytics performance dashboards." }
+    { step: "01", name: "Step 1: Capture the Lead", desc: "Collects enquiries from property portals, Meta Ads, website forms, email, phone calls, and WhatsApp." },
+    { step: "02", name: "Step 2: Create the CRM Record", desc: "Creates contact and deal records in Zoho CRM within seconds with zero manual data entry." },
+    { step: "03", name: "Step 3: Check Internal Inventory First", desc: "Checks commercial enquiries against WWR's Business Centre inventory before external broking." },
+    { step: "04", name: "Step 4: Start the Conversation", desc: "AI sales persona contacts prospects via WhatsApp, voice calls, or email using WWR's approved scripts." },
+    { step: "05", name: "Step 5: Follow Up", desc: "Runs an automated 11-touch follow-up sequence over 30 days at planned intervals." },
+    { step: "06", name: "Step 6: Identify Buying Interest", desc: "Checks replies for serious buying signals and halts the automated sequence immediately." },
+    { step: "07", name: "Step 7: Hand Over to a Sales Executive", desc: "Assigns interested prospects with full conversation history and context to a sales executive." },
+    { step: "08", name: "Step 8: Reactivate Old Leads", desc: "Works through WWR's existing database with segmented follow-ups to revive active conversations." },
+    { step: "09", name: "Step 9: Track and Report", desc: "Updates Zoho CRM bi-directionally and feeds live sales activity and performance to leadership." }
   ];
 
   return (
@@ -302,8 +302,8 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
             >
               <AnimatedMetric value={140} suffix="–160" />
             </div>
-            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              AI contacts handled daily
+            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
+              Daily outreach contacts (up from &lt;30 manual/day)
             </div>
           </div>
 
@@ -318,10 +318,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              &lt; 45 sec
+              Under 45s
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
-              Average response time for inbound leads
+              Average response time for new inbound enquiries
             </div>
           </div>
 
@@ -338,8 +338,8 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
             >
               <AnimatedMetric value={18} suffix="%" />
             </div>
-            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              3,200 dormant leads re-engaged
+            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
+              Of 3,200 dormant leads re-engaged (6% to site visits)
             </div>
           </div>
 
@@ -356,8 +356,8 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
             >
               +<AnimatedMetric value={34} suffix="%" />
             </div>
-            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              Qualified site visits booked monthly
+            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
+              Increase in monthly qualified site visits
             </div>
           </div>
         </div>
@@ -630,7 +630,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               letterSpacing: "-0.02em"
             }}
           >
-            The Challenges: Operational Friction Across Ingestion, Follow-Up &amp; Prioritization
+            The Challenges: Five Problems Slowing Down WWR&apos;s Sales Team
           </h2>
           <p
             style={{
@@ -643,7 +643,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               textJustify: "inter-word"
             }}
           >
-            WWR receives substantial inquiry volume across Property Finder, Qatar Living, Meta Ads, and WhatsApp. Without centralized orchestration and real-time CRM integration, operational ceilings began hindering sales velocity across five major areas:
+            WWR received enquiries from several sources, yet managing those leads remained heavily manual—creating five major operational challenges across the sales process:
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -696,7 +696,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               letterSpacing: "-0.02em"
             }}
           >
-            The Solution: Always-On AI Sales Engine Linked with Zoho CRM
+            The Solution: An Always-On AI Sales Engine Connected to Zoho CRM
           </h2>
           <p
             style={{
@@ -805,7 +805,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               letterSpacing: "-0.02em"
             }}
           >
-            The Workflow: 9-Step Sequential Sales Engine
+            The Workflow: A Nine-Step AI-Powered Sales Process
           </h2>
           <p
             style={{
@@ -901,7 +901,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               letterSpacing: "-0.02em"
             }}
           >
-            The Results: Measurable Commercial Impact in Qatar Real Estate
+            The Results: Measurable Impact on WWR&apos;s Sales Operations
           </h2>
           <p
             style={{
@@ -914,7 +914,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               textJustify: "inter-word"
             }}
           >
-            By replacing manual lead logging and fragmented WhatsApp chats with an always-on sales engine, WWR achieved transformative improvements across daily outreach capacity, lead response velocity, and pipeline recovery:
+            The Always-On AI Sales Engine helped WWR manage more conversations without relying on manual data entry and follow-ups at every stage—driving measurable gains across outreach capacity, response speed, dormant lead reactivation, and qualified site visits:
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -923,50 +923,78 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               <div style={{ fontSize: "clamp(32px, 3vw, 40px)", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
                 140–160
               </div>
-              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "10px" }}>
-                Increased Daily Outreach Capacity
+              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "6px" }}>
+                140–160 Daily Outreach Contacts
               </h3>
+              <div style={{ fontSize: "13px", fontWeight: 600, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
+                More conversations with less manual work
+              </div>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                Contacts surged from fewer than 30 human touches per day to a reliable 140–160 automated touches across WhatsApp, email, and voice. WWR now scales outreach without capping human sales bandwidth.
+                Before automation, the team managed fewer than 30 manual interactions per day. The engine increased capacity to 140–160 daily outreach contacts across WhatsApp, email, and voice without adding workload to sales representatives.
               </p>
             </div>
 
             {/* Result 2 */}
             <div className="premium-card" style={{ padding: "28px" }}>
               <div style={{ fontSize: "clamp(32px, 3vw, 40px)", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
-                &lt; 45 sec
+                Under 45 Seconds
               </div>
-              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "10px" }}>
-                Rapid Inbound Response Times
+              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "6px" }}>
+                Under 45 Seconds for New Lead Responses
               </h3>
+              <div style={{ fontSize: "13px", fontWeight: 600, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
+                Faster responses to buyer enquiries
+              </div>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                Every new inquiry on Property Finder, Qatar Living, WhatsApp, and web forms receives personalized conversational qualification within 45 seconds—securing buyer engagement while competitor leads sit unanswered.
+                New enquiries from Property Finder, Qatar Living, WhatsApp, and website forms received an average response in under 45 seconds—connecting WWR with potential buyers while their interest was still active.
               </p>
             </div>
 
             {/* Result 3 */}
             <div className="premium-card" style={{ padding: "28px" }}>
               <div style={{ fontSize: "clamp(32px, 3vw, 40px)", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
-                18%
+                18% Re-Engaged
               </div>
-              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "10px" }}>
-                Re-Activated 3,200 Dormant Leads
+              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "6px" }}>
+                18% of Dormant Leads Re-Engaged
               </h3>
+              <div style={{ fontSize: "13px", fontWeight: 600, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
+                3,200 existing leads processed
+              </div>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                In the first reactivation cycle of 3,200 previously unworked historical leads, 18% were successfully re-engaged into active conversations—generating new pipeline from existing assets with zero advertising cost.
+                The system processed 3,200 leads from WWR&apos;s existing database, returning 18% to active conversations and creating new opportunities without additional advertising spend for the reactivation campaign.
               </p>
             </div>
 
             {/* Result 4 */}
             <div className="premium-card" style={{ padding: "28px" }}>
               <div style={{ fontSize: "clamp(32px, 3vw, 40px)", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
+                6% to Site Visits
+              </div>
+              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "6px" }}>
+                6% of Dormant Leads Progressed to Qualified Site Visits
+              </h3>
+              <div style={{ fontSize: "13px", fontWeight: 600, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
+                More opportunities from existing customer data
+              </div>
+              <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                Around 6% of dormant contacts progressed directly to active, qualified site visits—showing that WWR&apos;s older database still held strong business potential when supported by a structured follow-up process.
+              </p>
+            </div>
+
+            {/* Result 5 */}
+            <div className="md:col-span-2 premium-card" style={{ padding: "28px" }}>
+              <div style={{ fontSize: "clamp(32px, 3vw, 40px)", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
                 +34%
               </div>
-              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "10px" }}>
-                More Qualified Site Visits Booked
+              <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "6px" }}>
+                34% More Qualified Site Visits Booked Monthly
               </h3>
+              <div style={{ fontSize: "13px", fontWeight: 600, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
+                More serious buyers reaching the sales team
+              </div>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                With 6% of dormant contacts progressing directly to site appointments and fresh inbound leads qualified immediately, monthly in-person site visits for high-margin properties expanded by 34%.
+                With faster responses, consistent follow-ups, and better lead qualification, monthly qualified site visits for high-margin properties increased by 34%—helping WWR move more prospects from an initial enquiry towards an actual property visit.
               </p>
             </div>
           </div>
@@ -1009,10 +1037,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 <ShieldCheck style={{ width: "32px", height: "32px" }} />
               </div>
               <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                Native Zoho CRM Sync
+                1. Zoho CRM Connected to the Entire Sales Process
               </h3>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                Rather than creating an isolated data silo, ScalePods built two-way real-time webhooks directly with WWR&apos;s existing Zoho CRM architecture.
+                Instead of creating a separate database, the system integrates directly with WWR&apos;s existing Zoho CRM—syncing lead details, conversations, follow-up activity, and pipeline changes in both directions.
               </p>
             </div>
 
@@ -1021,10 +1049,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 <Building style={{ width: "32px", height: "32px" }} />
               </div>
               <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                High-Margin Priority Routing
+                2. WWR&apos;s Own Business Centre Inventory Gets Priority
               </h3>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                Intelligent commercial logic guarantees WWR&apos;s own Business Centre spaces are checked first, protecting gross margins before external broking.
+                The system evaluates internal Business Centre spaces before considering external broking options—prioritising suitable high-margin inventory through clear commercial routing rules.
               </p>
             </div>
 
@@ -1033,10 +1061,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 <UserCheck style={{ width: "32px", height: "32px" }} />
               </div>
               <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                Human-in-the-Loop Handoff
+                3. AI Handles Routine Work, People Handle Important Conversations
               </h3>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                The AI manages initial inquiries, 30-day follow-ups, and dormant lead reactivation—handing qualified prospects with full conversation context to sales executives. For property teams seeking similar capabilities, explore{" "}
+                The AI manages initial enquiries, routine follow-ups, and dormant lead reactivation, handing warm prospects with full conversation history to sales executives so buyers never repeat themselves. Explore{" "}
                 <Link href="/solutions/real-estate-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>
                   ScalePods&apos; AI Automation for Real Estate
                 </Link>

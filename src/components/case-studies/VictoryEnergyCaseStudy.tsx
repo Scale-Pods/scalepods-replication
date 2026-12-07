@@ -65,7 +65,7 @@ const defaultFaqs = [
   },
   {
     q: "What were the primary ROI metrics achieved by Victory Energy?",
-    a: "Results included a 74% reduction in resume screening time, a 38% increase in booked sales appointments, a 65% reduction in manual marketing production hours, 70% less routine finance processing time, and shortening month-end close from 9 days to 5 days across 17 entities."
+    a: "Results included a 74% reduction in resume screening time (under 3 minutes per CV), a 38% increase in booked sales appointments, marketing content planning cut from 5 days to under 6 hours with 58% quicker approvals, 70% less routine financial processing time, and a 50% reduction in month-end close time from 9 days to 5 days across 17 businesses."
   }
 ];
 
@@ -161,13 +161,13 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
           }}
         >
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Managing four operational areas across 17 separate businesses creates severe manual bottlenecks and information silos. At Victory Energy, recruiters spent 12 minutes per CV, sales took 6 hours to respond to leads, marketing content approvals took up to 5 days, and month-end bookkeeping across 17 entities dragged on for 9 days. Using connected <strong>business process automation tools</strong> removes manual friction and restores cross-department visibility.
+            Managing four operational areas (recruitment, sales, marketing, and finance) across 17 separate businesses creates excessive manual work and information silos. At Victory Energy, recruiters spent approximately 12 minutes reviewing each CV, sales took an average of 6 hours to respond to new leads, marketing struggled up to 5 days to develop and approve material, and finance spent 9 days closing the books each month across 17 businesses. Connected <strong>business process automation tools</strong> eliminate administrative friction and restore cross-department visibility.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            ScalePods delivered <strong>4 customized AI Operating Systems</strong> demonstrating true <strong>AI business process automation</strong> across departments while keeping teams in control of key decisions: <strong>Talent OS</strong> (recruitment and onboarding), <strong>Growth OS for Sales</strong> (lead response, qualification, follow-ups, and bookings), <strong>Growth OS for Marketing</strong> (content creation, approvals, publishing, and campaign analysis), and <strong>Financial OS</strong> (bookkeeping, reconciliation, invoice processing, and collections across all 17 entities).
+            ScalePods engineered <strong>4 customised AI Operating Systems</strong> demonstrating <strong>AI business process automation</strong> across departments while keeping staff in control of key judgements: <strong>Talent OS</strong> (recruitment and onboarding), <strong>Growth OS (for Sales)</strong> (lead response, qualification, follow-ups, and appointment booking), <strong>Growth OS (for Marketing)</strong> (developing, approving, publishing, and analyzing marketing campaigns), and <strong>Financial OS</strong> (bookkeeping, bank reconciliation, invoice processing, and payment chasing across all 17 businesses).
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            Results included a 74% reduction in CV review time, a 38% increase in booked sales appointments, faster marketing production under 6 hours, and a faster 5-day financial month-end close across 17 companies.
+            Benefits included a 74% reduction in time spent reviewing CVs, a 38% increase in appointments, faster marketing material development (under 6 hours), and a 50% reduction in finance book closing time from 9 days to 5 days.
           </p>
         </div>
 
@@ -232,10 +232,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              -<AnimatedMetric value={65} suffix="%" />
+              &lt; <AnimatedMetric value={6} suffix=" Hrs" />
             </div>
-            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              Reduced manual marketing production hours
+            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
+              Content planning time (down from 5 days)
             </div>
           </div>
 
@@ -250,10 +250,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              -<AnimatedMetric value={70} suffix="%" />
+              -<AnimatedMetric value={50} suffix="%" />
             </div>
-            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              Less routine finance processing across 17 units
+            <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
+              Faster finance book close (9 days to 5 days)
             </div>
           </div>
         </div>
@@ -380,7 +380,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   textJustify: "inter-word"
                 }}
               >
-                Victory Energy is an industrial energy solutions company specializing in the design, engineering, and manufacturing of boilers, burners, and heat-recovery equipment. Their mission is to provide solutions-based approaches to industrial sectors to meet specialized steam, thermal energy, and process requirements.
+                Victory Energy is an industrial energy engineering and manufacturing business producing boilers, burners, and heat recovery systems for specialist steam and process provision. Growing across 17 businesses introduced distinct duties and approval steps—so Victory Energy partnered with ScalePods to minimise manual labour, accelerate processes, and deliver clear leadership insights.
               </p>
             </div>
 
@@ -453,7 +453,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   marginBottom: "12px"
                 }}
               >
-                Key Focus Systems
+                AI Operating Systems Deployed
               </h4>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
                 <Link
@@ -525,7 +525,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              The Challenges: Operational Friction Multiplied Across 17 Entities
+              Challenges: Dealing With 17 Businesses Increased Manual Labour
             </h2>
             <p
               style={{
@@ -538,7 +538,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 textJustify: "inter-word"
               }}
             >
-              Dealing with 17 businesses increased manual work and made approvals and performance tracking difficult. Structured <strong>workflow automation</strong> helps coordinate information across departments—resolving four departmental challenges:
+              As Victory Energy grew across 17 businesses, managing information processes and approvals became complex—siloed workflows slowed coordination and delayed performance tracking. Structured <strong>workflow automation</strong> coordinates data and approvals across four core challenges:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -564,10 +564,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     CHALLENGE 01
                   </div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Recruitment Was Taking Too Long
+                    Challenge 01: Recruitment Was Taking Too Long
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Recruiters averaged 12 minutes per CV alongside duplicate applicant profiles, manual interview scheduling, and slow post-interview feedback. Adopting <strong>recruitment workflow automation</strong>, <strong>HR recruitment automation</strong>, and <strong>talent acquisition automation</strong> eliminates screening and onboarding lag.
+                    Recruiters spent approx. 12 minutes per CV alongside duplicate candidate records, manual interview re-collation, slow post-interview feedback, and manual onboarding. Adopting <strong>recruitment workflow automation</strong>, <strong>HR recruitment automation</strong>, and <strong>talent acquisition automation</strong> eliminates screening and onboarding lag.
                   </p>
                 </div>
               </div>
@@ -594,7 +594,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     CHALLENGE 02
                   </div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Sales Were Not Responding Quickly Enough
+                    Challenge 02: Sales Were Not Responding Quickly Enough
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     Fragmented workflows and lack of{" "}
@@ -604,7 +604,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     >
                       sales and marketing automation software
                     </Link>{" "}
-                    caused 6-hour average reply times and unrated leads. A connected <strong>sales workflow automation</strong> process and organized <strong>sales lead management software</strong> ensure hot prospects receive immediate responses and follow-up.
+                    led to 6-hour average reply times, unrated leads, and lost follow-ups. A connected <strong>sales workflow automation</strong> process and organized <strong>sales lead management software</strong> keep prospect engagement responsive and consistent.
                   </p>
                 </div>
               </div>
@@ -631,10 +631,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     CHALLENGE 03
                   </div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Marketing Content Development Was Proving Slow
+                    Challenge 03: Marketing Content Development Was Proving Slow
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Coordinating copywriters, designers, and department approvals took up to 5 days while Meta and Google ad performance lacked timely reviews. <strong>Marketing process automation</strong> and <strong>marketing automation software</strong> streamline creation, approvals, publishing, and campaign monitoring.
+                    Coordinating copywriters, graphic designers, and department approvals took up to 5 days while Meta and Google ad spend lacked timely review. <strong>Marketing process automation</strong> and <strong>marketing automation software</strong> streamline creation, approvals, publishing, and campaign analysis.
                   </p>
                 </div>
               </div>
@@ -661,10 +661,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     CHALLENGE 04
                   </div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Financial Processes Were Complex for 17 Businesses
+                    Challenge 04: Financial Processes Were Proving Complex to Manage for 17 Businesses
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Manual bank reconciliation, ~15-minute manual invoice data extraction, delayed approvals, and manual payment chasing stretched month-end closes across 17 entities to 9 business days—delaying group performance visibility.
+                    Bookkeeping across 17 businesses relied on manual bank cross-referencing, ~15-minute invoice detail extraction, manual approvals, and manual payment chasing—pushing month-end close to 9 business days and delaying group financial performance visibility.
                   </p>
                 </div>
               </div>
@@ -686,7 +686,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              Our Solution: Four Purpose-Built AI Operating Systems
+              Solutions: 4 Customised AI Operating Systems
             </h2>
             <p
               style={{
@@ -699,7 +699,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 textJustify: "inter-word"
               }}
             >
-              ScalePods designed 4 customized AI Operating Systems tailored to how Victory Energy&apos;s departments operate—integrating data, workflows, and approvals while leaving staff in control of human judgment through <strong>intelligent process automation</strong> and <strong>operations automation</strong>:
+              ScalePods designed 4 AI Operating Systems tailored to how Victory Energy&apos;s business areas functioned—integrating information, workflows, and approvals while leaving staff in control of human judgement through <strong>intelligent process automation</strong> and <strong>operations automation</strong>:
             </p>
 
             {/* Overview Banner */}
@@ -730,10 +730,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     SYSTEM 01
                   </div>
                   <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Talent OS: From Candidate Intake to Onboarding
+                    Talent OS: Recruitment to Onboarding
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Talent OS oversees hiring from CV intake through onboarding—supporting <strong>automated resume screening</strong> and <strong>automated job interview</strong> workflows. It cuts CV analysis time by 74% (from 12 minutes to under 3 minutes), detects duplicate candidates, enables self-scheduled interviews with automated reminders (24h, 2h, 30m) to cut no-shows by 41%, and triggers Gusto onboarding in under an hour while keeping recruiters in full control.
+                    Talent OS oversees hiring from CV intake to new employee onboarding—supporting <strong>automated resume screening</strong> and <strong>automated job interview</strong> workflows. It analyzes CVs automatically (74% less review time), detects duplicate records, enables self-arranged interviews with automated alerts (24h, 2h, and 30m in advance, cutting no-shows by 41%), and triggers Gusto payroll setup and onboarding in under an hour while staff keep full decision control.
                   </p>
                   <div style={{ marginTop: "14px" }}>
                     <Link
@@ -782,10 +782,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     SYSTEM 02
                   </div>
                   <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Growth OS for Sales: Respond. Qualify. Book. Faster.
+                    Growth OS (Sales): Respond, Qualify and Book Up
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Growth OS for Sales cuts lead response times from 6 hours to under 2 minutes across WhatsApp, SMS, email, and telephone. Leads are enriched, scored (1–100), enrolled in 21-day follow-up cadences, and prepared for reps with pre-call briefings—reflecting modern <strong>sales automation software</strong>, <strong>sales pipeline automation</strong>, and{" "}
+                    Growth OS (sales) cuts average lead response times from 6 hours to under 2 minutes across WhatsApp, SMS, email, and telephone. Leads are analyzed, rated on a 1–100 scale, placed on a 21-day follow-up schedule, and summarized prior to sales meetings—demonstrating <strong>sales automation software</strong>, <strong>sales pipeline automation</strong>, and{" "}
                     <Link
                       href="/solutions/sales-workflow-automation"
                       style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
@@ -799,7 +799,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     >
                       A Squared Real Estate automation case study
                     </Link>
-                    , lifting booked appointments by 38% and exposing 3.2x pipeline value.
+                    , boosting appointments booked by 38% and providing 3.2x greater pipeline value visibility.
                   </p>
                 </div>
               </div>
@@ -816,17 +816,17 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     SYSTEM 03
                   </div>
                   <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Growth OS for Marketing: Publish Your Strategy as Content
+                    Growth OS (Marketing) - Content Planning to Publishing
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Growth OS for Marketing connects brand guidelines and competitive data into content planning, copywriting, Canva/Figma creative prep, maker-checker approvals, cross-channel publishing, and campaign diagnostics (flagging poor paid ads within 48 hours). Cutting content planning under 6 hours and approvals by 58%, it shows how a{" "}
+                    Growth OS (marketing) integrates brand guidance, company documentation, and competitive intelligence into content plans, copy, social media assets, Canva and Figma graphics, maker-checker approvals, cross-channel publishing (LinkedIn, Instagram, website), and campaign analysis (highlighting poor-performing paid ads within 48 hours). Cutting planning under 6 hours and approvals by 58%, it shows how ScalePods&apos;{" "}
                     <Link
                       href="/solutions/marketing-workflow-automation"
                       style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
                     >
-                      marketing automation platform
+                      AI Marketing Workflow Automation
                     </Link>{" "}
-                    supports scalable <strong>marketing content automation</strong> and publishing.
+                    and <strong>marketing automation platform</strong> support scalable <strong>marketing content automation</strong>.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -857,10 +857,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     SYSTEM 04
                   </div>
                   <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Financial OS: Consolidate 17 Companies into One View
+                    Financial OS: Multi-Business Financial Process Management
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Financial OS integrates Xero, live bank feeds, and multi-entity payroll to automate daily, monthly, and quarterly accounting across all 17 corporations. Bank transactions are automatically reconciled at over 90%, routing exceptions directly to designated approvers. Automated data extraction slashes bill handling from 15 minutes to under 3 minutes per invoice. Overdue reminders reduced Days Sales Outstanding (DSO) by 18%, while live closing digests compressed month-end close from 9 days down to 5 days.
+                    Financial OS integrates Xero, live bank feeds, and multi-business payroll across all 17 businesses within one structure. Over 90% of bank transactions are automatically reconciled and directed to relevant approvers when needed. Automated invoice extraction speeds processing from approx. 15 minutes to under 3 minutes, automated payment chasing reduced DSO by 18%, and month-end books closed 4 days sooner (to 5 days).
                   </p>
                 </div>
               </div>
@@ -882,7 +882,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              The 7-Stage Workflow Architecture
+              Seven Stage Workflow Architecture
             </h2>
             <p
               style={{
@@ -895,7 +895,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 textJustify: "inter-word"
               }}
             >
-              The 4 systems operate along a unified 7-stage <strong>business process automation</strong> workflow where data flows through structured execution with clear human oversight:
+              Although the 4 AI Operating Systems support different business areas, they operate according to the same 7-stage <strong>business process automation</strong> framework with defined actions and human oversight:
             </p>
 
             {/* 7 Workflow Step Cards Grid */}
@@ -985,7 +985,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              The Results: Verifiable Gains Across Four Operations
+              Results: Enhanced Business Areas
             </h2>
 
             <p
@@ -999,7 +999,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 textJustify: "inter-word"
               }}
             >
-              By replacing fragmented manual processes with four purpose-built automated engines, Victory Energy achieved measurable productivity and velocity improvements across departments:
+              By implementing an integrated suite of AI Operating Systems in place of individual automations, Victory Energy enhanced business process speed and insights across all four areas:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -1023,10 +1023,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Resume Screening &amp; Onboarding Velocity
+                    Talent OS: Recruitment &amp; Onboarding
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Screening time compressed from 12 min to 3 min per CV. Automated self-scheduling reminders cut interview no-shows by 41%, time-to-offer dropped from 21 days to 14 days, and Gusto onboarding processed in under 1 hour—enabling a 3x candidate capacity without hiring more recruiters.
+                    CV review times fell to under 3 minutes per CV (from approx. 12 minutes, a 74% improvement). Interview no-shows were 41% lower, offer times halved from 21 to 14 days, Gusto onboarding took under 1 hour, and staff managed 3x more candidates without expanding the recruitment team.
                   </p>
                 </div>
               </div>
@@ -1051,10 +1051,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Speed-to-Lead &amp; Pipeline Growth
+                    Growth OS (Sales): Lead Management
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Average lead reply time plummeted from 6 hours to under 2 minutes. Multi-channel follow-ups drove a 38% increase in booked appointments, cut call no-shows by 44%, and reduced cost per lead by 27% while exposing 3.2x more pipeline value to leadership.
+                    Lead response times improved from 6 hours to under 2 minutes. Appointments were booked 38% more frequently, call no-shows dropped 44%, cost per lead fell 27%, and leadership gained 3.2x greater visibility into pipeline value.
                   </p>
                 </div>
               </div>
@@ -1079,10 +1079,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Content Production &amp; Ad Efficiency
+                    Growth OS (Marketing): Content &amp; Campaigns
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Time required to construct a full content plan fell from 5 days to under 6 hours. Maker-checker reviews accelerated approvals by 58%, yielding 3x greater posting consistency across LinkedIn and Instagram, 22% higher engagement, and 19% cheaper paid leads.
+                    Content planning dropped from 5 days to under 6 hours and approvals ran 58% quicker. Staff published 3x as much material, audience engagement rose 22%, and lead acquisition costs fell 19%.
                   </p>
                 </div>
               </div>
@@ -1099,7 +1099,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
               >
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                   <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
-                    -<AnimatedMetric value={70} suffix="%" />
+                    -<AnimatedMetric value={50} suffix="%" /> Close
                   </div>
                   <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
                     FINANCIAL OS
@@ -1107,10 +1107,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Multi-Entity Reconciliation &amp; 5-Day Close
+                    Financial OS: Multi-Business Finance
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Saved 70% in daily finance processing across all 17 entities with over 90% of bank transactions auto-reconciled. Invoice handling dropped from 15 min to under 3 min, DSO dropped by 18%, and month-end close compressed from 9 days to 5 days.
+                    Daily finance processing times were 70% lower across all 17 businesses, with over 90% of bank transactions automatically reconciled. Invoice processing dropped from approx. 15 minutes to under 3 minutes, DSO fell 18%, and month-end books closed 50% faster (4 days sooner, in 5 days).
                   </p>
                 </div>
               </div>
@@ -1129,10 +1129,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 }}
               >
                 <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
-                  Beyond the headline metrics: Operational transparency and scalable capacity
+                  Across the Business: Executive Same-Day Visibility
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  In addition to department-specific gains, unifying operations into four AI Operating Systems gave executive leadership same-day visibility into company-wide hiring pipelines, real-time sales opportunities, published media engagement, and consolidated cash positions across all 17 entities without adding administrative headcount.
+                  Beyond area-specific improvements, Victory Energy&apos;s leadership gained same-day visibility into recruitment pipelines, sales opportunities, published marketing and audience engagement, and cash positions across all 17 businesses—highlighting where attention is needed without requiring extra administrative labour.
                 </p>
               </div>
             </div>
@@ -1152,7 +1152,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
               <Info style={{ width: "18px", height: "18px", color: "var(--color-blue-mid)", flexShrink: 0, marginTop: "2px" }} />
               <div style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.6 }}>
                 <div>
-                  <strong style={{ color: "var(--color-text-bright)" }}>Performance note:</strong> Figures reflect production outcomes recorded across live campaigns and multi-entity operational rollouts for Victory Energy, benchmarked against pre-automation baseline performance.
+                  <strong style={{ color: "var(--color-text-bright)" }}>Note:</strong> Figures shown relate to production outcomes generated during live campaigns and multi-business implementations for Victory Energy. Comparisons have been drawn with pre-automation performance.
                 </div>
                 <div style={{ marginTop: "8px" }}>
                   <em>Learn more about Scale Pods&apos; perspective on these business outcomes: </em>
@@ -1182,7 +1182,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              Why ScalePods for Industrial Enterprise Automation?
+              Why ScalePods for Industrial Business Automation?
             </h2>
             <p
               style={{
@@ -1195,7 +1195,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 textJustify: "inter-word"
               }}
             >
-              Enterprise operations require more than disconnected tools. Companies need unified operational operating systems that reflect their real procedures:
+              Whilst Victory Energy recognized the need for automation, it required systems built around its actual business processes rather than generic disconnected tools:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -1206,10 +1206,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                    Four systems built around real business work
+                    4 Systems Reflecting Business Processes
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Rather than forcing a generic chatbot into complex processes, ScalePods architected four distinct domains catered specifically to recruiting, sales, marketing, and multi-entity accounting.
+                    Each operating system—Talent OS, Growth OS (sales), Growth OS (marketing), and Financial OS—was tailored specifically to fit how each department already works rather than forcing teams into rigid generic tools.
                   </p>
                 </div>
               </div>
@@ -1221,10 +1221,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 </div>
                 <div>
                   <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                    Automation with human decisions in the loop
+                    Automation with Human Oversight
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Routine coordination and data extraction are fully automated, while critical evaluations—such as hiring, sales meetings, content publication, and financial approvals—remain strictly with responsible actors.
+                    Systems handle data extraction, alerting, follow-up, and coordination automatically while staff retain full control over decisions—recruiters appoint candidates, sales lead dialogue, marketers approve copy, and finance approves financial items.
                   </p>
                 </div>
               </div>
@@ -1286,7 +1286,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 maxWidth: "700px"
               }}
             >
-              Scale Businesses Effectively Without Exponential Administrative Work
+              Scale Businesses Effectively, And Avoid Exponential Administrative Labour
             </h3>
             <p
               style={{
@@ -1297,7 +1297,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 margin: 0
               }}
             >
-              Extending across multiple entities creates heavy manual work in recruitment, sales, marketing, and finance. By combining <strong>AI automation tools</strong> with <strong>enterprise workflow automation</strong> built around your procedures, ScalePods speeds execution while keeping people in control.{" "}
+              Extending business operations across multiple entities generates substantial manual labour across recruitment, sales, marketing, and finance. By combining <strong>AI automation tools</strong> with <strong>enterprise workflow automation</strong> built around your procedures, ScalePods speeds execution while keeping people in control.{" "}
               <Link
                 href="/"
                 style={{
@@ -1328,7 +1328,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 }}
                 className="hover:scale-[1.03] active:scale-[0.98]"
               >
-                Schedule an Automation Discovery Call
+                Book an Automation Discovery Call
                 <ArrowRight style={{ width: "16px", height: "16px" }} />
               </Link>
             </div>

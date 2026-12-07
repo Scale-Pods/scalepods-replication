@@ -35,32 +35,32 @@ interface MiguelCaseStudyProps {
 
 const defaultFaqs = [
   {
-    q: "1. What is an AI-led clinic lead generation tool?",
-    a: "An AI-led clinic lead generation tool helps businesses discover and contact prospective clinics—collecting clinic data, finding social profiles and contact details, creating personalized outreach messages, managing automated follow-ups, qualifying interested leads via BANT, and syncing bookings into Pipedrive CRM and Calendly."
+    q: "1. What Is an AI-led Clinic Lead Generation Tool?",
+    a: "An AI-led clinic lead generation tool helps businesses find and contact potential clinic customers—collecting and reviewing clinic data, finding social media profiles and contact details, creating personal messages, managing follow-ups, and qualifying leads. In Miguel's project, the tool also connected LinkedIn, Pipedrive CRM, and Calendly."
   },
   {
-    q: "2. How were 47 clinics identified?",
-    a: "A central sheet defined the target cities and clinic categories. An automated scraper collected clinic records from public and commercial directories while licensed data tools added social media links and staff contacts—identifying and processing 47 of 50 target clinics automatically, with 3 flagged for manual review."
+    q: "2. How Were 47 Clinics Identified?",
+    a: "A central sheet was used to select the areas and clinic types. An automated scraper collected clinic data from open and commercial directories while licensed data tools added social media profiles and staff contact details. In total, 47 of the 50 target clinics were fully identified and processed, with 3 clinic records marked for manual review."
   },
   {
-    q: "3. How did AI create personalized messages for clinics?",
-    a: "The AI reviewed each clinic's website and recent social posts to extract services, positioning, staff credentials, and clinic achievements—generating tailored opening hooks that a human team member reviewed and approved before sending."
+    q: "3. How Did AI Create Personal Messages for Clinics?",
+    a: "The AI reviewed clinic websites and recent social media posts looking for services, how each clinic presents its services, staff profiles and qualifications, and clinic achievements. It used those details to create a personal introductory message, and a staff member then reviewed, approved, or changed each message."
   },
   {
-    q: "4. How was LinkedIn engagement managed?",
-    a: "Approved messages were sent via Unipile's LinkedIn API using randomized timing and strict daily caps of 15–20 actions per account. While no technical setup guarantees permanent platform immunity, these limits gave the team tighter outreach control with zero accounts restricted during the pilot."
+    q: "4. How Was LinkedIn Engagement Managed?",
+    a: "Approved messages were sent using Unipile's LinkedIn API with a daily limit of around 15–20 actions per account sent at randomized intervals. While these limits gave the team tighter control over outreach with zero accounts restricted during the pilot, they cannot guarantee that LinkedIn will never restrict an account."
   },
   {
-    q: "5. How did the AI Concierge qualify leads using BANT?",
-    a: "When a clinic expressed interest, the AI Concierge responded in under 60 seconds to qualify Budget, Authority, Need, and Timeline conversationally—then passed verified qualification details directly into Pipedrive CRM."
+    q: "5. How Did the AI Concierge Qualify Leads Using BANT?",
+    a: "When a clinic showed interest, the AI Concierge replied in under 60 seconds and used the BANT method to check Budget, Authority, Need, and Timeline conversationally—sending verified qualification details directly to Pipedrive CRM."
   },
   {
-    q: "6. What tools were integrated into the lead generation workflow?",
-    a: "The workflow connected Unipile (LinkedIn outreach), Pipedrive CRM (lead and qualification tracking), Calendly (appointment booking), a central targeting sheet, and AI models to personalize outreach, filter out-of-office replies, and qualify buyers."
+    q: "6. What Tools Were Used in the Lead Generation Tool?",
+    a: "The workflow connected Unipile (LinkedIn activity), Pipedrive CRM (lead and qualification storage), Calendly (appointment booking), a central targeting sheet (target areas, clinic types, and input details), and AI models to personalise messages, classify replies, and qualify buyers."
   },
   {
-    q: "7. Can this lead generation tool scale to additional regions and markets?",
-    a: "Yes. Miguel can target new geographic areas or clinic types simply by adding rows to the central control sheet—and the same outbound architecture can be adapted across other B2B verticals."
+    q: "7. Can This Lead Generation Tool Be Used in More Areas?",
+    a: "Yes. Miguel could add new areas and clinic types through the central sheet so the same process could find clinics, enhance their data, create personal messages, and manage outreach. The same approach can also support lead generation across other B2B markets."
   }
 ];
 
@@ -135,7 +135,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))",
             gap: "16px",
             marginBottom: "60px"
           }}
@@ -252,6 +252,28 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
               Instant BANT mapping to Pipedrive CRM
             </div>
           </div>
+
+          {/* Stat 6 */}
+          <div
+            className="premium-card"
+            style={{
+              padding: "20px",
+              textAlign: "center",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center"
+            }}
+          >
+            <div style={{ fontSize: "36px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px" }}>
+              <AnimatedMetric value={4} duration={1400} />
+            </div>
+            <div style={{ fontSize: "12px", fontWeight: 600, color: "var(--color-text-bright)", marginBottom: "4px" }}>
+              Auto-Messages Redirected
+            </div>
+            <div style={{ fontSize: "11px", color: "var(--color-text-muted)" }}>
+              Moved away from LinkedIn stream
+            </div>
+          </div>
         </div>
 
         {/* ── Project Overview Card ── */}
@@ -279,7 +301,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   marginBottom: "12px"
                 }}
               >
-                About the Client &amp; Outbound Goal
+                Project Summary: Background and Aim
               </h3>
               <p
                 style={{
@@ -438,7 +460,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              The Challenges: Why Manual Prospecting Couldn&apos;t Scale
+              The Problem: Manual Clinic Lead Generation Was Hard to Scale
             </h2>
             <p
               style={{
@@ -448,7 +470,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 marginBottom: "36px"
               }}
             >
-              Outbound clinic sales requires precise positioning and high credibility. Miguel struggled with four fundamental operational bottlenecks that made expanding into new geographic markets cost-prohibitive:
+              Finding a clinic&apos;s name is only the first step—sales teams also need to understand its services, staff, and business focus. Miguel faced four main problems across expanding geographic markets:
             </p>
 
             {/* Challenges Grid */}
@@ -469,11 +491,11 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                     <MapPin style={{ width: "20px", height: "20px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                    1. Manual Prospecting Across Geographic Areas
+                    1. Difficulties in Finding Clinics in Different Areas
                   </h3>
                 </div>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  Every time Miguel entered a new territory, reps had to repeat directory searches, list building, website checks, and contact discovery manually. Using <strong>sales prospecting automation</strong> supports structured <strong>sales lead management</strong> as geographic coverage expands.
+                  Every time Miguel entered a new territory, reps repeated directory searches, list building, website checks, staff reviews, and contact discovery manually. Using <strong>sales prospecting automation</strong> supports structured <strong>sales lead management</strong> without starting from scratch in each new area.
                 </p>
               </div>
 
@@ -493,11 +515,11 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                     <MessageSquare style={{ width: "20px", height: "20px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                    2. Generic, Template-Driven Outreach
+                    2. Messages Were Not Personal Enough
                   </h3>
                 </div>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  Generic cold outreach ignored each clinic&apos;s actual treatments, staff, and market focus, so clinic owners spotted templates right away. Pairing <strong>AI for sales prospecting</strong> with <strong>AI-powered sales</strong> research lets teams craft outreach grounded in real clinic context.
+                  Generic outreach lacked specifics about each clinic&apos;s treatments, staff, or market position, so clinic owners spotted templates right away. Pairing <strong>AI for sales prospecting</strong> with <strong>AI-powered sales</strong> research bases outreach on real clinic details.
                 </p>
               </div>
 
@@ -517,11 +539,11 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                     <Clock style={{ width: "20px", height: "20px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                    3. Difficult Keeping Up With Multi-Touch Follow-Ups
+                    3. Follow-Ups Were Hard to Manage
                   </h3>
                 </div>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  Tracking Day 3 value follow-ups, Day 5 case-study/VSL touches, and Day 7 polite closing notes across dozens of LinkedIn threads led to missed replies. Applying <strong>sales process automation</strong> inside modern <strong>sales automation tools</strong> keeps multi-touch outreach on schedule.
+                  Tracking Day 3 useful info, Day 5 case-study or VSL touches, and Day 7 polite final follow-ups across many LinkedIn threads led to missed replies. Applying <strong>sales process automation</strong> inside modern <strong>sales automation tools</strong> keeps multi-touch outreach on schedule.
                 </p>
               </div>
 
@@ -541,11 +563,11 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                     <UserCheck style={{ width: "20px", height: "20px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                    4. Identifying Real Intent &amp; Qualification Bottlenecks
+                    4. Leads Needed Faster Qualification
                   </h3>
                 </div>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  When clinics replied with interest, reps still had to verify decision-makers, check fit, schedule calls, and log everything by hand. A connected <strong>sales automation CRM</strong> process speeds up replies and syncs lead records automatically without duplicate data entry.
+                  When clinics showed interest, reps still had to verify decision-makers, assess fit, arrange meetings, and log notes by hand. A connected <strong>sales automation CRM</strong> process responds rapidly and updates sales records without duplicate manual entry.
                 </p>
               </div>
             </div>
@@ -563,7 +585,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              The Solution: AI-Powered Lead Generation &amp; Conversion System
+              The Solution: AI-Led Lead Generation and Sales Tool
             </h2>
             <p
               style={{
@@ -611,16 +633,16 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                         ENGINE 01
                       </span>
                       <h3 style={{ fontSize: "22px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                        Find &amp; Enrich Leads
+                        Engine 01: Clinic Lead Identification and Data Enhancement
                       </h3>
                     </div>
                     <p style={{ fontSize: "15px", color: "var(--color-text-muted)", lineHeight: 1.7, marginBottom: "16px" }}>
-                      Outbound success begins with verified targeting. Using a master control sheet, Miguel sets the target cities and aesthetic verticals. An automated web scraper pulls clinic business data directly from public and commercial directories. Next, a licensed data provider enriches each clinic profile with social links across <strong>Instagram, Facebook, and LinkedIn</strong>, alongside verified practitioner emails and phone numbers.
+                      Miguel selected target areas and clinic types via a central sheet. An automated scraper collected clinic records from open and commercial online directories, while licensed data tools enriched each profile with <strong>Instagram, Facebook, and LinkedIn profiles</strong>, staff email addresses, and telephone numbers in one organized format.
                     </p>
                     <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "8px", fontSize: "14px", color: "var(--color-text-muted)" }}>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Control Sheet Driven:</strong> Instantly pivot targeting across cities without changing technical code.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Multi-Channel Enrichment:</strong> Collects Instagram, Facebook, and LinkedIn footprints for full context.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Automated Validation:</strong> Formats raw data into structured lead objects ready for custom AI hooks.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Custom Areas &amp; Clinic Types:</strong> Change target cities and clinic specialties through the central sheet.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>More Complete Data:</strong> Collects Instagram, Facebook, LinkedIn, staff emails, and phone numbers across sources.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Organized Information:</strong> Structures every record consistently for message generation and review.</li>
                     </ul>
                   </div>
                   <div className="lg:col-span-5">
@@ -657,16 +679,16 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                         ENGINE 02
                       </span>
                       <h3 style={{ fontSize: "22px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                        Personalize Outreach with Human Review
+                        Engine 02: Personalised Messages Reviewed by People
                       </h3>
                     </div>
                     <p style={{ fontSize: "15px", color: "var(--color-text-muted)", lineHeight: 1.7, marginBottom: "16px" }}>
-                      Instead of relying on boilerplate copy, an advanced AI model crawls the clinic&apos;s website and recent social media posts to identify specific treatments offered, patient positioning, and doctor credentials. The model generates hyper-specific outreach hooks referencing genuine clinic information. To guarantee 100% brand safety, every hook is presented in a daily batch approval dashboard where a human reviewer confirms or adjusts it with a single click.
+                      The AI reviewed clinic websites and recent social posts to extract services offered, how the clinic presents its services, staff profiles and qualifications, and clinic achievements. Rather than auto-sending, it displays every draft in a review dashboard where staff check, approve, or adjust each message before sending.
                     </p>
                     <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "8px", fontSize: "14px", color: "var(--color-text-muted)" }}>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Contextual Fact Extraction:</strong> AI references actual treatments and clinic achievements.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Human-in-the-Loop Gateway:</strong> Reviewers verify message accuracy before anything is sent.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>High Authenticity:</strong> Prospects feel individually researched rather than mass marketed.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Personal Message:</strong> References accurate information about each clinic&apos;s treatments and achievements.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Human Review:</strong> Staff check, edit, or approve every message in the review dashboard prior to dispatch.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Consistent Personalization:</strong> Keeps every outreach hook grounded in the clinic&apos;s real profile.</li>
                     </ul>
                   </div>
                 </div>
@@ -681,16 +703,16 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                         ENGINE 03
                       </span>
                       <h3 style={{ fontSize: "22px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                        Automated LinkedIn Outreach via Unipile
+                        Engine 03: LinkedIn Engagement Through Unipile
                       </h3>
                     </div>
                     <p style={{ fontSize: "15px", color: "var(--color-text-muted)", lineHeight: 1.7, marginBottom: "16px" }}>
-                      Approved outreach flows through Unipile&apos;s LinkedIn API with randomized intervals and daily caps of <strong>15–20 connection requests and messages per account</strong>. Using structured <strong>outbound sales automation</strong> and practical <strong>sales automation solutions</strong> gives teams consistent control over outreach activity with human oversight—keeping zero accounts restricted during the pilot.
+                      Approved outreach flows through Unipile&apos;s LinkedIn API with randomized intervals and daily caps of <strong>15–20 actions per account</strong>. Using structured <strong>outbound sales automation</strong> and practical <strong>sales automation solutions</strong> gives teams consistent control over outreach activity with human oversight—keeping zero accounts restricted during the pilot.
                     </p>
                     <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "8px", fontSize: "14px", color: "var(--color-text-muted)" }}>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Unipile API Integration:</strong> Seamlessly dispatches connection requests with custom notes.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Randomized Human Pacing:</strong> Varies dispatch intervals to protect LinkedIn sender reputation.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>100% Account Safety:</strong> Capped action volumes prevent carrier spam triggers.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Automatic Message Sending:</strong> Eliminates manual copy-and-pasting across approved LinkedIn requests.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Controlled Activity:</strong> Daily caps (15–20 actions) and randomized intervals protect outreach consistency.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Consistent Process:</strong> Connection requests and follow-up messages follow one reliable standard.</li>
                     </ul>
                   </div>
                   <div className="lg:col-span-5">
@@ -727,16 +749,16 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                         ENGINE 04
                       </span>
                       <h3 style={{ fontSize: "22px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                        Automated Follow-Up &amp; Reply Categorization
+                        Engine 04: Automated Follow-Ups and Reply Classification
                       </h3>
                     </div>
                     <p style={{ fontSize: "15px", color: "var(--color-text-muted)", lineHeight: 1.7, marginBottom: "16px" }}>
-                      Unresponsive clinics are immediately enrolled into an automated multi-step nurturing cadence: Day 3 (First follow-up with value add), Day 5 (Second follow-up with case study video/VSL), and Day 7 (Polite breakup message). When replies register, an AI classification model categorizes the intent. Auto-responders and out-of-office notifications are automatically diverted to email to maintain a clean LinkedIn conversation queue.
+                      Unresponsive leads enter a structured nurture cadence: Day 3 (extra information), Day 5 (case study or video sales letter), and Day 7 (polite final message). Incoming replies are classified by AI, moving four out-of-office auto-responders to email during the pilot to keep the LinkedIn conversation stream clean.
                     </p>
                     <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "8px", fontSize: "14px", color: "var(--color-text-muted)" }}>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Consistent Cadence:</strong> Day 3, 5, and 7 touches without requiring manual sales memory.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Auto-Responder Filtering:</strong> 4 auto-responses diverted to email, preventing bot confusion.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Reply Intent Classification:</strong> Instantly detects genuine positive interest vs. opt-outs.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Automatic Follow-Ups:</strong> Day 3, 5, and 7 touches run on schedule without manual tracking.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Clear Message Stream:</strong> 4 automatic/out-of-office replies redirected to email away from active leads.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Better Response Tracking:</strong> AI classification separates genuine positive replies from automated notices.</li>
                     </ul>
                   </div>
                 </div>
@@ -751,20 +773,20 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                         ENGINE 05
                       </span>
                       <h3 style={{ fontSize: "22px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                        AI Concierge Qualification &amp; Pipedrive CRM Sync
+                        Engine 05: AI Concierge and Pipedrive CRM Lead Qualification
                       </h3>
                     </div>
                     <p style={{ fontSize: "15px", color: "var(--color-text-muted)", lineHeight: 1.7, marginBottom: "16px" }}>
-                      When a prospect shows genuine buying interest, the conversational AI Concierge replies in under 60 seconds, qualifies <strong>BANT (Budget, Authority, Need, Timeline)</strong>, schedules appointments via Calendly, and updates Pipedrive CRM automatically. Combined with{" "}
+                      When a clinic shows genuine interest, the AI Concierge replies in under 60 seconds, evaluates <strong>BANT (Budget, Authority, Need, Timeline)</strong> conversationally, shares Calendly booking access, and syncs Pipedrive CRM automatically. Combined with{" "}
                       <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>
                         Sales Workflow Automation
                       </Link>
-                      , broader <strong>automation in sales</strong> removes manual prospecting and CRM logging across every deal stage.
+                      , broader <strong>automation in sales</strong> connects prospecting, qualification, and CRM updates cleanly.
                     </p>
                     <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "8px", fontSize: "14px", color: "var(--color-text-muted)" }}>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Sub-60s Response Speed:</strong> Engages interested clinic owners when their attention is highest.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>BANT Qualification:</strong> Checks authority, budget, needs, and buying timeframe.</li>
-                      <li><strong style={{ color: "var(--color-text-bright)" }}>Full Pipedrive Sync:</strong> Zero manual CRM data entry for appointments or lead status.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Fast Replies:</strong> Interested leads receive helpful qualification responses in under one minute.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Clear Lead Qualification:</strong> Collects Budget, Authority, Need, and Timeline details naturally.</li>
+                      <li><strong style={{ color: "var(--color-text-bright)" }}>Less Manual CRM Work &amp; Easy Booking:</strong> Sends appointments and notes directly to Pipedrive and Calendly.</li>
                     </ul>
                   </div>
                   <div className="lg:col-span-5">
@@ -796,7 +818,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              The Results: Proven Pilot Performance
+              Key Results: Proven Pilot Performance
             </h2>
             <p
               style={{
@@ -806,7 +828,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 marginBottom: "36px"
               }}
             >
-              During the initial 50-clinic pilot run and test evaluations, the automated sales pipeline demonstrated substantial gains across discovery, engagement, and operational compliance:
+              During the initial 50-clinic pilot run, these results show how <strong>sales lead automation</strong> supports the full workflow from finding clinics to updating Pipedrive CRM:
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -816,10 +838,10 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   47 / 50
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Clinics Fully Found &amp; Enriched
+                  47/50 Clinics Identified and Processed
                 </h4>
                 <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  47 of the 50 pilot clinics were completely identified, enriched with social data, and processed automatically, with only 3 flagged for human review.
+                  47 of the 50 target clinics were completely identified and processed automatically, with three clinic records marked for manual review.
                 </p>
               </div>
 
@@ -829,10 +851,10 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   100%
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Verified Personalization
+                  100% Verified Personalization
                 </h4>
                 <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  Every generated hook contained verified business facts extracted directly from clinic websites and social footprints, verified by human review.
+                  Messages used accurate information about each clinic and its staff, and each message was checked by a person before it was sent.
                 </p>
               </div>
 
@@ -842,10 +864,10 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   ~34%
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  LinkedIn Connection Rate
+                  Around 34% LinkedIn Connection Rate
                 </h4>
                 <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  High-intent personalized hooks drove a ~34% connection rate, with 9 clinics actively engaging with the opening message and video sales letter.
+                  Around 34% of leads accepted connection requests, with nine clinics engaging with both the first message and the video sales letter.
                 </p>
               </div>
 
@@ -855,10 +877,10 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   0
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Accounts Flagged / Suspended
+                  No Accounts Flagged or Suspended
                 </h4>
                 <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  By strictly adhering to 15–20 daily limits and randomized human pacing via Unipile, outreach accounts remained in pristine standing.
+                  With 15–20 daily action caps and randomized intervals via Unipile, no accounts were flagged or suspended during the pilot.
                 </p>
               </div>
 
@@ -868,10 +890,10 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   4
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  Auto-Responders Diverted
+                  Four Automatic Messages Redirected
                 </h4>
                 <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  Out-of-office replies were automatically identified and filtered to email, keeping the LinkedIn pipeline clean and preventing bot confusion.
+                  Out-of-office replies were automatically recognized and moved away from the LinkedIn message stream to keep lead replies clear.
                 </p>
               </div>
 
@@ -881,10 +903,10 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   &lt; 60s
                 </div>
                 <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
-                  AI Concierge Response Time
+                  AI Concierge Qualified Leads in Under 60 Seconds
                 </h4>
                 <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  Warm replies received responses in under 60 seconds, evaluating BANT parameters and mapping appointment bookings into Pipedrive CRM.
+                  When a clinic showed interest, the AI Concierge asked qualification questions in under 60 seconds, shared supporting details, and synced Pipedrive CRM.
                 </p>
               </div>
             </div>
@@ -985,7 +1007,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
               }}
               className="hover:opacity-90"
             >
-              Book A Discovery Call <ArrowUpRight style={{ width: "18px", height: "18px" }} />
+              Book a Discovery Call <ArrowUpRight style={{ width: "18px", height: "18px" }} />
             </Link>
           </div>
 
@@ -1001,7 +1023,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 letterSpacing: "-0.02em"
               }}
             >
-              Frequently Asked Questions
+              Commonly Asked Questions
             </h2>
             <BlogFaqAccordion faqData={activeFaqs} />
           </div>
