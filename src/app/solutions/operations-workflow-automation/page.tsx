@@ -27,7 +27,6 @@ const AuditModal = dynamic(() => import("@/components/ui/AuditModal"), { ssr: fa
 const TestimonialCarousel = dynamic(() => import("@/components/ui/TestimonialCarousel"), { ssr: false });
 import { BrandsMarquee } from "@/components/sections/BrandsMarquee";
 import ClaudePartnership from "@/components/sections/ClaudePartnership";
-import OpenAIPartnership from "@/components/sections/OpenAIPartnership";
 import "./opspod.css";
 
 // ── Country codes list (Alphabetical) ──────────────────────────────────────
@@ -1843,9 +1842,8 @@ export default function OperationsWorkflowAutomationPage() {
         <BrandsMarquee />
       </div>
 
-      {/* Claude & OpenAI Partner Network sections */}
+      {/* Claude Partner Network section */}
       <ClaudePartnership />
-      <OpenAIPartnership />
 
       {/* ── FOLD 2: TRUST SIGNAL ── */}
       <motion.div
@@ -2066,106 +2064,7 @@ export default function OperationsWorkflowAutomationPage() {
 
       </motion.div>
 
-      {/* ── FOLD 5: MEASURABLE PERFORMANCE FRAMEWORK ── */}
-      <motion.div
-        className="sp-section-wrapper"
-        style={{ borderTop: "1px solid var(--color-border-faint)", paddingTop: "56px", paddingBottom: "56px" }}
-        initial={{ opacity: 0, y: 20, filter: "blur(8px)" }}
-        whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-        viewport={{ once: true, margin: "-60px" }}
-        transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-      >
-        <div style={{ textAlign: "center", maxWidth: "800px", marginLeft: "auto", marginRight: "auto", marginBottom: "40px" }}>
-          <div className="sp-hero-eyebrow">
-            <span style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "8px",
-              fontFamily: "var(--font-sans), sans-serif",
-              fontSize: "11px",
-              fontWeight: 600,
-              letterSpacing: "0.15em",
-              textTransform: "uppercase",
-              color: "var(--sp-accent)",
-            }}>
-              Operational Performance Framework
-            </span>
-          </div>
-
-          <h2 className="sp-hero-title" style={{ fontSize: "clamp(28px, 3.5vw, 44px)" }}>
-            Direct Operational Impact Across Enterprise Functions
-          </h2>
-
-          <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto", marginBottom: "0" }}>
-            See how ScalePods transforms fragmented manual handoffs into predictable, automated business operations across your core workflows.
-          </p>
-        </div>
-
-        {/* Impact Table */}
-        <div className="sp-table-wrapper">
-          <table className="sp-impact-table">
-            <thead>
-              <tr>
-                <th>Operational Function</th>
-                <th>Traditional Manual Friction</th>
-                <th>ScalePods Automated Pipeline</th>
-                <th>Measurable Outcome</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td className="sp-table-metric">Document Ingestion</td>
-                <td>30–45 mins per invoice/PO, tedious manual copy-pasting, high error rate</td>
-                <td>Optical vision parsing extracts line-items and cross-verifies ERP records in &lt;60 sec</td>
-                <td className="sp-table-result">90% cycle time reduction &amp; 0 data entry errors</td>
-              </tr>
-              <tr>
-                <td className="sp-table-metric">Process Handoffs</td>
-                <td>Fragmented emails, forgotten WhatsApps, and multi-day approval delays</td>
-                <td>Context-aware decision trees, automatic task routing, and SLA escalation alerts</td>
-                <td className="sp-table-result">Zero approval bottlenecks &amp; 100% SLA compliance</td>
-              </tr>
-              <tr>
-                <td className="sp-table-metric">Partner &amp; Vendor Onboarding</td>
-                <td>Weeks spent collecting tax IDs, bank proofs, and compliance certifications</td>
-                <td>Self-service interactive digital portals with real-time verification checks</td>
-                <td className="sp-table-result">4.2× faster partner onboarding velocity</td>
-              </tr>
-              <tr>
-                <td className="sp-table-metric">IT &amp; User Provisioning</td>
-                <td>Manual ticket queues, delayed software access, and missed de-provisioning</td>
-                <td>Automated role-based access triggers and instant termination offboarding protocols</td>
-                <td className="sp-table-result">100% audit-compliant security governance</td>
-              </tr>
-              <tr>
-                <td className="sp-table-metric">Executive Visibility</td>
-                <td>Disconnected monthly spreadsheets, delayed cost reports, and operational blind spots</td>
-                <td>Unified real-time operational telemetry, cost center attribution, and throughput OS</td>
-                <td className="sp-table-result">Immediate ROI transparency &amp; root cause clarity</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div style={{ display: "flex", justifyContent: "center", marginTop: "16px" }}>
-          <motion.button 
-            whileHover={{ y: -2, scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            transition={{ type: "spring", stiffness: 400, damping: 15 }}
-            className="sp-stats-cta-btn"
-            onClick={() => {
-              setAuditModalTitle("Request Operational Architecture Review");
-              setAuditModalSourceName("Operations Workflow Automation - Performance Table CTA");
-              setIsAuditModalOpen(true);
-            }}
-          >
-            <span>Request Operational Architecture Review</span>
-            <span style={{ fontSize: "14px", fontWeight: 700 }}>→</span>
-          </motion.button>
-        </div>
-      </motion.div>
-
-      {/* ── FOLD 6: STATS & BENEFITS ── */}
+      {/* ── FOLD 5: STATS & BENEFITS ── */}
       <motion.div
         className="sp-section-wrapper"
         style={{ borderTop: "1px solid var(--color-border-faint)", position: "relative", paddingTop: "56px", paddingBottom: "56px" }}
@@ -2511,9 +2410,9 @@ export default function OperationsWorkflowAutomationPage() {
               q: "What is document audit automation?",
               a: (
                 <>
-                  Document audit automation uses technology and AI to check, validate, and compare business records such as supplier invoices, E-Way Bills, Lorry Receipts (LR), and Goods Received Notes (GRN). The system extracts information from each document, checks it against other records while handling varying date formats and supplier name variations, and highlights issues like GSTIN mismatches and missing details.
+                  Document audit automation uses technology and AI to check, validate, and compare business records. These records may include supplier invoices, E-Way Bills, Lorry Receipts (LR), and Goods Received Notes (GRN). The system extracts information from each document and checks it against other records. It can also handle different date formats and supplier name variations, highlighting issues such as GSTIN mismatches and missing information.
                   <span style={{ display: "block", marginTop: "8px" }}>
-                    Unlike manual spot-checking, automated checks cover every transaction—reducing errors and preventing supply chain issues before goods enter inventory.
+                    Unlike manual spot-checking, automated checks can cover every transaction. This helps reduce errors and prevent supply chain issues before goods enter inventory.
                   </span>
                 </>
               )
@@ -2524,34 +2423,54 @@ export default function OperationsWorkflowAutomationPage() {
                 <>
                   Audit automation helps businesses reduce compliance risks and speed up operational work. It can:
                   <ul style={{ margin: "8px 0", paddingLeft: "20px", listStyleType: "disc" }}>
-                    <li>Reduce manual data entry and check documents across every transaction.</li>
+                    <li>Reduce manual data entry.</li>
+                    <li>Check documents across every transaction.</li>
                     <li>Verify more than 14 fields, including HSN codes, weight, and tax details.</li>
-                    <li>Complete checks in under 60 seconds per transaction, cutting manual document comparison time by up to 90%.</li>
-                    <li>Identify errors before they affect operations and reveal recurring root causes.</li>
+                    <li>Complete checks in under 60 seconds per transaction.</li>
+                    <li>Reduce the time spent on manual document comparisons by up to 90%.</li>
+                    <li>Identify errors before they affect operations.</li>
                   </ul>
+                  It can also help teams understand repeated issues and make better decisions.
                 </>
               )
             },
             {
               q: "How secure is my data when using AI automation tools?",
-              a: "Data security is an important part of enterprise automation. AI automation tools can use encryption, role-based access controls, and isolated data processing environments to protect business information. ScalePods uses secure workflows and access controls to support the audit process and ensures proprietary records are never used to train public AI models."
+              a: (
+                <>
+                  Data security is an important part of enterprise automation. AI automation tools can use encryption, role-based access controls, and isolated data processing environments to protect business information.
+                  <span style={{ display: "block", marginTop: "8px" }}>
+                    For sensitive records, businesses should also check how their provider handles uploaded data and whether it is used to train public AI models. ScalePods uses secure workflows and access controls to support the audit process. Businesses should review the relevant security and data-handling terms before implementation.
+                  </span>
+                </>
+              )
             },
             {
               q: "Can Operations Pod work for businesses outside steel and manufacturing?",
               a: (
                 <>
-                  Yes. Operations Pod supports any business handling large volumes of logistics, procurement, and supply chain documents by comparing quantities, dates, and supplier details across industries including:
+                  Yes. Operations Pod can support businesses that handle large volumes of logistics, procurement, and supply chain documents. It is not limited to steel or manufacturing. The system can compare information across multiple files and check details such as quantities, dates, and supplier information. It can support businesses in areas such as:
                   <ul style={{ margin: "8px 0", paddingLeft: "20px", listStyleType: "disc" }}>
-                    <li>FMCG &amp; Retail distribution</li>
-                    <li>Logistics &amp; Supply Chain</li>
-                    <li>Pharmaceuticals &amp; Manufacturing</li>
+                    <li>FMCG</li>
+                    <li>Retail distribution</li>
+                    <li>Logistics</li>
+                    <li>Pharmaceuticals</li>
+                    <li>Manufacturing</li>
                   </ul>
+                  This makes it useful for businesses that need accurate document checks and better control over transactions.
                 </>
               )
             },
             {
               q: "How does the approval and audit trail system work?",
-              a: "The approval system gives decision-makers a central place to review audit results. For every checked transaction, users can view a summary alongside underlying records to understand discrepancies, then approve or reject with one click. Each decision is recorded with a timestamp and user details, creating a searchable history for complete accountability."
+              a: (
+                <>
+                  The approval system gives decision-makers a central place to review audit results. When a transaction is checked, users can view a summary and the underlying data. This helps them understand any differences without searching through paperwork.
+                  <span style={{ display: "block", marginTop: "8px" }}>
+                    They can then approve or reject the transaction with one click. The system records each decision with a timestamp and user details. This creates a searchable history for every shipment and supports clear accountability.
+                  </span>
+                </>
+              )
             }
           ].map((faq, idx) => {
             const isExpanded = expandedFaq === idx;

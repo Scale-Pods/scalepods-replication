@@ -70,7 +70,7 @@ const opsJsonLd = buildSolutionSchemaGraph({
   faqs: [
     {
       q: "What is document audit automation?",
-      a: "Document audit automation uses technology and AI to check, validate, and compare business records such as supplier invoices, E-Way Bills, Lorry Receipts (LR), and Goods Received Notes (GRN). The system extracts information from each document, checks it against other records while handling varying date formats and supplier name variations, and highlights issues like GSTIN mismatches and missing details. Unlike manual spot-checking, automated checks cover every transaction.",
+      a: "Document audit automation uses technology and AI to check, validate, and compare business records such as supplier invoices, E-Way Bills, Lorry Receipts (LR), and Goods Received Notes (GRN). The system extracts information from each document, checks it against other records while handling different date formats and supplier name variations, and highlights issues such as GSTIN mismatches and missing information. Unlike manual spot-checking, automated checks can cover every transaction.",
     },
     {
       q: "What are the benefits of audit automation?",
@@ -78,15 +78,15 @@ const opsJsonLd = buildSolutionSchemaGraph({
     },
     {
       q: "How secure is my data when using AI automation tools?",
-      a: "Data security is an important part of enterprise automation. AI automation tools can use encryption, role-based access controls, and isolated data processing environments to protect business information. ScalePods uses secure workflows and access controls to support the audit process and ensures proprietary records are never used to train public AI models.",
+      a: "Data security is an important part of enterprise automation. AI automation tools can use encryption, role-based access controls, and isolated data processing environments to protect business information. Businesses should check how their provider handles uploaded data and whether it is used to train public AI models. ScalePods uses secure workflows and access controls to support the audit process.",
     },
     {
       q: "Can Operations Pod work for businesses outside steel and manufacturing?",
-      a: "Yes. Operations Pod can support businesses that handle large volumes of logistics, procurement, and supply chain documents—comparing quantities, dates, and supplier information across industries including FMCG, retail distribution, logistics, pharmaceuticals, and manufacturing.",
+      a: "Yes. Operations Pod can support businesses that handle large volumes of logistics, procurement, and supply chain documents. It is not limited to steel or manufacturing. The system can compare information across multiple files and check details such as quantities, dates, and supplier information across industries including FMCG, retail distribution, logistics, pharmaceuticals, and manufacturing.",
     },
     {
       q: "How does the approval and audit trail system work?",
-      a: "The approval system gives decision-makers a central place to review audit results. When a transaction is checked, users can view a summary alongside underlying records, then approve or reject with one click. The system records each decision with a timestamp and user details, creating a searchable history for every shipment.",
+      a: "The approval system gives decision-makers a central place to review audit results. When a transaction is checked, users can view a summary and the underlying data, then approve or reject with one click. The system records each decision with a timestamp and user details, creating a searchable history for every shipment and supporting clear accountability.",
     },
   ],
 });

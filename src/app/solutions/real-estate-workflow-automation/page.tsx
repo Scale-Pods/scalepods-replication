@@ -880,6 +880,9 @@ export default function RealEstateWorkflowAutomationPage() {
           <p className="sp-section-subheading">
             Using <strong>AI and real estate</strong> technology can help turn manual agency tasks into a more connected sales process. With <strong>real estate workflow automation</strong>, agencies can respond to inquiries faster, qualify buyers around the clock, and reduce routine work for sales teams.
           </p>
+          <p className="sp-section-subheading" style={{ marginTop: "8px", marginBottom: 0 }}>
+            The following industry benchmark figures are presented on this page:
+          </p>
         </div>
 
         <div className="sp-telemetry-grid">
@@ -1005,6 +1008,9 @@ export default function RealEstateWorkflowAutomationPage() {
             </div>
             <h3 className="sp-pod-card-title">Real Estate Sales Pod</h3>
             <div className="sp-pod-card-subtitle">Autonomous Lead Sourcing and Engagement</div>
+            <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.5, margin: "0 0 12px 0" }}>
+              Find potential buyers, start conversations, and manage early sales activities.
+            </p>
             <div className="sp-pod-card-list">
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
@@ -1038,6 +1044,9 @@ export default function RealEstateWorkflowAutomationPage() {
             </div>
             <h3 className="sp-pod-card-title">Real Estate Marketing Automation Pod</h3>
             <div className="sp-pod-card-subtitle">Grow Your Digital Reach with Less Manual Work</div>
+            <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.5, margin: "0 0 12px 0" }}>
+              Plan and manage property marketing campaigns across digital channels.
+            </p>
             <div className="sp-pod-card-list">
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
@@ -1071,6 +1080,9 @@ export default function RealEstateWorkflowAutomationPage() {
             </div>
             <h3 className="sp-pod-card-title">Exhibition and Event Pod</h3>
             <div className="sp-pod-card-subtitle">Turn Property Events into Sales Opportunities</div>
+            <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.5, margin: "0 0 12px 0" }}>
+              Capture visitor details, identify potential buyers, and follow up after events.
+            </p>
             <div className="sp-pod-card-list">
               <div className="sp-pod-card-item">
                 <Check size={16} className="sp-pod-card-icon" />
