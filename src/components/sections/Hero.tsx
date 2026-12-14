@@ -1,105 +1,176 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
-import { ArrowUpRight, ArrowDown } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { ArrowUpRight, ArrowDown, Volume2, VolumeX, RotateCcw } from "lucide-react";
 import ParticlesBackground from "@/components/ui/ParticlesBackground";
 import Link from "next/link";
 import { useTheme } from "@/components/providers/ThemeProvider";
 
 export default function Hero() {
   const { resolvedTheme } = useTheme();
-  const [desktopVideoSrc, setDesktopVideoSrc] = useState<string | null>(null);
+  const sectionRef = useRef<HTMLElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const hasUnmutedOnceRef = useRef(false);
+  const isMutedRef = useRef(true);
+  const [videoAttached, setVideoAttached] = useState(false);
+  const [showOnMobile, setShowOnMobile] = useState(false);
+  const [isMuted, setIsMuted] = useState(true);
 
-  // Attach desktop background video only on viewports >= 768px after window load + idle/interaction
-  // so neither Mobile nor Desktop initial paint/payload includes the 993KB MP4 stream.
+  // Localhost experiment: attach WebM (VP9 + Opus) + faststart MP4 (H.264 + AAC)
+  // immediately after first paint on desktop (>= 768px) while keeping mobile instant until toggled.
   useEffect(() => {
-    if (typeof window === "undefined" || window.innerWidth < 768) return;
+    if (typeof window === "undefined") return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    let attached = false;
-    const events = ["pointerdown", "keydown", "scroll", "touchstart", "wheel"] as const;
-    let timer: ReturnType<typeof setTimeout> | undefined;
-    let idleId: number | undefined;
-
-    const attachVideo = () => {
-      if (attached) return;
-      attached = true;
-      cleanup();
-      setDesktopVideoSrc("/background.mp4");
-    };
-
-    const scheduleAfterLoad = () => {
-      timer = setTimeout(() => {
-        if ("requestIdleCallback" in window) {
-          idleId = window.requestIdleCallback(attachVideo, { timeout: 2000 });
-        } else {
-          attachVideo();
-        }
-      }, 10000);
-    };
-
-    const cleanup = () => {
-      for (const evt of events) window.removeEventListener(evt, attachVideo);
-      window.removeEventListener("load", scheduleAfterLoad);
-      if (timer) clearTimeout(timer);
-      if (idleId !== undefined && "cancelIdleCallback" in window) {
-        window.cancelIdleCallback(idleId);
-      }
-    };
-
-    for (const evt of events) {
-      window.addEventListener(evt, attachVideo, { once: true, passive: true });
+    if (window.innerWidth >= 768) {
+      const raf = requestAnimationFrame(() => setVideoAttached(true));
+      return () => cancelAnimationFrame(raf);
     }
-
-    if (document.readyState === "complete") {
-      scheduleAfterLoad();
-    } else {
-      window.addEventListener("load", scheduleAfterLoad, { once: true });
-    }
-
-    return cleanup;
   }, []);
+
+  // Load and start playback whenever sources attach
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video || !videoAttached) return;
+    video.load();
+    video.muted = isMutedRef.current;
+    void video.play().catch(() => {});
+  }, [videoAttached]);
+
+  // Imperatively sync muted state (React JSX muted prop alone can desync DOM state)
+  useEffect(() => {
+    isMutedRef.current = isMuted;
+    if (videoRef.current) {
+      videoRef.current.muted = isMuted;
+    }
+  }, [isMuted]);
+
+  // Pause and mute when scrolled past hero; resume muted loop when scrolling back
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        const video = videoRef.current;
+        if (!video || !videoAttached) return;
+        if (entry.isIntersecting) {
+          void video.play().catch(() => {});
+        } else {
+          video.pause();
+          video.muted = true;
+          setIsMuted(true);
+        }
+      },
+      { threshold: 0.2 }
+    );
+
+    io.observe(el);
+    return () => io.disconnect();
+  }, [videoAttached]);
+
+  const handleToggleSound = () => {
+    const nextMuted = !isMuted;
+    if (!videoAttached) {
+      hasUnmutedOnceRef.current = true;
+      setShowOnMobile(true);
+      setVideoAttached(true);
+      setIsMuted(false);
+      if (videoRef.current) {
+        videoRef.current.muted = false;
+      }
+      return;
+    }
+
+    const video = videoRef.current;
+    if (video) {
+      if (!nextMuted && !hasUnmutedOnceRef.current) {
+        hasUnmutedOnceRef.current = true;
+        video.currentTime = 0;
+      }
+      video.muted = nextMuted;
+      if (!nextMuted) {
+        void video.play().catch(() => {
+          video.muted = true;
+          setIsMuted(true);
+          void video.play().catch(() => {});
+        });
+      }
+    }
+    setIsMuted(nextMuted);
+  };
+
+  const handleRestartVideo = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.currentTime = 0;
+    video.muted = false;
+    setIsMuted(false);
+    void video.play().catch(() => {
+      video.muted = true;
+      setIsMuted(true);
+      void video.play().catch(() => {});
+    });
+  };
 
   const isDark = resolvedTheme === "dark";
 
   return (
     <section
+      ref={sectionRef}
       id="hero"
       className="relative min-h-[100svh] flex flex-col items-center justify-center overflow-hidden"
       style={{ background: "var(--color-bg-page)" }}
     >
-      {/* ── MOBILE BACKDROP (pure CSS gradient — zero low-entropy poster & zero filter repaint so <h1> is immediate LCP) ── */}
-      <div
-        className="md:hidden absolute inset-0 w-full h-full z-0 pointer-events-none"
-        style={{
-          background: isDark
-            ? "radial-gradient(ellipse 85% 60% at 50% 35%, rgba(16, 40, 78, 0.55) 0%, rgba(4, 7, 13, 0.96) 72%, #04070D 100%)"
-            : "radial-gradient(ellipse 85% 60% at 50% 35%, rgba(219, 234, 254, 0.55) 0%, rgba(248, 250, 247, 0.96) 72%, #F8FAF7 100%)",
-        }}
-      />
+      {/* ── MOBILE BACKDROP (pure CSS gradient until user opts into video/audio) ── */}
+      {!showOnMobile && (
+        <div
+          className="md:hidden absolute inset-0 w-full h-full z-0 pointer-events-none"
+          style={{
+            background: isDark
+              ? "radial-gradient(ellipse 85% 60% at 50% 35%, rgba(16, 40, 78, 0.55) 0%, rgba(4, 7, 13, 0.96) 72%, #04070D 100%)"
+              : "radial-gradient(ellipse 85% 60% at 50% 35%, rgba(219, 234, 254, 0.55) 0%, rgba(248, 250, 247, 0.96) 72%, #F8FAF7 100%)",
+          }}
+        />
+      )}
 
-      {/* ── DESKTOP BACKGROUND POSTER + DEFERRED VIDEO (hidden on mobile) ── */}
-      <div className="hidden md:block absolute inset-0 w-full h-full z-0 pointer-events-none">
+      {/* ── BACKGROUND STREAMING VIDEO (WebM VP9+Opus first, H.264+AAC faststart MP4 fallback) ── */}
+      <div className={`${showOnMobile ? "block" : "hidden md:block"} absolute inset-0 w-full h-full z-0 pointer-events-none`}>
         <video
+          ref={videoRef}
           autoPlay
           loop
-          muted
+          muted={isMuted}
           playsInline
-          preload="none"
-          poster="/background-poster.webp"
+          preload={videoAttached ? "metadata" : "none"}
+          poster="/videos/hero-updated-poster.webp"
+          onCanPlay={() => {
+            const video = videoRef.current;
+            if (video && !isMuted && video.paused) {
+              video.muted = false;
+              void video.play().catch(() => {});
+            }
+          }}
           className="absolute inset-0 w-full h-full object-cover hero-video"
           style={{
             objectPosition: "center",
             filter: isDark
-              ? "hue-rotate(200deg) saturate(0.25) brightness(0.35)"
-              : "grayscale(1) contrast(1.1) brightness(1.2) opacity(0.6)",
-            opacity: isDark ? 0.35 : 0.22,
+              ? isMuted
+                ? "brightness(0.82) contrast(1.06)"
+                : "brightness(0.95) contrast(1.05)"
+              : "grayscale(0.2) contrast(1.05) brightness(1.1)",
+            opacity: isDark ? (isMuted ? 0.62 : 0.88) : 0.25,
             transition: "filter 0.4s ease, opacity 0.4s ease",
             pointerEvents: "none",
           }}
         >
-          {desktopVideoSrc && <source src={desktopVideoSrc} type="video/mp4" />}
+          {videoAttached && (
+            <>
+              <source src="/videos/hero-updated.webm" type="video/webm" />
+              <source src="/videos/hero-updated.mp4" type="video/mp4" />
+            </>
+          )}
         </video>
       </div>
 
@@ -108,13 +179,16 @@ export default function Hero() {
         <ParticlesBackground />
       </div>
 
-      {/* Gradient overlay — DESKTOP ONLY */}
+      {/* Gradient readability scrim */}
       <div
-        className="hidden md:block absolute inset-0 z-[2] pointer-events-none"
+        className={`${showOnMobile ? "block" : "hidden md:block"} absolute inset-0 z-[2] pointer-events-none`}
         style={{
           background: isDark
-            ? "linear-gradient(to bottom, rgba(4,7,13,0.82) 0%, transparent 20%, transparent 68%, rgba(4,7,13,0.96) 100%)"
-            : "linear-gradient(to bottom, rgba(255,255,255,0.72) 0%, rgba(250,250,250,0.45) 30%, rgba(250,250,250,0.45) 70%, rgba(255,255,255,0.72) 100%)",
+            ? isMuted
+              ? "radial-gradient(ellipse 68% 58% at 50% 48%, rgba(4,7,13,0.62) 0%, rgba(4,7,13,0.34) 68%, rgba(4,7,13,0.88) 100%)"
+              : "linear-gradient(to bottom, rgba(4,7,13,0.55) 0%, rgba(4,7,13,0.22) 25%, rgba(4,7,13,0.22) 72%, rgba(4,7,13,0.85) 100%)"
+            : "linear-gradient(to bottom, rgba(255,255,255,0.78) 0%, rgba(250,250,250,0.58) 30%, rgba(250,250,250,0.58) 70%, rgba(255,255,255,0.78) 100%)",
+          transition: "background 0.4s ease",
         }}
       />
 
@@ -274,6 +348,86 @@ export default function Hero() {
           }}
         />
       )}
+
+      {/* ── HERO AUDIO CONTROLS (unmutes & restarts from 0:00 on first click) ── */}
+      <div
+        style={{
+          position: "absolute",
+          left: "24px",
+          bottom: "78px",
+          zIndex: 10,
+          display: "flex",
+          alignItems: "center",
+          gap: "8px",
+        }}
+      >
+        <button
+          type="button"
+          onClick={handleToggleSound}
+          aria-label={isMuted ? "Turn hero video sound on" : "Mute hero video sound"}
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: "8px",
+            padding: "8px 14px",
+            borderRadius: "9999px",
+            fontFamily: "var(--font-inter), Inter, sans-serif",
+            fontSize: "12px",
+            fontWeight: 600,
+            letterSpacing: "0.02em",
+            cursor: "pointer",
+            color: isMuted
+              ? isDark ? "#CBD5E1" : "#1E293B"
+              : isDark ? "#B1D997" : "#0F172A",
+            background: isDark ? "rgba(8, 10, 14, 0.72)" : "rgba(255, 255, 255, 0.85)",
+            border: isMuted
+              ? isDark ? "1px solid rgba(255, 255, 255, 0.14)" : "1px solid rgba(15, 23, 42, 0.12)"
+              : isDark ? "1px solid rgba(177, 217, 151, 0.45)" : "1px solid rgba(15, 23, 42, 0.25)",
+            backdropFilter: "blur(10px)",
+            WebkitBackdropFilter: "blur(10px)",
+            boxShadow: "0 4px 16px rgba(0, 0, 0, 0.25)",
+            transition: "opacity 0.2s ease, border-color 0.2s ease, color 0.2s ease",
+          }}
+        >
+          {isMuted ? (
+            <>
+              <VolumeX style={{ width: "14px", height: "14px" }} />
+              <span>Sound On</span>
+            </>
+          ) : (
+            <>
+              <Volume2 style={{ width: "14px", height: "14px" }} />
+              <span>Mute</span>
+            </>
+          )}
+        </button>
+
+        {!isMuted && videoAttached && (
+          <button
+            type="button"
+            onClick={handleRestartVideo}
+            aria-label="Restart hero video from beginning"
+            title="Restart from 0:00"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+              width: "34px",
+              height: "34px",
+              borderRadius: "9999px",
+              cursor: "pointer",
+              color: isDark ? "#CBD5E1" : "#1E293B",
+              background: isDark ? "rgba(8, 10, 14, 0.72)" : "rgba(255, 255, 255, 0.85)",
+              border: isDark ? "1px solid rgba(255, 255, 255, 0.14)" : "1px solid rgba(15, 23, 42, 0.12)",
+              backdropFilter: "blur(10px)",
+              WebkitBackdropFilter: "blur(10px)",
+              boxShadow: "0 4px 16px rgba(0, 0, 0, 0.25)",
+            }}
+          >
+            <RotateCcw style={{ width: "14px", height: "14px" }} />
+          </button>
+        )}
+      </div>
 
       {/* Thin light seam at bottom — dark mode only */}
       {isDark && (
