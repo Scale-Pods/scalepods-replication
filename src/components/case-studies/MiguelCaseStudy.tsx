@@ -778,10 +778,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                     </div>
                     <p style={{ fontSize: "15px", color: "var(--color-text-muted)", lineHeight: 1.7, marginBottom: "16px" }}>
                       When a clinic shows genuine interest, the AI Concierge replies in under 60 seconds, evaluates <strong>BANT (Budget, Authority, Need, Timeline)</strong> conversationally, shares Calendly booking access, and syncs Pipedrive CRM automatically. Combined with{" "}
-                      <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>
-                        Sales Workflow Automation
-                      </Link>
-                      , broader <strong>automation in sales</strong> connects prospecting, qualification, and CRM updates cleanly.
+                      <strong>Sales Workflow Automation</strong>, broader <strong>automation in sales</strong> connects prospecting, qualification, and CRM updates cleanly.
                     </p>
                     <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "8px", fontSize: "14px", color: "var(--color-text-muted)" }}>
                       <li><strong style={{ color: "var(--color-text-bright)" }}>Fast Replies:</strong> Interested leads receive helpful qualification responses in under one minute.</li>

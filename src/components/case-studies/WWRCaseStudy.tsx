@@ -1064,11 +1064,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 3. AI Handles Routine Work, People Handle Important Conversations
               </h3>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                The AI manages initial enquiries, routine follow-ups, and dormant lead reactivation, handing warm prospects with full conversation history to sales executives so buyers never repeat themselves. Explore{" "}
-                <Link href="/solutions/real-estate-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>
-                  ScalePods&apos; AI Automation for Real Estate
-                </Link>
-                .
+                The AI manages initial enquiries, routine follow-ups, and dormant lead reactivation, handing warm prospects with full conversation history to sales executives so buyers never repeat themselves. Explore ScalePods&apos; AI Automation for Real Estate.
               </p>
             </div>
           </div>

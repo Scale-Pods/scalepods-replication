@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ChevronUp } from "lucide-react";
+import { parseMarkdownInline } from "@/lib/renderMarkdownInline";
 
 interface FAQItem {
   q: string;
@@ -86,7 +87,7 @@ export default function BlogFaqAccordion({ faqData }: BlogFaqAccordionProps) {
                       lineHeight: 1.7,
                     }}
                   >
-                    {item.a}
+                    {parseMarkdownInline(item.a)}
                   </div>
                 </motion.div>
               )}

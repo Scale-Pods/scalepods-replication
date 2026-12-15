@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import { parseMarkdownInline } from "@/lib/renderMarkdownInline";
 import DownloadModal from "@/components/ui/DownloadModal";
 import AuditModal from "@/components/ui/AuditModal";
 import { useTheme } from "@/components/providers/ThemeProvider";
@@ -268,70 +268,6 @@ interface BlogBodyClientProps {
   ctaSubtitle?: string;
   ctaLabel?: string;
   ctaUrl?: string;
-}
-
-function parseMarkdownInline(text: string) {
-  if (!text) return text;
-  const regex = /(\[.*?\]\(.*?\)|\*\*.*?\*\*|`.*?`|\*.*?\*)/g;
-  const parts = text.split(regex);
-
-  return parts.map((part, index) => {
-    if (!part) return null;
-    if (part.startsWith("[") && part.includes("](") && part.endsWith(")")) {
-      const match = part.match(/^\[(.*?)\]\((.*?)\)$/);
-      if (match) {
-        const [, linkText, url] = match;
-        return (
-          <Link
-            key={index}
-            href={url}
-            style={{
-              color: "var(--color-blue-mid)",
-              textDecoration: "underline",
-              fontWeight: 600
-            }}
-          >
-            {linkText}
-          </Link>
-        );
-      }
-    }
-    if (part.startsWith("**") && part.endsWith("**") && part.length >= 4) {
-      return (
-        <strong key={index} style={{ fontWeight: 700, color: "var(--color-text-bright)" }}>
-          {part.slice(2, -2)}
-        </strong>
-      );
-    }
-    if (part.startsWith("`") && part.endsWith("`") && part.length >= 2) {
-      return (
-        <code
-          key={index}
-          style={{
-            fontFamily: "monospace",
-            fontSize: "0.88em",
-            padding: "3px 8px",
-            borderRadius: "6px",
-            background: "rgba(var(--color-blue-mid-rgb), 0.08)",
-            color: "var(--color-blue-mid)",
-            border: "1px solid rgba(var(--color-blue-mid-rgb), 0.2)",
-            wordBreak: "break-word"
-          }}
-        >
-          {part.slice(1, -1)}
-        </code>
-      );
-    }
-    if (part.startsWith("*") && part.endsWith("*") && !part.startsWith("**") && part.length >= 2) {
-      return (
-        <em key={index} style={{ fontStyle: "italic", color: "var(--color-text-body)" }}>
-          {part.slice(1, -1)}
-        </em>
-      );
-    }
-    // Clean any stray ** from remaining plain text parts
-    return part.replace(/\*\*/g, "");
-  });
 }
 
 function renderBodyContent(body: string, hasFooter: boolean) {

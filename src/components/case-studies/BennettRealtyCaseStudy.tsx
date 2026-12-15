@@ -379,7 +379,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                   }}
                   className="hover:border-blue-400"
                 >
-                  Real Estate Sales
+                  Real Estate Automation
                 </Link>
                 {["Growth OS", "Transaction Mgmt", "Agent Coaching"].map((tag) => (
                   <span
