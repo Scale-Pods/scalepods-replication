@@ -3,29 +3,16 @@
 import React from "react";
 import Link from "next/link";
 import {
-  ArrowUpRight,
-  Workflow,
-  MessageSquare,
-  UserCheck,
+  ArrowRight,
   CheckCircle2,
-  Layers,
-  ShieldCheck,
   Info,
-  Clock,
-  Sparkles,
-  Bot,
-  CalendarCheck,
-  TrendingUp,
-  FileCheck2,
   Users,
-  BarChart3,
-  Database,
-  Building2,
-  PieChart,
+  TrendingUp,
   Megaphone,
-  Briefcase,
-  Flame,
-  ArrowRight
+  Building2,
+  Workflow,
+  UserCheck,
+  BarChart3,
 } from "lucide-react";
 import AnimatedMetric from "@/components/ui/AnimatedMetric";
 import BlogFaqAccordion from "@/components/ui/BlogFaqAccordion";
@@ -37,36 +24,36 @@ interface VictoryEnergyProps {
 const defaultFaqs = [
   {
     q: "What is Victory Energy and why did they partner with ScalePods?",
-    a: "Victory Energy is an industrial energy solutions leader specializing in the design, engineering, and manufacturing of boilers, burners, and heat-recovery equipment. They partnered with ScalePods to eliminate manual bottlenecks across recruiting, sales, marketing, and 17-entity financial operations through custom AI operating systems."
+    a: "Victory Energy is an industrial energy solutions leader specializing in the design, engineering, and manufacturing of boilers, burners, and heat-recovery equipment. They partnered with ScalePods to eliminate manual bottlenecks across recruiting, sales, marketing, and 17-entity financial operations through custom AI operating systems.",
   },
   {
     q: "What were the four AI operating systems deployed?",
-    a: "ScalePods engineered Talent OS (candidate screening, interview self-scheduling, and Gusto onboarding), Growth OS for Sales (sub-2-minute multi-channel lead response and qualification), Growth OS for Marketing (contextual content generation, maker-checker approvals, and automated publishing), and Financial OS (multi-entity reconciliation, bill extraction, and cash forecasting across 17 companies)."
+    a: "ScalePods engineered Talent OS (candidate screening, interview self-scheduling, and Gusto onboarding), Growth OS for Sales (sub-2-minute multi-channel lead response and qualification), Growth OS for Marketing (contextual content generation, maker-checker approvals, and automated publishing), and Financial OS (multi-entity reconciliation, bill extraction, and cash forecasting across 17 companies).",
   },
   {
     q: "How did Financial OS consolidate accounting across 17 distinct entities?",
-    a: "Financial OS integrated Xero, bank feeds, and payroll into a single unified financial dashboard. It automatically reconciles over 90% of bank transactions, routes bill approval exceptions directly to responsible approvers, and monitors overdue invoice reminders, shortening month-end close from 9 days to 5 days."
+    a: "Financial OS integrated Xero, bank feeds, and payroll into a single unified financial dashboard. It automatically reconciles over 90% of bank transactions, routes bill approval exceptions directly to responsible approvers, and monitors overdue invoice reminders, shortening month-end close from 9 days to 5 days.",
   },
   {
     q: "How does Talent OS accelerate candidate hiring without removing human discretion?",
-    a: "Talent OS parses CVs, compares them against weighted job specifications, and scores candidates at scale. Shortlisted applicants self-book interview slots with automated reminder sequences. Recruiters and hiring managers retain 100% control over the final hiring decision before automated Gusto onboarding triggers."
+    a: "Talent OS parses CVs, compares them against weighted job specifications, and scores candidates at scale. Shortlisted applicants self-book interview slots with automated reminder sequences. Recruiters and hiring managers retain 100% control over the final hiring decision before automated Gusto onboarding triggers.",
   },
   {
     q: "What multi-channel follow-up cadences were established in Growth OS for Sales?",
-    a: "Growth OS initiates sub-2-minute automated outreach across the prospect's channel of choice (WhatsApp, SMS, email, or AI voice). It runs a 21-day structured nurture sequence, provides automated pre-call briefs to sales reps, and dynamically reallocates budget away from underperforming ad campaigns."
+    a: "Growth OS initiates sub-2-minute automated outreach across the prospect's channel of choice (WhatsApp, SMS, email, or AI voice). It runs a 21-day structured nurture sequence, provides automated pre-call briefs to sales reps, and dynamically reallocates budget away from underperforming ad campaigns.",
   },
   {
     q: "How does Growth OS for Marketing enforce brand governance?",
-    a: "The system ingests Victory Energy brand assets, style guides, and competitor insights to generate campaign assets. It implements a strict 'maker-checker' review workflow where human marketers approve copy and visuals before automated publishing to Instagram, LinkedIn, and the website."
+    a: "The system ingests Victory Energy brand assets, style guides, and competitor insights to generate campaign assets. It implements a strict 'maker-checker' review workflow where human marketers approve copy and visuals before automated publishing to Instagram, LinkedIn, and the website.",
   },
   {
     q: "Does ScalePods AI automation replace employees?",
-    a: "No. ScalePods operates on a human-in-the-loop philosophy. The operating systems eliminate routine administrative friction—such as manual data entry, resume parsing, and reconciliation—freeing teams to focus on strategic execution, candidate relationships, and deal closing."
+    a: "No. ScalePods operates on a human-in-the-loop philosophy. The operating systems eliminate routine administrative friction—such as manual data entry, resume parsing, and reconciliation—freeing teams to focus on strategic execution, candidate relationships, and deal closing.",
   },
   {
     q: "What were the primary ROI metrics achieved by Victory Energy?",
-    a: "Results included a 74% reduction in resume screening time (under 3 minutes per CV), a 38% increase in booked sales appointments, marketing content planning cut from 5 days to under 6 hours with 58% quicker approvals, 70% less routine financial processing time, and a 50% reduction in month-end close time from 9 days to 5 days across 17 businesses."
-  }
+    a: "Results included a 74% reduction in resume screening time (under 3 minutes per CV), a 38% increase in booked sales appointments, marketing content planning cut from 5 days to under 6 hours with 58% quicker approvals, 70% less routine financial processing time, and a 50% reduction in month-end close time from 9 days to 5 days across 17 businesses.",
+  },
 ];
 
 export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
@@ -116,7 +103,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
         }
       `}</style>
 
-      {/* ── Top Section: Title, Stats, Overview ── */}
+      {/* ── Top Section: Title, Opening Intro, Headline Stats, At A Glance ── */}
       <div style={{ marginTop: "40px" }} className="px-6 md:px-10">
         {/* Category */}
         <div
@@ -126,7 +113,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             color: "var(--color-text-bright)",
             textTransform: "uppercase",
             letterSpacing: "0.05em",
-            marginBottom: "16px"
+            marginBottom: "16px",
           }}
         >
           CASE STUDY
@@ -142,32 +129,65 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             lineHeight: 1.25,
             marginBottom: "28px",
             letterSpacing: "-0.02em",
-            textAlign: "left"
+            textAlign: "left",
           }}
         >
           How Victory Energy Automated 4 Business Areas Using AI Operating Systems
         </h1>
 
-        {/* Executive Summary Intro */}
+        {/* Opening Intro */}
         <div
           style={{
             display: "flex",
             flexDirection: "column",
-            gap: "16px",
+            gap: "14px",
             marginBottom: "36px",
             color: "var(--color-text-muted)",
             fontSize: "16px",
-            lineHeight: 1.65
+            lineHeight: 1.65,
           }}
         >
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Managing four operational areas (recruitment, sales, marketing, and finance) across 17 separate businesses creates excessive manual work and information silos. At Victory Energy, recruiters spent approximately 12 minutes reviewing each CV, sales took an average of 6 hours to respond to new leads, marketing struggled up to 5 days to develop and approve material, and finance spent 9 days closing the books each month across 17 businesses. Connected <strong>business process automation tools</strong> eliminate administrative friction and restore cross-department visibility.
+            Managing a single business is already challenging. Managing four areas (recruitment, sales, marketing, and finance) across 17 different businesses is even more complex.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            ScalePods engineered <strong>4 customised AI Operating Systems</strong> demonstrating <strong>AI business process automation</strong> across departments while keeping staff in control of key judgements: <strong>Talent OS</strong> (recruitment and onboarding), <strong>Growth OS (for Sales)</strong> (lead response, qualification, follow-ups, and appointment booking), <strong>Growth OS (for Marketing)</strong> (developing, approving, publishing, and analyzing marketing campaigns), and <strong>Financial OS</strong> (bookkeeping, bank reconciliation, invoice processing, and payment chasing across all 17 businesses).
+            At Victory Energy, staff spent excessive time on manual processes, and there were also issues with information silos.
+          </p>
+          <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+            Recruitment staff spend considerable time reviewing CVs and managing interviews. The sales team takes an average of 6 hours to respond to new leads. Marketing struggled to both develop and approve material, a process that sometimes took 5 days. Finally, across the 17 businesses, the finance department was responsible for bookkeeping and spent 9 days closing the books at month-end.
+          </p>
+          <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+            For organizations facing similar challenges, <strong>business process automation tools</strong> can help connect departments, reduce manual administration, and improve visibility across business operations.
+          </p>
+          <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+            Beyond individual automation, Victory Energy requires an integrated solution for its business processes.
+          </p>
+          <p style={{ margin: "4px 0 0", fontWeight: 600, color: "var(--color-text-bright)" }}>
+            ScalePods therefore produced 4 customised AI Operating Systems:
+          </p>
+          <ul
+            style={{
+              margin: 0,
+              paddingLeft: "22px",
+              display: "flex",
+              flexDirection: "column",
+              gap: "6px",
+              listStyleType: "disc",
+            }}
+          >
+            <li><strong style={{ color: "var(--color-text-bright)" }}>Talent OS:</strong> for managing recruitment and onboarding.</li>
+            <li><strong style={{ color: "var(--color-text-bright)" }}>Growth OS (for Sales):</strong> for managing sales lead response, qualification, follow-ups, together with appointment booking.</li>
+            <li><strong style={{ color: "var(--color-text-bright)" }}>Growth OS (for Marketing):</strong> for developing, approving, and publishing marketing materials together with analyzing marketing campaigns.</li>
+            <li><strong style={{ color: "var(--color-text-bright)" }}>Financial OS:</strong> for bookkeeping, including bank reconciliation, invoice processing, and chasing payments, in all 17 businesses.</li>
+          </ul>
+          <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+            These systems demonstrate how <strong>AI business process automation</strong> can support multiple departments through connected workflows rather than isolated automation tools.
+          </p>
+          <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+            With basic processes automated, staff can use their judgment when making decisions.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            Benefits included a 74% reduction in time spent reviewing CVs, a 38% increase in appointments, faster marketing material development (under 6 hours), and a 50% reduction in finance book closing time from 9 days to 5 days.
+            Benefits included a 74% reduction in time spent reviewing CVs, a 38% increase in appointments, faster marketing material development, and a 50% reduction in finance book closing time from 9 days to 5 days.
           </p>
         </div>
 
@@ -181,7 +201,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             display: "flex",
             justifyContent: "space-between",
             alignItems: "flex-start",
-            width: "100%"
+            width: "100%",
           }}
           className="flex-wrap md:flex-nowrap gap-y-6 md:gap-y-0"
         >
@@ -193,13 +213,13 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-blue-mid)",
                 marginBottom: "8px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
               -<AnimatedMetric value={74} suffix="%" />
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "160px" }}>
-              Fewer hours reviewing job applications
+              Less time taken to review CVs
             </div>
           </div>
 
@@ -211,13 +231,13 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-blue-mid)",
                 marginBottom: "8px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
               +<AnimatedMetric value={38} suffix="%" />
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
-              More booked sales appointments
+              Appointments booked more frequently
             </div>
           </div>
 
@@ -229,7 +249,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-blue-mid)",
                 marginBottom: "8px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
               &lt; <AnimatedMetric value={6} suffix=" Hrs" />
@@ -247,19 +267,91 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-blue-mid)",
                 marginBottom: "8px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
               -<AnimatedMetric value={50} suffix="%" />
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
-              Faster finance book close (9 days to 5 days)
+              Finance book closing time (9 days to 5 days)
             </div>
           </div>
         </div>
 
         {/* Divider */}
-        <div style={{ height: "1px", background: "var(--color-border)", marginTop: "32px", marginBottom: "48px" }} />
+        <div style={{ height: "1px", background: "var(--color-border)", marginTop: "32px", marginBottom: "40px" }} />
+
+        {/* At A Glance Section */}
+        <div style={{ marginBottom: "52px" }}>
+          <h2
+            style={{
+              fontFamily: "var(--font-inter), sans-serif",
+              fontSize: "clamp(22px, 2.8vw, 30px)",
+              fontWeight: 700,
+              color: "var(--color-text-bright)",
+              marginBottom: "20px",
+              letterSpacing: "-0.02em",
+            }}
+          >
+            At A Glance
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6" style={{ marginBottom: "18px" }}>
+            <div className="premium-card" style={{ padding: "24px" }}>
+              <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
+                Talent OS: Recruitment and Onboarding
+              </h3>
+              <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                <li>74% less time taken to review CVs.</li>
+                <li>41% fewer interview &lsquo;no-shows&rsquo;.</li>
+                <li>Offer times were decreased to 14 days from 21.</li>
+                <li>Takes less than 1 hour to onboard employees.</li>
+                <li>3x people managed, without increasing the size of the recruitment team.</li>
+              </ul>
+            </div>
+
+            <div className="premium-card" style={{ padding: "24px" }}>
+              <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
+                Growth OS (for Sales): Lead Management
+              </h3>
+              <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                <li>Response times to leads were reduced to under 2 minutes (from 6 hours).</li>
+                <li>Appointments were booked 38% more frequently.</li>
+                <li>There was a 44% decrease in call &lsquo;no-shows&rsquo;.</li>
+                <li>Costs incurred per lead were 27% lower.</li>
+                <li>Leadership saw a 3.2-fold increase in sales pipeline value.</li>
+              </ul>
+            </div>
+
+            <div className="premium-card" style={{ padding: "24px" }}>
+              <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
+                Growth OS (for Marketing): Content and Campaigns
+              </h3>
+              <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                <li>Content planning time was reduced to under 6 hours (from 5 days).</li>
+                <li>Approvals for content were 58% quicker.</li>
+                <li>Staff published 3 times as much material.</li>
+                <li>Audience engagement rose by 22%.</li>
+                <li>Lead purchasing cost was reduced by 19%.</li>
+              </ul>
+            </div>
+
+            <div className="premium-card" style={{ padding: "24px" }}>
+              <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
+                Financial OS: Multi-business Finance
+              </h3>
+              <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                <li>Finance daily processing times were 70% lower.</li>
+                <li>Over 90% of bank transactions were automatically reconciled.</li>
+                <li>Invoice processing times were reduced to under 3 minutes (from approx. 15 minutes).</li>
+                <li>Days Sales Outstanding (DSO) was 18% lower.</li>
+                <li>Books were closed 4 days quicker (to 5 days).</li>
+              </ul>
+            </div>
+          </div>
+          <p style={{ margin: 0, fontSize: "15px", fontWeight: 500, color: "var(--color-text-bright)" }}>
+            <strong>Business scale:</strong> 17 businesses were integrated within one business structure.
+          </p>
+        </div>
       </div>
 
       {/* ── Company Overview Card ── */}
@@ -271,7 +363,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             marginBottom: "64px",
             display: "flex",
             flexDirection: "column",
-            gap: "32px"
+            gap: "32px",
           }}
         >
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
@@ -289,7 +381,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 alignItems: "center",
                 justifyContent: "center",
                 padding: "24px",
-                border: "1px solid rgba(0, 0, 0, 0.08)"
+                border: "1px solid rgba(0, 0, 0, 0.08)",
               }}
             >
               <img
@@ -297,7 +389,6 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 alt="Victory Energy Logo"
                 style={{ width: "90%", height: "auto", objectFit: "contain" }}
               />
-              {/* Overlay Badge */}
               <div
                 className="ve-overlay"
                 style={{
@@ -306,7 +397,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   left: "12px",
                   borderRadius: "12px",
                   padding: "10px 14px",
-                  backdropFilter: "blur(8px)"
+                  backdropFilter: "blur(8px)",
                 }}
               >
                 <div className="ve-name" style={{ fontWeight: 700, fontSize: "14px", lineHeight: 1.2, marginBottom: "2px" }}>
@@ -327,7 +418,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     fontWeight: 700,
                     letterSpacing: "0.08em",
                     textTransform: "uppercase",
-                    color: "var(--color-blue-mid)"
+                    color: "var(--color-blue-mid)",
                   }}
                 >
                   ENTERPRISE AI TRANSFORMATION
@@ -343,7 +434,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   fontStyle: "normal",
                   margin: 0,
                   textAlign: "justify",
-                  textJustify: "inter-word"
+                  textJustify: "inter-word",
                 }}
               >
                 “When you operate across 17 distinct companies, manual reconciliation and disconnected communication grind growth to a halt. ScalePods didn&apos;t just install tools; they engineered four interconnected operating systems built around our real daily work, giving our leadership complete visibility while saving our teams thousands of manual hours.”
@@ -356,8 +447,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
 
           {/* Company Info Footer */}
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
-            {/* About (6 cols) */}
-            <div className="md:col-span-6">
+            <div className="md:col-span-5">
               <h4
                 style={{
                   fontSize: "11px",
@@ -365,10 +455,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   color: "var(--color-text-muted)",
                   textTransform: "uppercase",
                   letterSpacing: "0.05em",
-                  marginBottom: "8px"
+                  marginBottom: "8px",
                 }}
               >
-                About Victory Energy
+                Client Overview
               </h4>
               <p
                 style={{
@@ -377,71 +467,50 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   lineHeight: 1.55,
                   margin: 0,
                   textAlign: "justify",
-                  textJustify: "inter-word"
+                  textJustify: "inter-word",
                 }}
               >
-                Victory Energy is an industrial energy engineering and manufacturing business producing boilers, burners, and heat recovery systems for specialist steam and process provision. Growing across 17 businesses introduced distinct duties and approval steps—so Victory Energy partnered with ScalePods to minimise manual labour, accelerate processes, and deliver clear leadership insights.
+                Victory Energy is an industrial energy engineering and manufacturing business producing boilers, burners, and heat recovery systems across 17 integrated business entities.
               </p>
             </div>
 
-            {/* Metadata Fields (3 cols) */}
-            <div className="md:col-span-3" style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
-                <div>
-                  <div
-                    style={{
-                      fontSize: "11px",
-                      fontWeight: 600,
-                      color: "var(--color-text-muted)",
-                      textTransform: "uppercase",
-                      letterSpacing: "0.05em",
-                      marginBottom: "4px"
-                    }}
-                  >
-                    Industry
-                  </div>
-                  <div style={{ fontSize: "14px", fontWeight: 500, color: "var(--color-text-bright)" }}>
-                    Industrial Energy
-                  </div>
+            {/* Project Detail Grid (4 cols) */}
+            <div className="md:col-span-4" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "14px" }}>
+              <div>
+                <div style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-text-muted)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "2px" }}>
+                  Client
                 </div>
-                <div>
-                  <div
-                    style={{
-                      fontSize: "11px",
-                      fontWeight: 600,
-                      color: "var(--color-text-muted)",
-                      textTransform: "uppercase",
-                      letterSpacing: "0.05em",
-                      marginBottom: "4px"
-                    }}
-                  >
-                    Client
-                  </div>
-                  <div style={{ fontSize: "14px", fontWeight: 500, color: "var(--color-text-bright)" }}>
-                    Victory Energy
-                  </div>
+                <div style={{ fontSize: "13.5px", fontWeight: 500, color: "var(--color-text-bright)" }}>
+                  Victory Energy
                 </div>
               </div>
               <div>
-                <div
-                  style={{
-                    fontSize: "11px",
-                    fontWeight: 600,
-                    color: "var(--color-text-muted)",
-                    textTransform: "uppercase",
-                    letterSpacing: "0.05em",
-                    marginBottom: "4px"
-                  }}
-                >
+                <div style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-text-muted)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "2px" }}>
+                  Industry
+                </div>
+                <div style={{ fontSize: "13.5px", fontWeight: 500, color: "var(--color-text-bright)" }}>
+                  Industrial Energy
+                </div>
+              </div>
+              <div>
+                <div style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-text-muted)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "2px" }}>
                   Solution Partner
                 </div>
-                <div style={{ fontSize: "14px", fontWeight: 500, color: "var(--color-text-bright)" }}>
+                <div style={{ fontSize: "13.5px", fontWeight: 500, color: "var(--color-text-bright)" }}>
                   ScalePods Automation
+                </div>
+              </div>
+              <div>
+                <div style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-text-muted)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "2px" }}>
+                  Business Scale
+                </div>
+                <div style={{ fontSize: "13.5px", fontWeight: 500, color: "var(--color-text-bright)" }}>
+                  17 businesses.
                 </div>
               </div>
             </div>
 
-            {/* Key Features (3 cols) */}
+            {/* Systems Deployed (3 cols) */}
             <div className="md:col-span-3">
               <h4
                 style={{
@@ -450,45 +519,13 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   color: "var(--color-text-muted)",
                   textTransform: "uppercase",
                   letterSpacing: "0.05em",
-                  marginBottom: "12px"
+                  marginBottom: "10px",
                 }}
               >
-                AI Operating Systems Deployed
+                Systems Deployed
               </h4>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
-                <Link
-                  href="/solutions/hr-workflow-automation"
-                  style={{
-                    fontSize: "12px",
-                    padding: "4px 10px",
-                    borderRadius: "6px",
-                    background: "var(--color-bg-card-alt)",
-                    border: "1px solid var(--color-border)",
-                    color: "var(--color-blue-mid)",
-                    textDecoration: "none",
-                    fontWeight: 600
-                  }}
-                  className="hover:border-blue-400"
-                >
-                  Talent OS
-                </Link>
-                <Link
-                  href="/solutions/sales-workflow-automation"
-                  style={{
-                    fontSize: "12px",
-                    padding: "4px 10px",
-                    borderRadius: "6px",
-                    background: "var(--color-bg-card-alt)",
-                    border: "1px solid var(--color-border)",
-                    color: "var(--color-blue-mid)",
-                    textDecoration: "none",
-                    fontWeight: 600
-                  }}
-                  className="hover:border-blue-400"
-                >
-                  Growth OS (Sales)
-                </Link>
-                {["Growth OS (Marketing)", "Financial OS", "17 Entities"].map((tag) => (
+                {["Talent OS", "Growth OS (sales)", "Growth OS (marketing)", "Financial OS"].map((tag) => (
                   <span
                     key={tag}
                     style={{
@@ -497,7 +534,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                       borderRadius: "6px",
                       background: "var(--color-bg-card-alt)",
                       border: "1px solid var(--color-border)",
-                      color: "var(--color-text-muted)"
+                      color: "var(--color-text-muted)",
                     }}
                   >
                     {tag}
@@ -513,6 +550,95 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
       <div style={{ marginTop: "40px" }}>
         <div style={{ maxWidth: "100%", margin: "0 auto" }} className="px-6 md:px-10">
 
+          {/* ── About Victory Energy & Project Detail Section ── */}
+          <div style={{ marginBottom: "80px" }}>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div className="lg:col-span-7" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+                <h2
+                  style={{
+                    fontFamily: "var(--font-inter), sans-serif",
+                    fontSize: "clamp(24px, 3vw, 32px)",
+                    fontWeight: 700,
+                    color: "var(--color-text-bright)",
+                    marginBottom: "4px",
+                    letterSpacing: "-0.02em",
+                  }}
+                >
+                  About Victory Energy
+                </h2>
+                <p style={{ fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                  Victory Energy is an industrial energy engineering and manufacturing business.
+                </p>
+                <p style={{ fontSize: "16px", fontWeight: 600, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
+                  It produces:
+                </p>
+                <ul style={{ margin: 0, paddingLeft: "22px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "15.5px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                  <li>Boilers.</li>
+                  <li>Burners.</li>
+                  <li>Heat recovery systems.</li>
+                </ul>
+                <p style={{ fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                  These allow businesses to benefit from specialist steam, heat, and process provision.
+                </p>
+                <p style={{ fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                  As Victory Energy grew to 17 businesses, its internal processes became more complex, with each business following different duties, documentation, and approval procedures.
+                </p>
+                <p style={{ fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                  Victory Energy worked with ScalePods to enhance its recruitment, sales, marketing, and finance areas.
+                </p>
+                <p style={{ fontSize: "16px", fontWeight: 600, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
+                  The aims were to:
+                </p>
+                <ul style={{ margin: 0, paddingLeft: "22px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "15.5px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                  <li>Minimise the amount of manual labour.</li>
+                  <li>Accelerate business processes.</li>
+                  <li>Provide improved insights for leadership.</li>
+                </ul>
+              </div>
+
+              <div className="lg:col-span-5 premium-card" style={{ padding: "28px" }}>
+                <h2
+                  style={{
+                    fontFamily: "var(--font-inter), sans-serif",
+                    fontSize: "20px",
+                    fontWeight: 700,
+                    color: "var(--color-text-bright)",
+                    marginBottom: "16px",
+                    letterSpacing: "-0.015em",
+                  }}
+                >
+                  Project Detail
+                </h2>
+                <div style={{ border: "1px solid var(--color-border)", borderRadius: "10px", overflow: "hidden" }}>
+                  {[
+                    { label: "Client", value: "Victory Energy" },
+                    { label: "Industry", value: "Industrial Energy" },
+                    { label: "Solution Partner", value: "ScalePods Automation" },
+                    { label: "Business Scale", value: "17 businesses." },
+                    { label: "Project scope", value: "Automating recruitment, sales, marketing, and finance." },
+                    { label: "Systems deployed", value: "Talent OS, Growth OS (sales), Growth OS (marketing), Financial OS." },
+                  ].map((row, idx, arr) => (
+                    <div
+                      key={row.label}
+                      style={{
+                        padding: "12px 14px",
+                        borderBottom: idx < arr.length - 1 ? "1px solid var(--color-border)" : "none",
+                        background: idx % 2 === 0 ? "var(--color-bg-card-alt)" : "transparent",
+                        fontSize: "13.5px",
+                      }}
+                    >
+                      <span style={{ fontWeight: 700, color: "var(--color-text-bright)" }}>{row.label}: </span>
+                      <span style={{ color: "var(--color-text-muted)" }}>{row.value}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Divider */}
+          <div style={{ height: "1px", background: "var(--color-border)", marginBottom: "80px" }} />
+
           {/* ── The Challenges Section ── */}
           <div style={{ marginBottom: "80px" }}>
             <h2
@@ -522,36 +648,37 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-text-bright)",
                 marginBottom: "16px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
-              Challenges: Dealing With 17 Businesses Increased Manual Labour
+              Challenges: Dealing with 17 Businesses increased manual labour.
             </h2>
-            <p
+            <div
               style={{
+                display: "flex",
+                flexDirection: "column",
+                gap: "12px",
                 fontSize: "16px",
                 color: "var(--color-text-muted)",
                 lineHeight: 1.65,
-                marginBottom: "40px",
+                marginBottom: "36px",
                 maxWidth: "100%",
-                textAlign: "justify",
-                textJustify: "inter-word"
               }}
             >
-              As Victory Energy grew across 17 businesses, managing information processes and approvals became complex—siloed workflows slowed coordination and delayed performance tracking. Structured <strong>workflow automation</strong> coordinates data and approvals across four core challenges:
-            </p>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                As Victory Energy grew, managing information processes and approvals became more complex. Siloed workflows slowed coordination, delayed decisions, and made performance tracking difficult.
+              </p>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                A structured <strong>workflow automation</strong> approach can help businesses coordinate information and approvals across different departments.
+              </p>
+              <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
+                Each area faced different challenges.
+              </p>
+            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Challenge Card 1 */}
-              <div
-                className="premium-card"
-                style={{
-                  padding: "16px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "16px"
-                }}
-              >
+              <div className="premium-card" style={{ padding: "16px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 <div style={{ width: "100%", height: "200px", borderRadius: "16px", overflow: "hidden" }}>
                   <img
                     src="/images/case-studies/victory-energy/challenge-hiring-eating-recruiting.webp"
@@ -559,29 +686,40 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     style={{ width: "100%", height: "100%", objectFit: "cover" }}
                   />
                 </div>
-                <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
-                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "6px" }}>
+                <div className="internal-panel" style={{ padding: "20px", flex: 1, display: "flex", flexDirection: "column", gap: "10px" }}>
+                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)" }}>
                     CHALLENGE 01
                   </div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Challenge 01: Recruitment Was Taking Too Long
+                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                    Challenge 01: Recruitment was taking too long
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Recruiters spent approx. 12 minutes per CV alongside duplicate candidate records, manual interview re-collation, slow post-interview feedback, and manual onboarding. Adopting <strong>recruitment workflow automation</strong>, <strong>HR recruitment automation</strong>, and <strong>talent acquisition automation</strong> eliminates screening and onboarding lag.
+                    The recruitment area was receiving large numbers of CVs. Approximately 12 minutes were spent reviewing each of these.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    In addition, interview arrangements had to be managed. Staff had to correspond via email, and then chase up candidates. Feedback on interviews also had to be collated, and laborious manual data entry undertaken.
+                  </p>
+                  <p style={{ fontSize: "13.5px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
+                    Main issues were:
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>Lengthy CV review periods.</li>
+                    <li>Multiple candidate records.</li>
+                    <li>Slow feedback provision after interviews.</li>
+                    <li>Constant re-collation of interview arrangements.</li>
+                    <li>Manual onboarding procedures.</li>
+                  </ul>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    These factors slowed the recruitment process and restricted time available for recruiters to analyze and engage with candidates.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Businesses looking to improve these processes can explore <strong>recruitment workflow automation</strong>, <strong>HR recruitment automation</strong>, and <strong>talent acquisition automation</strong> to streamline candidate screening, interview scheduling, and onboarding.
                   </p>
                 </div>
               </div>
 
               {/* Challenge Card 2 */}
-              <div
-                className="premium-card"
-                style={{
-                  padding: "16px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "16px"
-                }}
-              >
+              <div className="premium-card" style={{ padding: "16px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 <div style={{ width: "100%", height: "200px", borderRadius: "16px", overflow: "hidden" }}>
                   <img
                     src="/images/case-studies/victory-energy/challenge-sales-followup-slow.webp"
@@ -589,36 +727,43 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     style={{ width: "100%", height: "100%", objectFit: "cover" }}
                   />
                 </div>
-                <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
-                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "6px" }}>
+                <div className="internal-panel" style={{ padding: "20px", flex: 1, display: "flex", flexDirection: "column", gap: "10px" }}>
+                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)" }}>
                     CHALLENGE 02
                   </div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Challenge 02: Sales Were Not Responding Quickly Enough
+                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                    Challenge 02: Sales were not responding quickly enough
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Fragmented workflows and lack of{" "}
+                    Sales and marketing procedures were also fragmented without unified{" "}
                     <Link
                       href="/resources/blog/how-to-implement-sales-workflow-automation"
                       style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
                     >
                       sales and marketing automation software
-                    </Link>{" "}
-                    led to 6-hour average reply times, unrated leads, and lost follow-ups. A connected <strong>sales workflow automation</strong> process and organized <strong>sales lead management software</strong> keep prospect engagement responsive and consistent.
+                    </Link>
+                    .
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Victory Energy did not have a defined method for qualifying and rating leads. Consequently, sales staff frequently spent time chasing up uninterested leads, whilst more interested leads had to wait for responses.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    On average, it was taking 6 hours to reply to new leads.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    As there were no uniform alerting and auto-follow-up procedures, there were occasions when leads were lost.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Victory Energy wanted to improve its query response procedures. It also wished to analyze lead interest levels and successfully transfer well-matched leads onto sales appointments.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    A connected <strong>sales workflow automation</strong> process can help businesses improve lead response, qualification, and follow-up. It can also support <strong>sales lead management software</strong> requirements by keeping lead information and engagement activity organized.
                   </p>
                 </div>
               </div>
 
               {/* Challenge Card 3 */}
-              <div
-                className="premium-card"
-                style={{
-                  padding: "16px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "16px"
-                }}
-              >
+              <div className="premium-card" style={{ padding: "16px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 <div style={{ width: "100%", height: "200px", borderRadius: "16px", overflow: "hidden" }}>
                   <img
                     src="/images/case-studies/victory-energy/challenge-promotion-lagging.webp"
@@ -626,29 +771,41 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     style={{ width: "100%", height: "100%", objectFit: "cover" }}
                   />
                 </div>
-                <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
-                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "6px" }}>
+                <div className="internal-panel" style={{ padding: "20px", flex: 1, display: "flex", flexDirection: "column", gap: "10px" }}>
+                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)" }}>
                     CHALLENGE 03
                   </div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Challenge 03: Marketing Content Development Was Proving Slow
+                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                    Challenge 03: Marketing content development was proving slow
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Coordinating copywriters, graphic designers, and department approvals took up to 5 days while Meta and Google ad spend lacked timely review. <strong>Marketing process automation</strong> and <strong>marketing automation software</strong> streamline creation, approvals, publishing, and campaign analysis.
+                    It could take up to 5 days to fully devise marketing material.
+                  </p>
+                  <p style={{ fontSize: "13.5px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
+                    Typically, several teams were involved in this process:
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>Copy writers</li>
+                    <li>Graphic designers</li>
+                    <li>And department heads who then approved the output.</li>
+                  </ul>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Transferring material between these different groups caused added delays.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Furthermore, there was coordination involved in publishing material on various platforms. At the same time, monitoring expenditure on Meta and Google adverts was not sufficiently rigorous. Occasionally, poor-performing advertising campaigns continued to run.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Therefore, Victory Energy wanted to streamline its marketing material development and improve its campaign analysis provision.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    <strong>Marketing process automation</strong> and <strong>marketing automation software</strong> can help coordinate content creation, approvals, publishing and campaign monitoring.
                   </p>
                 </div>
               </div>
 
               {/* Challenge Card 4 */}
-              <div
-                className="premium-card"
-                style={{
-                  padding: "16px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "16px"
-                }}
-              >
+              <div className="premium-card" style={{ padding: "16px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 <div style={{ width: "100%", height: "200px", borderRadius: "16px", overflow: "hidden" }}>
                   <img
                     src="/images/case-studies/victory-energy/challenge-17-entities-finance-workload.webp"
@@ -656,15 +813,24 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     style={{ width: "100%", height: "100%", objectFit: "cover" }}
                   />
                 </div>
-                <div className="internal-panel" style={{ padding: "20px", flex: 1 }}>
-                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "6px" }}>
+                <div className="internal-panel" style={{ padding: "20px", flex: 1, display: "flex", flexDirection: "column", gap: "10px" }}>
+                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)" }}>
                     CHALLENGE 04
                   </div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Challenge 04: Financial Processes Were Proving Complex to Manage for 17 Businesses
+                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                    Challenge 04: Financial processes were proving complex to manage for 17 businesses
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Bookkeeping across 17 businesses relied on manual bank cross-referencing, ~15-minute invoice detail extraction, manual approvals, and manual payment chasing—pushing month-end close to 9 business days and delaying group financial performance visibility.
+                    Staff within the finance team were responsible for bookkeeping for the 17 businesses.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Much finance-related labour was undertaken manually. For example, bank transactions had to be cross-referenced and invoice details extracted; this took around 15 minutes per invoice. Approvals for invoices and chasing of late payments were also undertaken manually.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Closing the books each month was taking 9 business days. Consequently, it was proving difficult to promptly assess group financial performance.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Victory Energy wished to enhance its financial procedures to facilitate improved bank reconciliation, quicker invoice processing and enhanced multi-business insights.
                   </p>
                 </div>
               </div>
@@ -683,24 +849,51 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-text-bright)",
                 marginBottom: "16px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
               Solutions: 4 Customised AI Operating Systems
             </h2>
-            <p
-              style={{
-                fontSize: "16px",
-                color: "var(--color-text-muted)",
-                lineHeight: 1.65,
-                marginBottom: "36px",
-                maxWidth: "100%",
-                textAlign: "justify",
-                textJustify: "inter-word"
-              }}
-            >
-              ScalePods designed 4 AI Operating Systems tailored to how Victory Energy&apos;s business areas functioned—integrating information, workflows, and approvals while leaving staff in control of human judgement through <strong>intelligent process automation</strong> and <strong>operations automation</strong>:
-            </p>
+            <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, marginBottom: "28px" }}>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                ScalePods designed 4 AI Operating Systems, which reflected how Victory Energy&apos;s different business areas functioned.
+              </p>
+
+              {/* AI Operating System Business Focus Table */}
+              <div className="premium-card" style={{ overflow: "hidden", margin: "4px 0" }}>
+                <div style={{ padding: "12px 18px", background: "var(--color-bg-card-alt)", borderBottom: "1px solid var(--color-border)", fontSize: "13px", fontWeight: 700, color: "var(--color-text-bright)" }}>
+                  AI Operating System Business Focus
+                </div>
+                {[
+                  { system: "Talent OS", focus: "Recruitment and onboarding." },
+                  { system: "Growth OS (sales)", focus: "Lead response, qualification, and sales follow-up." },
+                  { system: "Growth OS (marketing)", focus: "Marketing material development, approval, publishing, and campaign analysis." },
+                  { system: "Financial OS", focus: "Multi-business bookkeeping including bank reconciliation and invoice processing." },
+                ].map((item, idx, arr) => (
+                  <div
+                    key={item.system}
+                    style={{
+                      display: "grid",
+                      gridTemplateColumns: "minmax(170px, 240px) 1fr",
+                      gap: "12px",
+                      padding: "11px 18px",
+                      borderBottom: idx < arr.length - 1 ? "1px solid var(--color-border)" : "none",
+                      fontSize: "14px",
+                    }}
+                  >
+                    <strong style={{ color: "var(--color-blue-mid)" }}>{item.system}:</strong>
+                    <span style={{ color: "var(--color-text-muted)" }}>{item.focus}</span>
+                  </div>
+                ))}
+              </div>
+
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                Information, processes, and approvals were integrated. Whilst automated procedures were implemented, staff maintained control over judgements.
+              </p>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                This approach illustrates how <strong>intelligent process automation</strong> and <strong>operations automation</strong> can connect department-specific processes within a wider business structure.
+              </p>
+            </div>
 
             {/* Overview Banner */}
             <div
@@ -709,7 +902,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 width: "100%",
                 padding: "24px",
                 marginBottom: "48px",
-                overflow: "hidden"
+                overflow: "hidden",
               }}
             >
               <img
@@ -722,37 +915,69 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             {/* System 1: Talent OS (Image Right) */}
             <div className="premium-card" style={{ padding: "32px", marginBottom: "32px" }}>
               <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-                <div className="md:col-span-6">
-                  <div style={{ color: "var(--color-blue-mid)", marginBottom: "12px" }}>
+                <div className="md:col-span-6" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+                  <div style={{ color: "var(--color-blue-mid)" }}>
                     <Users style={{ width: "32px", height: "32px" }} />
                   </div>
-                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "4px" }}>
+                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)" }}>
                     SYSTEM 01
                   </div>
-                  <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Talent OS: Recruitment to Onboarding
+                  <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
+                    System 01: Talent OS Recruitment to Onboarding
                   </h3>
-                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Talent OS oversees hiring from CV intake to new employee onboarding—supporting <strong>automated resume screening</strong> and <strong>automated job interview</strong> workflows. It analyzes CVs automatically (74% less review time), detects duplicate records, enables self-arranged interviews with automated alerts (24h, 2h, and 30m in advance, cutting no-shows by 41%), and triggers Gusto payroll setup and onboarding in under an hour while staff keep full decision control.
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Talent OS oversees the recruitment process from receipt of a CV right through to onboarding of new employees.
                   </p>
-                  <div style={{ marginTop: "14px" }}>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Previously, processes involved much correspondence.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Talent OS automatically analyzes CVs. It can recognize duplicate records and assess which candidates best fulfil particular roles.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Candidates can then self-arrange interviews. This again limits communication between recruitment and candidates.
+                  </p>
+                  <p style={{ fontSize: "14px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
+                    The system also automatically issues pre-interview alerts:
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>24 hours in advance.</li>
+                    <li>2 hours in advance.</li>
+                    <li>And 30 minutes in advance.</li>
+                  </ul>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    This led to a 41% decrease in interview &lsquo;no-shows&rsquo;.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Following an offer being accepted, Gusto is used to automatically instigate new employee setup and ensure payroll compliance. The onboarding process can then be completed in under an hour.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    These capabilities support <strong>automated resume screening</strong> and <strong>automated job interview</strong> workflows, helping recruitment teams manage high volumes of candidates more efficiently.
+                  </p>
+                  <p style={{ fontSize: "14px", fontWeight: 700, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
+                    Benefits of Talent OS
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>Automatic CV analysis and assessment.</li>
+                    <li>Duplicate record detection.</li>
+                    <li>Efficient candidate assessment.</li>
+                    <li>Self-arrangement of interviews.</li>
+                    <li>Automatic interview alerts.</li>
+                    <li>Fast new employee set-up and onboarding.</li>
+                  </ul>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Although staff continue to make recruitment decisions, Talent OS streamlines related administration.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
+                    Find out how ScalePods&apos;{" "}
                     <Link
                       href="/solutions/hr-workflow-automation"
-                      style={{
-                        display: "inline-flex",
-                        alignItems: "center",
-                        gap: "6px",
-                        fontSize: "13.5px",
-                        fontWeight: 600,
-                        color: "var(--color-blue-mid)",
-                        textDecoration: "none"
-                      }}
-                      className="hover:underline"
+                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: "3px" }}
                     >
-                      Explore HR Workflow Automation
-                      <ArrowUpRight style={{ width: "14px", height: "14px" }} />
-                    </Link>
-                  </div>
+                      HR Workflow Automation
+                    </Link>{" "}
+                    can help with recruitment, interview, and onboarding procedures using AI.
+                  </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
                   <img
@@ -774,32 +999,67 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     style={{ width: "100%", height: "auto", display: "block" }}
                   />
                 </div>
-                <div className="md:col-span-6 order-1 md:order-2">
-                  <div style={{ color: "var(--color-blue-mid)", marginBottom: "12px" }}>
+                <div className="md:col-span-6 order-1 md:order-2" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+                  <div style={{ color: "var(--color-blue-mid)" }}>
                     <TrendingUp style={{ width: "32px", height: "32px" }} />
                   </div>
-                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "4px" }}>
+                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)" }}>
                     SYSTEM 02
                   </div>
-                  <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Growth OS (Sales): Respond, Qualify and Book Up
+                  <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
+                    System 02: Growth OS (sales): Respond, Qualify and Book Up
                   </h3>
-                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Growth OS (sales) cuts average lead response times from 6 hours to under 2 minutes across WhatsApp, SMS, email, and telephone. Leads are analyzed, rated on a 1–100 scale, placed on a 21-day follow-up schedule, and summarized prior to sales meetings—demonstrating <strong>sales automation software</strong>, <strong>sales pipeline automation</strong>, and{" "}
-                    <Link
-                      href="/solutions/sales-workflow-automation"
-                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
-                    >
-                      Sales Workflow Automation
-                    </Link>{" "}
-                    alongside the{" "}
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Growth OS (sales) enables Victory Energy to respond to and consistently manage sales leads.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Previously, it was taking an average of 6 hours to reply to new leads. Now, this has been reduced to under 2 minutes.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    The system integrates WhatsApp, SMS, email, and telephone so queries can be effectively managed.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    New leads are analyzed and enhanced within the system. They are then rated on a scale of 1-100 and their level of interest assessed. Suitable follow-up action is then initiated, according to a 21-day schedule. Sales pipelines are also updated.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Prior to meetings, the system produces a summary for sales staff so that they can effectively engage with potential customers.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    As a result, Victory Energy was able to boost the number of appointments booked by 38%. Furthermore, leadership was provided with 3.2 times greater visibility of pipeline value.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    These functions reflect how <strong>sales automation software</strong> and <strong>sales pipeline automation</strong> can help businesses manage prospect engagement and improve sales visibility.
+                  </p>
+                  <p style={{ fontSize: "14px", fontWeight: 700, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
+                    Benefits of Growth OS (sales)
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>Swift query responses.</li>
+                    <li>Automated lead qualification and rating.</li>
+                    <li>Cross-channel follow-up.</li>
+                    <li>Enhanced preparation for sales meetings.</li>
+                    <li>Automatic pipeline updating.</li>
+                    <li>Greater sales opportunity awareness.</li>
+                  </ul>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
+                    This is also applicable to any business seeking to optimize sales query, qualification, and follow-up procedures (see also our{" "}
                     <Link
                       href="/resources/case-studies/asquared-real-estate-sales-automation-dubai"
-                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
+                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: "3px" }}
                     >
                       A Squared Real Estate automation case study
                     </Link>
-                    , boosting appointments booked by 38% and providing 3.2x greater pipeline value visibility.
+                    ).
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
+                    Explore{" "}
+                    <Link
+                      href="/solutions/sales-workflow-automation"
+                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: "3px" }}
+                    >
+                      Sales Workflow Automation
+                    </Link>{" "}
+                    to see how AI can support lead response, qualification, and sales pipeline management.
                   </p>
                 </div>
               </div>
@@ -808,25 +1068,66 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             {/* System 3: Growth OS for Marketing (Image Right) */}
             <div className="premium-card" style={{ padding: "32px", marginBottom: "32px" }}>
               <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-                <div className="md:col-span-6">
-                  <div style={{ color: "var(--color-blue-mid)", marginBottom: "12px" }}>
+                <div className="md:col-span-6" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+                  <div style={{ color: "var(--color-blue-mid)" }}>
                     <Megaphone style={{ width: "32px", height: "32px" }} />
                   </div>
-                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "4px" }}>
+                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)" }}>
                     SYSTEM 03
                   </div>
-                  <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Growth OS (Marketing) - Content Planning to Publishing
+                  <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
+                    System 03: Growth OS (marketing) - Content Planning to Publishing
                   </h3>
-                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Growth OS (marketing) integrates brand guidance, company documentation, and competitive intelligence into content plans, copy, social media assets, Canva and Figma graphics, maker-checker approvals, cross-channel publishing (LinkedIn, Instagram, website), and campaign analysis (highlighting poor-performing paid ads within 48 hours). Cutting planning under 6 hours and approvals by 58%, it shows how ScalePods&apos;{" "}
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Growth OS (marketing) provides an integrated platform for developing, approving, and publishing marketing material.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Drawing on the company&apos;s documentation, brand guidance, and competitive intelligence, the system ensures that marketing material is appropriately aligned with the company.
+                  </p>
+                  <p style={{ fontSize: "14px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
+                    It can be used to develop:
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>Content plans.</li>
+                    <li>Marketing copy.</li>
+                    <li>Social media material.</li>
+                    <li>And graphics (using Canva and Figma workflows).</li>
+                  </ul>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Post development, a &lsquo;maker-checker&rsquo; procedure is adopted. Relevant personnel analyze and then approve marketing material before it is published.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Approved marketing can then be published on LinkedIn, Instagram, and the company website.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Moreover, the system is able to analyze marketing campaign effectiveness. Poor-performing paid marketing is highlighted within 48 hours, allowing staff to then re-evaluate it.
+                  </p>
+                  <p style={{ fontSize: "14px", fontWeight: 700, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
+                    Benefits of Growth OS (marketing)
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>Accelerated content planning.</li>
+                    <li>Marketing material aligned to brand.</li>
+                    <li>Formalised analysis and approval procedures.</li>
+                    <li>Cross-channel marketing publishing.</li>
+                    <li>Effective marketing campaign analysis.</li>
+                    <li>Earlier detection of underperforming advertising.</li>
+                  </ul>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Content planning times were cut to under 6 hours. In addition, there was a 58% improvement in approval times.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    The system demonstrates how <strong>marketing automation platform</strong> capabilities can support <strong>marketing content automation</strong>, campaign coordination, and publishing workflows.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
+                    Find out more about ScalePods&apos;{" "}
                     <Link
                       href="/solutions/marketing-workflow-automation"
-                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}
+                      style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: "3px" }}
                     >
                       AI Marketing Workflow Automation
                     </Link>{" "}
-                    and <strong>marketing automation platform</strong> support scalable <strong>marketing content automation</strong>.
+                    and how integrated workflows can assist with marketing content planning, approval, and publishing together with campaign analysis.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -849,18 +1150,50 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     style={{ width: "100%", height: "auto", display: "block" }}
                   />
                 </div>
-                <div className="md:col-span-6 order-1 md:order-2">
-                  <div style={{ color: "var(--color-blue-mid)", marginBottom: "12px" }}>
+                <div className="md:col-span-6 order-1 md:order-2" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+                  <div style={{ color: "var(--color-blue-mid)" }}>
                     <Building2 style={{ width: "32px", height: "32px" }} />
                   </div>
-                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "4px" }}>
+                  <div style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)" }}>
                     SYSTEM 04
                   </div>
-                  <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "12px" }}>
-                    Financial OS: Multi-Business Financial Process Management
+                  <h3 style={{ fontSize: "20px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
+                    System 04: Financial OS: Multi-business Financial Process Management
                   </h3>
-                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "justify", textJustify: "inter-word" }}>
-                    Financial OS integrates Xero, live bank feeds, and multi-business payroll across all 17 businesses within one structure. Over 90% of bank transactions are automatically reconciled and directed to relevant approvers when needed. Automated invoice extraction speeds processing from approx. 15 minutes to under 3 minutes, automated payment chasing reduced DSO by 18%, and month-end books closed 4 days sooner (to 5 days).
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Financial OS integrates the bookkeeping for all 17 businesses within one business structure.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    It incorporates Xero, live bank feeds, and multi-business payroll information so that daily, monthly, and quarterly bookkeeping can occur.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    One of the key features of this system is its automatic bank reconciliation functionality.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Bank transactions are matched against bookkeeping information. Where required, relevant approvers are directed to examine transactions. Over 90% of bank transactions were automatically reconciled.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Invoice processing was also expedited. Financial OS automatically extracts invoice details, meaning that each invoice can now be processed in under 3 minutes (previously approx. 15 minutes).
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    The system can also automatically chase payments. This resulted in an 18% reduction in DSO.
+                  </p>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    With real-time financial information together with end-of-month reports, the books were closed 4 days sooner (to 5 days).
+                  </p>
+                  <p style={{ fontSize: "14px", fontWeight: 700, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
+                    Benefits of Financial OS
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>Automatic bank reconciliation.</li>
+                    <li>Fast invoice data extraction.</li>
+                    <li>Clear direction of information for approval.</li>
+                    <li>Automatic payment chasing.</li>
+                    <li>Multi-business financial insights.</li>
+                    <li>Accelerated book closing.</li>
+                  </ul>
+                  <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    All in all, the financial process had therefore become more structured. Moreover, there was greater awareness of financial group performance and less time was spent on manual financial labour.
                   </p>
                 </div>
               </div>
@@ -879,59 +1212,105 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-text-bright)",
                 marginBottom: "16px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
               Seven Stage Workflow Architecture
             </h2>
-            <p
-              style={{
-                fontSize: "16px",
-                color: "var(--color-text-muted)",
-                lineHeight: 1.65,
-                marginBottom: "32px",
-                maxWidth: "100%",
-                textAlign: "justify",
-                textJustify: "inter-word"
-              }}
-            >
-              Although the 4 AI Operating Systems support different business areas, they operate according to the same 7-stage <strong>business process automation</strong> framework with defined actions and human oversight:
-            </p>
+            <div style={{ display: "flex", flexDirection: "column", gap: "10px", fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, marginBottom: "32px" }}>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                Although the 4 AI Operating Systems relate to different business areas, they operate according to the same 7-stage workflow framework.
+              </p>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                Information flows through the stages of capture, organization, analysis, action, and evaluation.
+              </p>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                This is an example of <strong>business process automation</strong> in which information moves through connected stages, with defined actions and human oversight.
+              </p>
+            </div>
 
             {/* 7 Workflow Step Cards Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
               {[
-                { step: "01", title: "Capture", desc: "Ingests CVs, inbound sales leads, brand guidelines, and bank transactions across all 17 businesses." },
-                { step: "02", title: "Organization", desc: "Structures candidate profiles, categorizes sales leads, classifies marketing copy, and formats accounting data." },
-                { step: "03", title: "Analysis", desc: "Evaluates candidate fit, scores leads (1–100), validates brand compliance, and identifies accounting matches." },
-                { step: "04", title: "Direction", desc: "Triggers interview booking links, follow-up schedules, approval routing, and financial exception queues." },
-                { step: "05", title: "Action", desc: "Executes interview reminders, sales follow-ups, scheduled social publishing, and invoice processing." },
-                { step: "06", title: "Evaluation", desc: "Teams review and decide: recruiters hire, reps hold key sales calls, marketers approve copy, and finance approves exceptions." },
-                { step: "07", title: "Assessment", desc: "Aggregates executive metrics across recruitment, sales pipeline, marketing, and multi-entity cash positions." }
-              ].map((item) => (
+                {
+                  step: "Stage 01: Capture",
+                  intro: "Information is gathered from each area's information sources.",
+                  lead: "For example,",
+                  items: ["CVs.", "Sales leads.", "Brand guidance.", "Company documentation.", "And bank transaction details for the 17 businesses."],
+                },
+                {
+                  step: "Stage 02: Organization",
+                  intro: "Information is formatted in a manner that is suitable for each area to use.",
+                  lead: "Systems:",
+                  items: ["Compile structured candidate profiles.", "Categorise sales leads.", "Classify marketing material.", "And develop bookkeeping information."],
+                },
+                {
+                  step: "Stage 03: Analysis",
+                  intro: "AI then analyzes the information and highlights areas requiring attention.",
+                  lead: "For instance,",
+                  items: ["CVs are analyzed to identify which candidates best fit a given role.", "Sales leads are rated on a scale of 1-100.", "Marketing material is checked to ensure it conforms to brand guidance.", "Bookkeeping information is examined to detect matching and non-matching items."],
+                },
+                {
+                  step: "Stage 04: Direction",
+                  intro: "Appropriate action is then taken for each item.",
+                  lead: "This may include:",
+                  items: ["Sending an interview appointment link to a candidate.", "Adding a lead to a follow-up schedule.", "Forwarding marketing material for approval.", "And directing financial non-matching items to the relevant approver."],
+                },
+                {
+                  step: "Stage 05: Action",
+                  intro: "Based on workflow rules, systems undertake standard actions.",
+                  lead: "For example,",
+                  items: ["Sales follow-up.", "Interview alerting.", "Social media publishing.", "And invoice and financial processing."],
+                },
+                {
+                  step: "Stage 06: Evaluation",
+                  intro: "Staff continue to play an evaluative role.",
+                  items: ["Recruiters analyze candidates and then make appointment decisions.", "Sales staff manage crucial sales discussions.", "Marketing teams evaluate and approve marketing material.", "And finance staff analyze and approve financial items."],
+                  outro: "Thus, human judgement continues to be an integral part of the process.",
+                },
+                {
+                  step: "Stage 07: Assessment",
+                  intro: "Systems gather evaluation data and present it on dashboards.",
+                  lead: "Leaders can therefore analyze:",
+                  items: ["Recruitment.", "Sales pipelines.", "Marketing.", "And financial information for the 17 businesses."],
+                  outro: "This provides an enhanced awareness of what is occurring within a business and where further attention may be required.",
+                },
+              ].map((item, idx) => (
                 <div
                   key={item.step}
-                  className="internal-panel"
+                  className={`internal-panel ${idx === 6 ? "md:col-span-2" : ""}`}
                   style={{
                     padding: "20px",
                     borderRadius: "14px",
                     display: "flex",
                     flexDirection: "column",
-                    gap: "8px"
+                    gap: "8px",
                   }}
                 >
                   <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                    <span style={{ fontSize: "12px", fontWeight: 700, color: "var(--color-blue-mid)", letterSpacing: "0.05em" }}>
-                      STEP {item.step}
-                    </span>
+                    <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-blue-mid)", margin: 0 }}>
+                      {item.step}
+                    </h3>
                     <CheckCircle2 style={{ width: "16px", height: "16px", color: "var(--color-blue-mid)" }} />
                   </div>
-                  <div style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)" }}>
-                    {item.title}
-                  </div>
-                  <div style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.5 }}>
-                    {item.desc}
-                  </div>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.5, margin: 0 }}>
+                    {item.intro}
+                  </p>
+                  {item.lead && (
+                    <p style={{ fontSize: "13px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
+                      {item.lead}
+                    </p>
+                  )}
+                  <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "3px", fontSize: "13px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    {item.items.map((pt) => (
+                      <li key={pt}>{pt}</li>
+                    ))}
+                  </ul>
+                  {item.outro && (
+                    <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.5, margin: "2px 0 0" }}>
+                      {item.outro}
+                    </p>
+                  )}
                 </div>
               ))}
             </div>
@@ -942,7 +1321,8 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
               style={{
                 width: "100%",
                 padding: "24px",
-                overflow: "hidden"
+                marginBottom: "24px",
+                overflow: "hidden",
               }}
             >
               <img
@@ -952,7 +1332,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   width: "100%",
                   height: "auto",
                   borderRadius: "16px",
-                  display: "block"
+                  display: "block",
                 }}
                 className="ve-workflow-light"
               />
@@ -963,178 +1343,10 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   width: "100%",
                   height: "auto",
                   borderRadius: "16px",
-                  display: "block"
+                  display: "block",
                 }}
                 className="ve-workflow-dark"
               />
-            </div>
-          </div>
-
-          {/* Divider */}
-          <div style={{ height: "1px", background: "var(--color-border)", marginBottom: "80px" }} />
-
-          {/* ── The Results Section ── */}
-          <div style={{ marginBottom: "80px" }}>
-            <h2
-              style={{
-                fontFamily: "var(--font-inter), sans-serif",
-                fontSize: "clamp(24px, 3vw, 32px)",
-                fontWeight: 700,
-                color: "var(--color-text-bright)",
-                marginBottom: "16px",
-                letterSpacing: "-0.02em"
-              }}
-            >
-              Results: Enhanced Business Areas
-            </h2>
-
-            <p
-              style={{
-                fontSize: "16px",
-                color: "var(--color-text-muted)",
-                lineHeight: 1.65,
-                marginBottom: "40px",
-                maxWidth: "100%",
-                textAlign: "justify",
-                textJustify: "inter-word"
-              }}
-            >
-              By implementing an integrated suite of AI Operating Systems in place of individual automations, Victory Energy enhanced business process speed and insights across all four areas:
-            </p>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-              {/* Result Card 1: Talent OS */}
-              <div
-                className="premium-card"
-                style={{
-                  padding: "24px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "12px"
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
-                    -<AnimatedMetric value={74} suffix="%" />
-                  </div>
-                  <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
-                    TALENT OS
-                  </span>
-                </div>
-                <div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Talent OS: Recruitment &amp; Onboarding
-                  </h3>
-                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    CV review times fell to under 3 minutes per CV (from approx. 12 minutes, a 74% improvement). Interview no-shows were 41% lower, offer times halved from 21 to 14 days, Gusto onboarding took under 1 hour, and staff managed 3x more candidates without expanding the recruitment team.
-                  </p>
-                </div>
-              </div>
-
-              {/* Result Card 2: Sales OS */}
-              <div
-                className="premium-card"
-                style={{
-                  padding: "24px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "12px"
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
-                    &lt; <AnimatedMetric value={2} suffix=" Mins" />
-                  </div>
-                  <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
-                    GROWTH OS (SALES)
-                  </span>
-                </div>
-                <div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Growth OS (Sales): Lead Management
-                  </h3>
-                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Lead response times improved from 6 hours to under 2 minutes. Appointments were booked 38% more frequently, call no-shows dropped 44%, cost per lead fell 27%, and leadership gained 3.2x greater visibility into pipeline value.
-                  </p>
-                </div>
-              </div>
-
-              {/* Result Card 3: Marketing OS */}
-              <div
-                className="premium-card"
-                style={{
-                  padding: "24px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "12px"
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
-                    &lt; <AnimatedMetric value={6} suffix=" Hours" />
-                  </div>
-                  <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
-                    GROWTH OS (MARKETING)
-                  </span>
-                </div>
-                <div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Growth OS (Marketing): Content &amp; Campaigns
-                  </h3>
-                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Content planning dropped from 5 days to under 6 hours and approvals ran 58% quicker. Staff published 3x as much material, audience engagement rose 22%, and lead acquisition costs fell 19%.
-                  </p>
-                </div>
-              </div>
-
-              {/* Result Card 4: Financial OS */}
-              <div
-                className="premium-card"
-                style={{
-                  padding: "24px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "12px"
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
-                    -<AnimatedMetric value={50} suffix="%" /> Close
-                  </div>
-                  <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
-                    FINANCIAL OS
-                  </span>
-                </div>
-                <div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px", lineHeight: 1.3 }}>
-                    Financial OS: Multi-Business Finance
-                  </h3>
-                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Daily finance processing times were 70% lower across all 17 businesses, with over 90% of bank transactions automatically reconciled. Invoice processing dropped from approx. 15 minutes to under 3 minutes, DSO fell 18%, and month-end books closed 50% faster (4 days sooner, in 5 days).
-                  </p>
-                </div>
-              </div>
-
-              {/* Qualitative Impact Banner */}
-              <div
-                className="md:col-span-2 premium-card"
-                style={{
-                  borderWidth: "1px 1px 1px 4px",
-                  borderStyle: "solid",
-                  borderColor: "var(--color-glass-border) var(--color-glass-border) var(--color-glass-border) var(--color-blue-mid)",
-                  padding: "24px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "8px"
-                }}
-              >
-                <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
-                  Across the Business: Executive Same-Day Visibility
-                </h3>
-                <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  Beyond area-specific improvements, Victory Energy&apos;s leadership gained same-day visibility into recruitment pipelines, sales opportunities, published marketing and audience engagement, and cash positions across all 17 businesses—highlighting where attention is needed without requiring extra administrative labour.
-                </p>
-              </div>
             </div>
 
             {/* Measurement Note */}
@@ -1146,7 +1358,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 border: "1px solid rgba(96, 165, 250, 0.2)",
                 display: "flex",
                 alignItems: "flex-start",
-                gap: "12px"
+                gap: "12px",
               }}
             >
               <Info style={{ width: "18px", height: "18px", color: "var(--color-blue-mid)", flexShrink: 0, marginTop: "2px" }} />
@@ -1179,69 +1391,242 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-text-bright)",
                 marginBottom: "16px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
               Why ScalePods for Industrial Business Automation?
             </h2>
-            <p
-              style={{
-                fontSize: "16px",
-                color: "var(--color-text-muted)",
-                lineHeight: 1.65,
-                marginBottom: "36px",
-                maxWidth: "100%",
-                textAlign: "justify",
-                textJustify: "inter-word"
-              }}
-            >
-              Whilst Victory Energy recognized the need for automation, it required systems built around its actual business processes rather than generic disconnected tools:
-            </p>
+            <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, marginBottom: "36px" }}>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                As businesses develop, often different information sources and procedures are adopted by different business areas.
+              </p>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                Over time, this can make it more challenging to share, monitor and approve information. It can also impede understanding of overall business performance.
+              </p>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                Whilst Victory Energy recognized the need for automation, it also required systems which were in line with its actual business processes.
+              </p>
+              <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
+                ScalePods therefore devised 4 integrated operating systems for Victory Energy.
+              </p>
+            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {/* Pillar 1 */}
-              <div className="why-scalepods-card">
+              <div className="why-scalepods-card" style={{ alignItems: "flex-start" }}>
                 <div className="why-scalepods-icon-wrapper">
                   <Workflow style={{ width: "22px", height: "22px" }} />
                 </div>
-                <div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
+                <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
                     4 Systems Reflecting Business Processes
                   </h3>
-                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Each operating system—Talent OS, Growth OS (sales), Growth OS (marketing), and Financial OS—was tailored specifically to fit how each department already works rather than forcing teams into rigid generic tools.
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
+                    Each system was developed for a particular business area:
+                  </p>
+                  <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                    <li>Talent OS: for recruitment and onboarding.</li>
+                    <li>Growth OS (sales): for sales lead response and follow-up.</li>
+                    <li>Growth OS (marketing): for marketing material development and campaign management.</li>
+                    <li>Financial OS for multi-business bookkeeping and reconciliation.</li>
+                  </ul>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
+                    Whilst systems were not imposed upon all areas, they were developed to fit with how each one worked.
                   </p>
                 </div>
               </div>
 
               {/* Pillar 2 */}
-              <div className="why-scalepods-card">
+              <div className="why-scalepods-card" style={{ alignItems: "flex-start" }}>
                 <div className="why-scalepods-icon-wrapper">
                   <UserCheck style={{ width: "22px", height: "22px" }} />
                 </div>
-                <div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
+                <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
                     Automation with Human Oversight
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Systems handle data extraction, alerting, follow-up, and coordination automatically while staff retain full control over decisions—recruiters appoint candidates, sales lead dialogue, marketers approve copy, and finance approves financial items.
+                    Whilst systems automate processes such as data extraction, alerting, follow-up, and coordination, staff retain responsibility for decision-making.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Recruiters decide who to appoint. Sales staff manage key sales dialogue. Marketing teams approve marketing material. And finance personnel analyze and approve financial items.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    This decreases manual labour and yet maintains human decision-making involvement.
                   </p>
                 </div>
               </div>
 
               {/* Pillar 3 */}
-              <div className="why-scalepods-card">
+              <div className="why-scalepods-card" style={{ alignItems: "flex-start" }}>
                 <div className="why-scalepods-icon-wrapper">
                   <BarChart3 style={{ width: "22px", height: "22px" }} />
                 </div>
-                <div>
-                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
+                <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+                  <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
                     Enhanced Leadership Insights
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Integrated dashboards bring together recruitment, sales pipelines, marketing, and multi-entity financials. For industrial firms looking to <strong>automate business operations</strong>, unified <strong>operations automation tools</strong> provide live bottleneck insights without extra admin work.
+                    Often, where information is held in different information sources, leaders must invest time in gathering information from various business areas.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    The 4 operating systems collate key information and present it on integrated dashboards.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    Leaders can also analyze recruitment, sales, marketing, and multi-business financial information. This facilitates the identification of bottlenecks and provides greater awareness of business performance. Importantly, no extra administrative labour is required to achieve this.
+                  </p>
+                  <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                    For industrial businesses looking to <strong>automate business operations</strong>, integrated <strong>operations automation tools</strong> can help bring departmental information together and support more consistent reporting.
                   </p>
                 </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Divider */}
+          <div style={{ height: "1px", background: "var(--color-border)", marginBottom: "80px" }} />
+
+          {/* ── The Results Section ── */}
+          <div style={{ marginBottom: "80px" }}>
+            <h2
+              style={{
+                fontFamily: "var(--font-inter), sans-serif",
+                fontSize: "clamp(24px, 3vw, 32px)",
+                fontWeight: 700,
+                color: "var(--color-text-bright)",
+                marginBottom: "16px",
+                letterSpacing: "-0.02em",
+              }}
+            >
+              Results: Enhanced Business Areas
+            </h2>
+
+            <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, marginBottom: "36px" }}>
+              <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
+                By implementing an integrated suite of AI Operating Systems in place of individual automations, Victory Energy enhanced business process speed and insights.
+              </p>
+              <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
+                Improvements were realised for the 4 business areas.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Result Card 1: Talent OS */}
+              <div className="premium-card" style={{ padding: "24px", display: "flex", flexDirection: "column", gap: "12px" }}>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                  <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
+                    -<AnimatedMetric value={74} suffix="%" />
+                  </div>
+                  <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
+                    TALENT OS
+                  </span>
+                </div>
+                <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                  Talent OS
+                </h3>
+                <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, listStyleType: "disc" }}>
+                  <li>CV review times were reduced to under 3 minutes per CV (from approx 12 minutes). This represented a 74% improvement.</li>
+                  <li>Interview &lsquo;no-shows&rsquo; were 41% lower.</li>
+                  <li>Offer times were halved to 14 days.</li>
+                  <li>Under 1 hour was taken to onboard new employees using Gusto.</li>
+                  <li>Staff could manage 3 times greater numbers of people without increasing the recruitment workforce.</li>
+                </ul>
+              </div>
+
+              {/* Result Card 2: Growth OS (sales) */}
+              <div className="premium-card" style={{ padding: "24px", display: "flex", flexDirection: "column", gap: "12px" }}>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                  <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
+                    &lt; <AnimatedMetric value={2} suffix=" Mins" />
+                  </div>
+                  <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
+                    GROWTH OS (SALES)
+                  </span>
+                </div>
+                <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                  Growth OS (sales)
+                </h3>
+                <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, listStyleType: "disc" }}>
+                  <li>Response times to leads were improved to under 2 minutes (from 6 hours).</li>
+                  <li>Appointments were booked 38% more frequently.</li>
+                  <li>Call &lsquo;no-shows&rsquo; were 44% lower.</li>
+                  <li>Costs incurred per lead were 27% less.</li>
+                  <li>Leadership was able to analyze 3.2 times greater pipeline value.</li>
+                </ul>
+              </div>
+
+              {/* Result Card 3: Growth OS (marketing) */}
+              <div className="premium-card" style={{ padding: "24px", display: "flex", flexDirection: "column", gap: "12px" }}>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                  <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
+                    &lt; <AnimatedMetric value={6} suffix=" Hours" />
+                  </div>
+                  <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
+                    GROWTH OS (MARKETING)
+                  </span>
+                </div>
+                <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                  Growth OS (marketing)
+                </h3>
+                <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, listStyleType: "disc" }}>
+                  <li>Content planning times were reduced to under 6 hours (from 5 days).</li>
+                  <li>Approvals for content were 58% quicker.</li>
+                  <li>Staff published 3 times greater numbers of items.</li>
+                  <li>Audience engagement rose by 22%.</li>
+                  <li>Costs incurred in acquiring leads were 19% lower.</li>
+                </ul>
+              </div>
+
+              {/* Result Card 4: Financial OS */}
+              <div className="premium-card" style={{ padding: "24px", display: "flex", flexDirection: "column", gap: "12px" }}>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                  <div style={{ fontSize: "28px", fontWeight: 700, color: "var(--color-blue-mid)", fontFamily: "var(--font-inter), sans-serif" }}>
+                    -<AnimatedMetric value={50} suffix="%" /> Close
+                  </div>
+                  <span style={{ fontSize: "11px", fontWeight: 700, padding: "3px 8px", borderRadius: "6px", background: "rgba(96, 165, 250, 0.1)", color: "var(--color-blue-mid)" }}>
+                    FINANCIAL OS
+                  </span>
+                </div>
+                <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                  Financial OS
+                </h3>
+                <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, listStyleType: "disc" }}>
+                  <li>Daily financial processing times were 70% lower.</li>
+                  <li>Over 90% of bank transactions were automatically reconciled.</li>
+                  <li>Invoice processing times were reduced to under 3 minutes (from approx. 15 minutes).</li>
+                  <li>DSO was 18% lower.</li>
+                  <li>Books were closed 4 days sooner (to 5 days).</li>
+                </ul>
+              </div>
+
+              {/* Across the Business Banner */}
+              <div
+                className="md:col-span-2 premium-card"
+                style={{
+                  borderWidth: "1px 1px 1px 4px",
+                  borderStyle: "solid",
+                  borderColor: "var(--color-glass-border) var(--color-glass-border) var(--color-glass-border) var(--color-blue-mid)",
+                  padding: "24px",
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: "10px",
+                }}
+              >
+                <h3 style={{ fontSize: "17px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+                  Across the Business
+                </h3>
+                <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
+                  Beyond the area-specific improvements, Victory Energy&apos;s leadership was able to access same-day insights relating to:
+                </p>
+                <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
+                  <li>Recruitment pipelines.</li>
+                  <li>Sales opportunities.</li>
+                  <li>Published marketing and audience engagement.</li>
+                  <li>And cash position for the 17 businesses.</li>
+                </ul>
+                <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
+                  This therefore facilitated more effective business information review and highlighted where further attention may be required. Again, no extra administrative labour was needed.
+                </p>
               </div>
             </div>
           </div>
@@ -1259,22 +1644,23 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
               display: "flex",
               flexDirection: "column",
               alignItems: "center",
-              gap: "20px",
+              gap: "18px",
               background: "linear-gradient(135deg, rgba(96, 165, 250, 0.08) 0%, rgba(15, 23, 42, 0.02) 100%)",
-              border: "1px solid rgba(96, 165, 250, 0.3)"
+              border: "1px solid rgba(96, 165, 250, 0.3)",
             }}
           >
-            <span
+            <h2
               style={{
-                fontSize: "12px",
+                fontSize: "13px",
                 fontWeight: 700,
-                letterSpacing: "0.1em",
+                letterSpacing: "0.08em",
                 textTransform: "uppercase",
-                color: "var(--color-blue-mid)"
+                color: "var(--color-blue-mid)",
+                margin: 0,
               }}
             >
-              READY TO INTEGRATE BUSINESS PROCESSES?
-            </span>
+              Ready to Integrate Business Processes?
+            </h2>
             <h3
               style={{
                 fontFamily: "var(--font-inter), sans-serif",
@@ -1283,33 +1669,39 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 color: "var(--color-text-bright)",
                 margin: 0,
                 lineHeight: 1.25,
-                maxWidth: "700px"
+                maxWidth: "740px",
               }}
             >
               Scale Businesses Effectively, And Avoid Exponential Administrative Labour
             </h3>
-            <p
-              style={{
-                fontSize: "15.5px",
-                color: "var(--color-text-muted)",
-                lineHeight: 1.6,
-                maxWidth: "640px",
-                margin: 0
-              }}
-            >
-              Extending business operations across multiple entities generates substantial manual labour across recruitment, sales, marketing, and finance. By combining <strong>AI automation tools</strong> with <strong>enterprise workflow automation</strong> built around your procedures, ScalePods speeds execution while keeping people in control.{" "}
-              <Link
-                href="/"
-                style={{
-                  color: "var(--color-blue-mid)",
-                  fontWeight: 600,
-                  textDecoration: "underline"
-                }}
-              >
-                Explore how ScalePods builds tailored AI Operating Systems.
-              </Link>
-            </p>
-            <div style={{ marginTop: "12px" }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "15.5px", color: "var(--color-text-muted)", lineHeight: 1.65, maxWidth: "720px" }}>
+              <p style={{ margin: 0 }}>
+                Extending business operations to include multiple business entities can generate substantial volumes of manual labour in the areas of recruitment, sales, marketing, and finance.
+              </p>
+              <p style={{ margin: 0 }}>
+                ScalePods develops tailored AI Operating Systems to match how a business works.
+              </p>
+              <p style={{ margin: 0 }}>
+                Whether you wish to enhance recruitment candidate screening, optimize sales lead follow-up, improve marketing workflows, or effectively process financial information, the aim is always to facilitate more straightforward business process management.
+              </p>
+              <p style={{ margin: 0 }}>
+                By combining <strong>AI automation tools</strong> with connected workflows, businesses can explore <strong>enterprise workflow automation</strong> across different functions while maintaining appropriate human oversight.{" "}
+                <Link
+                  href="/"
+                  style={{
+                    color: "var(--color-blue-mid)",
+                    fontWeight: 600,
+                    textDecoration: "underline",
+                  }}
+                >
+                  Explore how ScalePods builds tailored AI Operating Systems.
+                </Link>
+              </p>
+              <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
+                Book an Automation Discovery Call to explore how integrated AI workflows could add value to your business.
+              </p>
+            </div>
+            <div style={{ marginTop: "8px" }}>
               <Link
                 href="/contact"
                 style={{
@@ -1324,7 +1716,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   color: "var(--color-bg-page)",
                   textDecoration: "none",
                   boxShadow: "0 4px 16px rgba(0,0,0,0.12)",
-                  transition: "all 0.3s cubic-bezier(0.22, 1, 0.36, 1)"
+                  transition: "all 0.3s cubic-bezier(0.22, 1, 0.36, 1)",
                 }}
                 className="hover:scale-[1.03] active:scale-[0.98]"
               >
@@ -1343,7 +1735,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 fontWeight: 700,
                 color: "var(--color-text-bright)",
                 marginBottom: "24px",
-                letterSpacing: "-0.02em"
+                letterSpacing: "-0.02em",
               }}
             >
               Frequently Asked Questions: Victory Energy Automation
