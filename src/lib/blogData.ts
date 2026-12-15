@@ -1379,54 +1379,58 @@ export const blogPosts: BlogPost[] = [
     image: "/brands/lootah-group.png",
     sections: [
       {
-        heading: "Overview",
-        body: "Based in Dubai, UAE, the Lootah Group of Companies operates across construction, procurement, real estate, and industrial trading. To remove manual Excel bottlenecks, ScalePods built a centralized procurement automation platform uniting purchase order ingestion, supplier pricing analysis, executive dashboards, role-based access controls, and AI-powered audit tracking."
+        heading: "Introduction",
+        body: "Many organizations deal with purchase data. Staff need to process POs, analyze pricing, and maintain purchasing data. For the Lootah Group of Companies, as they grew, staff felt that the manual processes were taking time. This involved analyzing and reporting purchase data, which was contained within different spreadsheets."
       },
       {
-        heading: "The Challenge: Manual Spreadsheets, Price Variance Leakage, and Slow Reporting",
-        body: "Before ScalePods, Lootah's procurement workflows faced four major issues:\n\n• 30–45 Minutes per PO Batch: Staff manually transferred data across spreadsheets, aligned columns, and verified records.\n• Unchecked Supplier Price Increases: Small rate hikes across thousands of materials went unnoticed inside massive Excel sheets.\n• Reporting Latency: Senior management waited 2–3 days for consolidated procurement spend reports.\n• Lack of Data Governance: Shared spreadsheets lacked granular role access and verifiable audit history."
+        heading: "About Lootah Group of Companies",
+        body: "Based in Dubai, UAE, the Lootah Group of Companies is a multi-sector organization spanning construction, procurement, real estate, and industrial trading. To remove manual Excel bottlenecks, ScalePods built a centralized procurement automation platform uniting purchase order ingestion, supplier pricing analysis, executive dashboards, role-based access controls, and AI-powered audit tracking."
       },
       {
-        heading: "The Solution: Centralized Procurement Workflow Automation Platform",
-        body: "ScalePods built a centralized [procurement workflow automation](/solutions/operations-workflow-automation) platform applying [AI automation for manufacturing](/solutions/manufacturing-workflow-automation) principles:\n\n• 3-Stage Smart Import Procedure: Paste raw PO logs -> Smart Align columns against history -> Categorize as New, Updated, or Aligned in under 2 minutes.\n• Automatic Supplier Pricing Analysis: Multi-Change Item and High Price Variance analyses flag estimated 2–5% unapproved rate hikes before payments compound.\n• Live Procurement Data Visibility: PR Quote Data Dashboard tracking Total Spend, Active Suppliers, and PO line items across daily, monthly, and yearly horizons.\n• Role-Based Access & AI Audit Function: Admin, Editor, and Viewer permissions coupled with complete edit audit trails."
+        heading: "Challenge",
+        body: "Prior to automation, Excel was largely used within Lootah for procurement across four primary areas:\n\n• 1. Processing batches of purchase orders was time-consuming (up to 30–45 minutes per batch).\n• 2. Identifying supplier pricing alterations was challenging across thousands of materials.\n• 3. Senior management had to wait 2–3 days for consolidated procurement reports.\n• 4. Data governance and staff accountability were challenging across shared spreadsheets."
       },
       {
-        heading: "The Results",
-        body: "By centralizing procurement into one system, Lootah achieved measurable improvements:\n\n• ~95% Faster Batch Processing: Cut PO processing time from 30–45 minutes to under 2 minutes.\n• 2–5% Unapproved Price Increases Flagged: Surfacing hidden supplier rate shifts early for buyer review (note: estimated price increases flagged for analysis, not a definite cost-saving figure).\n• Instant Live Visibility: Eliminating 2–3 day waits for manual procurement reports.\n• Strengthened Data Governance: Enforcing role permissions and immutable audit trails across every PO cycle."
+        heading: "Solution",
+        body: "ScalePods built a central buying automation system that fit how the company already worked, applying [AI automation for manufacturing](/solutions/manufacturing-workflow-automation) and operations principles:\n\n• 1. Centralised data\n• 2. 3 Stage Smart Import Procedure (cutting processing to under 2 minutes — ~95% time saved)\n• 3. Automatic supplier pricing analysis (Multi-Change Item Analysis and High Price Variance Analysis for estimated 2%–5% increases)\n• 4. Live procurement data visibility via the PR Quote Data Dashboard\n• 5. Role-based access controls (Admin, Editor, Viewer)\n• 6. AI-based audit function tracking what, when, who, and how data was altered"
+      },
+      {
+        heading: "Results",
+        body: "Implementing a centralised procurement automation solution in place of individual spreadsheets delivered:\n\n• A 95% time saving on batch purchase order processing — from 30–45 minutes to under 2 minutes.\n• Identification of estimated 2–5% supplier pricing increases for further analysis.\n• Live data visibility on procurement expenditure, suppliers, and line items via the dashboard.\n• Instant access to procurement data without waiting 2–3 days for manually generated reports.\n• Improved data governance via access controls and audit tracking."
       }
     ],
     faqs: [
       {
         q: "1. What is procurement automation?",
-        a: "Procurement automation uses technology to automate and manage procurement procedures—including purchase order processing, supplier data handling, price analysis, reporting, and auditing—helping organizations minimize manual effort and gain control over spend data."
+        a: "Procurement automation employs technology to automate and manage procurement procedures. These can include purchase order processing, supplier data handling, price analysis, reporting, and auditing. It can therefore help organizations further minimise manual effort and better manage procurement data."
       },
       {
-        q: "2. How did ScalePods achieve a 95% time saving on Lootah's purchase order processing?",
-        a: "ScalePods deployed a 3-stage Smart Import procedure. Staff paste original purchase order data into the platform, columns and records are automatically aligned against historical files, and items are categorized as new, updated, or aligned—cutting batch processing from 30–45 minutes to under 2 minutes."
+        q: "2. How did ScalePods achieve a 95% time saving on Lootah’s purchase order processing?",
+        a: "ScalePods deployed a 3-stage ‘Smart Import’ procedure. Staff can paste original purchase order data into the platform. Columns and data are then automatically aligned, and data is subsequently categorised as new, updated, and/or aligned. Batches can be processed in under 2 minutes, as opposed to the former 30–45 minutes."
       },
       {
         q: "3. How does automated supplier pricing analysis work?",
-        a: "New supplier pricing is compared automatically against existing procurement records. Multi-Change Item and High Price Variance analyses highlight materials whose prices changed more than once or rose substantially so buyers can review them immediately."
+        a: "New supplier pricing is compared with existing procurement data. Analysis can then highlight materials and/or line items for which supplier pricing has been altered on more than one occasion or has risen substantially. Staff can then further analyze such data."
       },
       {
         q: "4. What is a procurement management system?",
-        a: "A procurement management system enables businesses to centrally manage purchase order handling, supplier data, pricing variance analysis, reporting, role-based access controls, and audit history from one connected platform."
+        a: "A procurement management system can be used by businesses to effectively manage procurement data and procedures. Depending on its features, it can provide functionality in relation to purchase order handling, supplier data, supplier pricing analysis, reporting and access controls, alongside auditing."
       },
       {
         q: "5. How does procurement automation improve data visibility?",
-        a: "A centralized procurement dashboard brings key purchasing metrics together in real time—giving senior management instant visibility into total procurement expenditure, active suppliers, and PO line items instead of waiting days for manual reports."
+        a: "A centralised procurement dashboard is utilized to collate key procurement data. Senior management can then analyze statistics such as total procurement expenditure, current suppliers, and purchase order line items. Unlike previously, they no longer have to await manually generated reports to obtain this information."
       },
       {
         q: "6. Why is an audit function important?",
-        a: "An audit function monitors data governance by logging who amended procurement records, what changed, and when—promoting staff accountability and making price or order variations easy to investigate."
+        a: "It assists organizations in monitoring data governance. By recording who made data amendments and when, it further promotes staff accountability. It also facilitates the analysis of data variation."
       },
       {
         q: "7. Is it possible to automate procurement workflows for construction and manufacturing businesses?",
-        a: "Yes. Construction and manufacturing businesses process high volumes of purchase orders, supplier pricing, and material specifications. Workflow automation fits your existing purchasing steps to gather data, track rate changes, and improve executive reporting."
+        a: "Yes. Typically, such businesses process high volumes of purchase orders, supplier pricing, and materials data. Automation can be used within manufacturing and purchase to help gather data. It can also assist in recognizing supplier pricing changes and improving reporting. Workflow automation fits your team's real buying steps and data needs. For more information, explore our [AI Automation for Manufacturing solution](/solutions/manufacturing-workflow-automation)."
       },
       {
         q: "8. How can a business begin to automate procurement workflows?",
-        a: "Start by identifying which procurement workflows consume the most manual effort—reviewing how purchase orders are entered, where supplier rates are tracked, and how management reports are compiled—so you can prioritize the highest-impact automation steps first."
+        a: "Initially, establish which procurement processes consume the greatest amount of time. Consider how purchase orders are handled, where supplier data is held, how supplier pricing is analyzed, and how reports are compiled. This will then enable a business to determine which workflows to automate."
       }
     ]
   },
