@@ -1507,46 +1507,46 @@ export const blogPosts: BlogPost[] = [
     image: "/brands/bennett-realty-box.svg",
     sections: [
       {
+        heading: "About Bennett Realty Solutions",
+        body: "Bennett Realty Solutions is a full-service real estate firm operating across Maryland, Washington, D.C., and Virginia, led by Gregory Bennett. [ScalePods](/) helped create Bennett Realty Growth OS using [real estate workflow automation](/solutions/real-estate-workflow-automation) to link client queries, bookings, property deals, agent hiring, and agent support in one platform."
+      },
+      {
+        heading: "Challenge – Admin work was slowing business growth",
+        body: "As Bennett Realty received more client queries and handled more property deals, it faced four core issues:\n\n• 1. Slow Query Resolution: Clients contacted the firm outside office hours or during viewings, risking lost leads without automated replies and follow-ups.\n• 2. Agents Spend Too Much Time on Admin: Adding details, updating CRM records, sending reminders, and tracking queries reduced selling time.\n• 3. Property Deal Management Was Hard: Inspections, appraisals, loan approvals, and document signing lacked connected milestone tracking.\n• 4. Hiring and Agent Support Added More Admin: Manual hiring took around 3 weeks while common contract and rule questions overloaded senior staff."
+      },
+      {
         heading: "Solution – Bennett Realty Growth OS",
-        body: "ScalePods engineered Bennett Realty Growth OS for Gregory Bennett to link client query replies, calendar bookings, property deal milestones, agent recruiting, and 24/7 AI-based agent coaching inside one connected workflow engine for [real estate workflow automation](/solutions/real-estate-workflow-automation)."
+        body: "ScalePods built Bennett Realty Growth OS across four areas and a 9-stage process (STEP 01 Generate through STEP 09 Ensure Uniformity), integrating a [24/7 AI agent procedural & compliance assistant](/resources/blog/ai-employees-digital-workforce-guide):\n\n• 1. Integrated Business Functions\n• 2. Faster Query Resolution across website, Facebook, Instagram, and SMS\n• 3. Automated Property Deal Management across inspections, appraisals, loans, documents, and closing tasks\n• 4. 24/7 AI-Based Agent Support"
       },
       {
-        heading: "Challenge: Admin Work Was Slowing Business Growth",
-        body: "As Bennett Realty handled more inquiries and deals, four friction points slowed execution:\n\n• Slow Query Resolution: Clients reached out after hours or while agents were in viewings, risking lost leads without automated follow-up.\n• Excessive Agent Admin: Manually entering client details, updating CRM records, and sending reminders reduced client-facing selling time.\n• Property Deal Complexity: Coordinating inspections, appraisals, loan approvals, and closing documents manually caused late or missed updates.\n• Hiring & Agent Support Overhead: Manual recruiting took roughly 3 weeks while routine policy and contract questions overloaded senior leadership."
-      },
-      {
-        heading: "The Solution: 9-Stage Growth Workflow & 4 Connected Systems",
-        body: "Bennett Realty Growth OS unites lead generation, qualification, calendar booking, deal tracking, AI agent coaching, and recruiting across 9 connected steps:\n\n• Faster Query Resolution: Responds automatically across website, Facebook, Instagram, and SMS in under 2 minutes outside office hours.\n• Automated Property Deal Management: Sends automated alerts for inspections, appraisals, loan approvals, and document signatures.\n• 24/7 AI Agent Coaching & Hiring Support: Answers ~60% of routine agent questions instantly while compressing new agent onboarding from 3 weeks to under 10 days."
-      },
-      {
-        heading: "Outcomes: Faster Replies & Less Admin",
-        body: "Across comparable brokerage rollouts, Growth OS delivers:\n\n• Under 2 Minutes Query Reply: Down from a 4-hour manual average.\n• 35% Increase in Booking Arrangements: More qualified prospects converted straight to agent calendars.\n• 8–10 Hours Admin Saved per Deal: Eliminating manual status updates and checklist chasing.\n• ~90% Fewer Missed Deadlines: Proactive milestone alerts keeping deals on track.\n• 5–7 Hours/Week Saved for Senior Staff: AI coach resolving ~60% of routine agent inquiries while agent onboarding drops below 10 days.\n\nNote: These outcome figures are estimates based on similar real estate business projects; actual results depend on business processes, query volume, setup, and staff use."
+        heading: "Outcomes – Faster Query Replies and Less Admin",
+        body: "Key outcomes and additional training/hiring benefits:\n\n• Under 2 Minutes: Average query reply times fell from 4 hours to under 2 minutes.\n• 35% Increase in Booking Arrangements: Faster replies and updates increased bookings by 35%.\n• 8–10 Hours Saved: Saved around 8–10 hours of admin time per property deal.\n• Around 90% Fewer Missed Deadlines: Automatic alerts cut missed deadlines by around 90%.\n• Additional Benefits – Agent Training and Hiring: AI-based coach resolved around 60% of common queries (saving senior staff 5–7 hours/week), and agent onboarding fell from 3 weeks to under 10 days.\n\nNote: These outcome figures are estimates based on similar real estate business projects. Actual results may vary."
       }
     ],
     faqs: [
       {
         q: "1. What is Bennett Realty Growth OS?",
-        a: "ScalePods built a custom automation system for Gregory Bennett that links client query capture and qualification, meeting bookings, property deal management, agent hiring, and AI-based agent support in one place."
+        a: "ScalePods built a custom automation system for Gregory Bennett. It links client query capture and checks, meeting bookings, property deal management and AI-based agent support."
       },
       {
         q: "2. How does the system manage queries outside office hours?",
-        a: "The system collects client inquiries from websites, Facebook, Instagram, and SMS, then sends automated chat and text replies around the clock so Bennett Realty responds quickly even when no agents are free."
+        a: "The system collects client queries from websites, Facebook, Instagram and SMS. It can then send chat and text replies on its own. This lets Bennett Realty speak with clients outside office hours, even when no agents are free."
       },
       {
         q: "3. Does Bennett Realty Growth OS replace real estate agents?",
-        a: "No. The system helps agents by cutting down manual admin work—saving roughly 8–10 hours per deal—while human agents continue managing client relationships, property deals, and negotiations."
+        a: "No. The system helps agents by cutting down their admin work. Agents still manage client links, property deals and key business choices."
       },
       {
         q: "4. How does automated property deal management reduce missed deadlines?",
-        a: "The system tracks critical milestones in every property deal—including inspections, appraisals, loan approvals, and document signing dates—sending proactive alerts to all parties and flagging issues that need action."
+        a: "The system tracks key tasks in a property deal. These include inspections, appraisals and document signing dates. It sends alerts to keep the right people up to date. It can also flag issues that need action."
       },
       {
         q: "5. What is the AI-based agent coach?",
-        a: "The AI-based coach gives agents 24/7 answers on real estate workflows, contracts, and compliance rules—resolving roughly 60% of routine inquiries without interrupting senior staff."
+        a: "It is an AI tool that helps agents find details about real estate work, contracts and rules. Agents can get answers to common questions without always asking senior staff."
       },
       {
         q: "6. How does the system improve agent hiring?",
-        a: "The system checks candidates, sends onboarding forms, and automates interview bookings—compressing agent hiring and onboarding timelines from roughly 3 weeks to under 10 days."
+        a: "The system can check candidates, send forms and book interviews. This helps speed up hiring and onboarding while cutting admin work."
       }
     ]
   },
