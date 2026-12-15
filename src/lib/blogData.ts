@@ -1445,54 +1445,58 @@ export const blogPosts: BlogPost[] = [
     image: "/brands/macro-og-image.png",
     sections: [
       {
-        heading: "Overview",
-        body: "MACRO Media's finance team coordinated accounting close procedures across Los Angeles and the Philippines using an individual HTML file. ScalePods rebuilt it as Macro Studio, unifying an operational Work Guide and a shared Monthly Close Tracker with cloud synchronization, Clerk login roles, and real-time updates under two seconds."
+        heading: "Introduction",
+        body: "As well as producing financial reports, people working within finance must be able to organize and coordinate, and communicate effectively so that everybody understands what needs to be done.\n\nMACRO Media used a single HTML file to co-ordinate their finance processes and procedures. Whilst this initially worked well, there was a key issue – it was created for individual use only. Team members located in Los Angeles and the Philippines were unable to see each other’s work immediately. People had to physically pass on updated versions of the file, which was time-consuming and affected team coordination.\n\nScalePods transformed MACRO’s previous finance file into a collaborative online application called Macro Studio. It was specifically designed for MACRO’s finance team.\n\nThe new system consolidated:\n• Finance coordination\n• Finance procedures and accounting procedures\n• Task owners and deadlines\n• Plus a collaborative cloud database, login, and real-time updates.\n\nThis is an example of **workflow automation**, where teams use a shared system to manage tasks and processes more easily."
+      },
+      {
+        heading: "About MACRO Media and Macro Studio",
+        body: "MACRO is a Los Angeles-based media and entertainment business. It produces film, television, and digital content and is particularly concerned with increasing the representation of people from more diverse backgrounds within the media sector.\n\nMacro Studio provides:\n• A common location for finance procedures and MACRO’s chart information\n• Task owners and deadlines\n• Secure login\n• Plus a collaborative cloud database and real-time updates.\n\nThe project shows how **business process automation tools** can help teams manage shared tasks, deadlines, and work updates."
       },
       {
         heading: "The Challenges",
-        body: "Before ScalePods, MACRO's finance file created three operational issues:\n\n• Built for Individual Use Only: Local browser storage meant teammates could not see live edits, forcing manual file sharing.\n• Security & Ownership Gaps: Financial records lacked company-email authentication, Edit/View roles, and clear owner accountability.\n• Multi-Location Coordination Delays: Teams in Los Angeles and the Philippines waited on manual file exchanges across time zones."
+        body: "Previously, MACRO utilized a basic HTML file to coordinate its finance processes. Three main issues were causing difficulties:\n\n• 1) The previous finance file was designed for individual use only: Information was stored locally via an HTML file, so teammates had to manually share updated files.\n• 2) Finance data requires increased security: There was no login facility or clear Edit/View role separation alongside owner and deadline tracking.\n• 3) Multi-location teams require real-time updates: Finance teams in Los Angeles and the Philippines across time zones needed real-time updates."
       },
       {
-        heading: "The Solution: Macro Studio — Shared Finance Application",
-        body: "ScalePods built [Macro Studio](/solutions/operations-workflow-automation) using [business operations automation](/solutions/operations-workflow-automation) principles:\n\n• Unified Work Guide & Monthly Close Tracker: Connects chart procedures, close tracking, owners, and deadlines in one app.\n• Shared Cloud Database: Syncs edits across all active users in under 2 seconds.\n• Clerk Authentication & RBAC: Restricts access to verified company emails with separate Edit and View roles.\n• Clear Process Ownership & Phased Automation: Tracks ~90 close tasks with explicit owners, deadlines, and maker-checker review."
+        heading: "The Solution – Converting the previous finance file into Macro Studio",
+        body: "ScalePods converted MACRO’s previous finance file into Macro Studio: a multi-user online application consolidating a Work Guide and a Monthly Close Tracker using [Operations Workflow Automation](/solutions/operations-workflow-automation):\n\n• 1) A cloud database was introduced so that team members could access common data in less than 2 seconds.\n• 2) A secure login facility was introduced using Clerk and role-based access control (RBAC) with Edit and View roles.\n• 3) Process owners were defined across approximately 90 MACRO finance processes with deadlines, completion records, and a maker-checker review procedure.\n• 4) Gradual automation was introduced so approvals and alerts could follow on a strong foundation."
       },
       {
-        heading: "The Outcomes",
-        body: "Within its first month, Macro Studio delivered clear operational improvements:\n\n• 6 Concurrent Users: Simultaneous collaboration between Los Angeles and Philippines finance staff.\n• Under 2 Seconds: Real-time task updates across all logged-in users.\n• 100% Owners Defined: ~90 finance close tasks assigned clear owners and deadlines.\n• ~30% Reduction in Coordination Time: Eliminating file handoffs and repetitive status-check emails.\n• Zero Data Loss: Dependable cloud database paired with verified corporate login."
+        heading: "The Outcomes – Enhanced Finance Function and Reduced Coordination Time",
+        body: "Within the first month of operation, MACRO saw benefits for team coordination, data accessibility, and process monitoring:\n\n• Six users: Six people could work on Macro Studio simultaneously.\n• Under 2 seconds: Other logged-in users could view process edits and completions in less than 2 seconds.\n• 100% of process owners defined: Around 90 MACRO finance processes had defined owners and deadlines.\n• Around 30% reduction in coordination time: Less need to share files and email for status updates.\n• No data loss: Zero data loss issues following transition to the cloud database.\n• Authorised access: Verified company email login with Edit and View roles."
       }
     ],
     faqs: [
       {
-        q: "1. What was the key issue with MACRO's old finance file?",
-        a: "Information was stored locally on each user's computer inside a single HTML file. When one team member updated a task, teammates could not see the changes automatically and had to manually share updated files—wasting time and risking outdated versions."
+        q: "1) What was the key issue with MACRO’s old finance file?",
+        a: "Information was stored locally on a user’s computer within an HTML file. Therefore, although a team member could edit a process, other team members were not automatically able to view it. People had to manually share updated files. As a result, this was time-consuming and could cause team members to access outdated information."
       },
       {
-        q: "2. What is Macro Studio?",
-        a: "Macro Studio is an online, multi-user web application built by ScalePods specifically for MACRO's finance and accounting team. It brings an operational work guide and a live monthly close tracker together so staff can define process owners, set deadlines, and monitor progress."
+        q: "2) What is Macro Studio?",
+        a: "Macro Studio is an online, multi-user application that has been specifically developed for MACRO’s finance and accounting teams. It incorporates a work guide and a monthly close tracker. Staff can therefore access MACRO procedures and define process owners, set deadlines, and monitor process progress."
       },
       {
-        q: "3. How does Macro Studio enable multi-location team coordination?",
-        a: "Macro Studio connects to a shared cloud database. Whenever an authorized team member updates task progress, other active users in Los Angeles or the Philippines see the update in under two seconds."
+        q: "3) How does Macro Studio enable multi-location team coordination?",
+        a: "Macro Studio employs a common cloud database. If an authorised team member makes process edits, other current users can then view these in under 2 seconds. This facilitates effective multi-location coordination as team members can all access the same information."
       },
       {
-        q: "4. How does Macro Studio ensure data security?",
-        a: "It uses Clerk authentication and Role-Based Access Control (RBAC). Only users with authorized company email addresses can sign in, with separate Edit and View roles governing who can modify vs. review records."
+        q: "4) How does Macro Studio ensure data security?",
+        a: "It utilizes Clerk to provide a secure login and RBAC. Only those with an authorised company email address can log in. Furthermore, the Edit and View roles determine who can edit and who can merely review data."
       },
       {
-        q: "5. How was process ownership enhanced following Macro Studio's implementation?",
-        a: "Around 90 monthly MACRO finance processes now have explicit owners, due dates, and completion timestamps. Managers can review progress in real time through a maker-checker workflow without chasing status updates."
+        q: "5) How was process ownership enhanced following Macro Studio’s implementation?",
+        a: "Around 90 MACRO finance processes were allocated defined owners and deadlines. Managers were also able to monitor process progress via Macro Studio. This therefore further facilitated process monitoring and lessened the need to repeatedly request employee updates."
       },
       {
-        q: "6. What was ScalePods' methodology for enhancing MACRO's finance function?",
-        a: "ScalePods took a staged approach: first building the Macro Studio application, shared cloud database, verified login roles, and sub-2-second real-time tracking, creating a dependable foundation for subsequent automated approval and alert workflows."
+        q: "6) What was ScalePods’ methodology for enhancing MACRO’s finance function?",
+        a: "Initially, ScalePods developed the Macro Studio application and cloud database. It then implemented secure authorisation and roles. Real-time process updates were also introduced. This thus provided a robust foundation for future automated functions including approvals and alerts."
       },
       {
-        q: "7. How did ScalePods assist MACRO?",
-        a: "ScalePods transformed MACRO's individual HTML finance file into Macro Studio—a secure multi-user web application that strengthened access control, clarified 100% task ownership, and cut coordination time by roughly 30%."
+        q: "7) How did ScalePods assist MACRO?",
+        a: "ScalePods converted MACRO’s individual HTML finance file into a multi-user online application – Macro Studio. The system therefore enhanced team coordination, ensured secure authorisation, and clarified process ownership. Coordination time was also reduced by around 30%."
       },
       {
-        q: "8. Can workflow automation support multi-location finance functions?",
-        a: "Yes. A shared web platform allows distributed teams across time zones to work from identical processes, owners, and deadlines with instant updates—removing manual file transfers."
+        q: "8) Can workflow automation support multi-location finance functions?",
+        a: "Yes. A common system enables staff in different locations to access common processes, owners, and deadlines. Moreover, real-time updates reduce the need for team members to manually share files and guarantee that everybody has access to the most current process information."
       }
     ]
   },
