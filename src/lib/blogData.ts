@@ -1681,50 +1681,50 @@ export const blogPosts: BlogPost[] = [
     image: "/images/case-studies/miguel/solution-lead-gen-conversion-system.webp",
     sections: [
       {
+        heading: "Key Results",
+        body: "During the pilot, the workflow delivered:\n\n• 47/50 clinics identified and processed: 47 of the 50 target clinics were fully identified and processed. Three clinic records were marked for manual review.\n• Around 34% LinkedIn connection rate: Around 34% of leads accepted the connection request, and nine clinics engaged with both the first message and the video sales letter.\n• 100% verified personalization: Messages used accurate information about each clinic and its staff, and each message was checked by a person before it was sent.\n• No accounts flagged or suspended: Each account had a daily limit of 15–20 actions sent at different times with no accounts flagged or suspended during the pilot.\n• Four automatic messages redirected: Automatic replies were recognized and moved away from the LinkedIn message stream.\n• AI Concierge qualified leads in under 60 seconds: Asked qualification questions, shared supporting information, and connected with Pipedrive CRM."
+      },
+      {
         heading: "Project Summary: Background and Aim",
-        body: "Miguel wanted a repeatable sales automation workflow to find aesthetic clinics across multiple geographic areas, enrich clinic records, draft personalized LinkedIn hooks reviewed by humans, run controlled Unipile outreach and follow-ups, and qualify interested leads into Pipedrive CRM and Calendly—discover more at [Sales Workflow Automation](/solutions/sales-workflow-automation)."
+        body: "Miguel wanted to win more business from clinics and medical wellness providers in different areas. ScalePods built an **AI sales automation** tool to find clinics in selected areas and clinic types, improve clinic data, find social media profiles and contact details, write personal messages reviewed by staff, send approved messages on LinkedIn, manage follow-ups, review replies, qualify leads, update Pipedrive CRM, and allow leads to book appointments through Calendly.\n\nThis type of **sales automation software** helps businesses manage sales tasks through one connected process."
       },
       {
         heading: "The Problem: Manual Clinic Lead Generation Was Hard to Scale",
-        body: "Prior to automating with ScalePods, clinic outreach faced four bottlenecks:\n\n• Difficulties Finding Clinics Across Regions: Repeating manual directory searches and contact discovery for each new city.\n• Generic Outreach: Standard copy ignored each clinic's treatments, staff, and brand positioning.\n• Hard-to-Manage Follow-Ups: Tracking Day 3 value touches, Day 5 VSL messages, and Day 7 follow-ups manually across LinkedIn.\n• Slow Qualification & CRM Entry: Manual handoffs delayed responses and left Pipedrive incomplete."
+        body: "Finding a clinic's name is only the first step. Sales teams also need to understand its services, staff, and business focus. Miguel faced four main problems:\n\n• 1. Difficulties in Finding Clinics in Different Areas: Repeating directory searches, list building, website/social reviews, and contact collection manually in each new territory.\n• 2. Messages Were Not Personal Enough: Generic templates missed details about each clinic's services, staff, or target market.\n• 3. Follow-Ups Were Hard to Manage: Tracking Day 3 useful info, Day 5 case study/VSL, and Day 7 final follow-ups manually led to delays.\n• 4. Leads Needed Faster Qualification: Manual decision-maker verification, meeting setup, and CRM entry slowed response times."
       },
       {
-        heading: "The Solution: 5-Engine AI Lead Generation & Sales Tool",
-        body: "ScalePods built five connected engines driven by a central targeting sheet:\n\n• Engine 01 (Clinic Discovery & Enrichment): Scrapes directories by region/vertical and enriches Instagram, Facebook, LinkedIn, emails, and phones.\n• Engine 02 (Personalized Outreach with Human Review): Extracts clinic website and social context to draft personalized hooks reviewed by staff before send.\n• Engine 03 (LinkedIn Engagement via Unipile): Enforces randomized pacing and 15–20 daily action limits per account.\n• Engine 04 (Automated Follow-Ups & Reply Classification): Runs Day 3, 5, and 7 cadences and diverts automatic out-of-office replies away from LinkedIn.\n• Engine 05 (AI Concierge & Pipedrive Sync): Qualifies BANT criteria in under 60 seconds, books via Calendly, and updates Pipedrive CRM."
-      },
-      {
-        heading: "Key Results",
-        body: "During the 50-clinic pilot, the pipeline delivered:\n\n• 47/50 Clinics Identified & Processed: 47 processed end-to-end automatically, 3 marked for manual review.\n• ~34% LinkedIn Connection Rate: With 9 clinics engaging with both the opening message and video sales letter.\n• 100% Verified Personalization: Every outreach hook grounded in verified clinic info and human review.\n• 0 Accounts Flagged or Suspended: Controlled 15–20 daily limits and randomized pacing.\n• 4 Auto-Responders Diverted & <60s AI Concierge BANT Qualification: Fast responses synced directly to Pipedrive CRM."
+        heading: "The Solution: AI-led Lead Generation and Sales Tool",
+        body: "ScalePods built one connected [sales workflow automation](/resources/blog/how-to-implement-sales-workflow-automation) system across five parts:\n\n• Engine 01: Clinic Lead Identification and Data Enhancement: Collects clinic directories via an automated scraper and enriches Instagram, Facebook, LinkedIn, emails, and telephone numbers.\n• Engine 02: Personalised Messages Reviewed by People: Reviews clinic websites and recent social posts to draft personal messages on a human review dashboard.\n• Engine 03: LinkedIn Engagement Through Unipile: Sends approved outreach via Unipile's LinkedIn API with 15–20 daily actions and randomized gaps.\n• Engine 04 Automated Follow-Ups and Reply Classification: Sends Day 3, Day 5, and Day 7 follow-ups and redirects automatic replies to email.\n• Engine 05: AI Concierge and Pipedrive CRM Lead Qualification: Replies in less than one minute, qualifies BANT criteria, books via Calendly, and updates Pipedrive CRM alongside [Sales Workflow Automation](/solutions/sales-workflow-automation)."
       }
     ],
     faqs: [
       {
         q: "1. What Is an AI-led Clinic Lead Generation Tool?",
-        a: "An AI-led clinic lead generation tool helps businesses find and contact potential clinic customers—collecting and reviewing clinic data, finding social media profiles and contact details, creating personal messages, managing follow-ups, and qualifying leads. In Miguel's project, the tool also connected LinkedIn, Pipedrive CRM, and Calendly."
+        a: "An AI-led clinic lead generation tool helps businesses find and contact potential clinic customers. It can collect and review clinic data, find social media profiles, and add contact details. It can also create personal messages, manage follow-ups, and qualify leads. In Miguel's project, the tool also connected LinkedIn, Pipedrive CRM, and Calendly."
       },
       {
         q: "2. How Were 47 Clinics Identified?",
-        a: "A central sheet was used to select the areas and clinic types. An automated scraper collected clinic data from open and commercial directories while licensed data tools added social media profiles and staff contact details. In total, 47 of the 50 target clinics were fully identified and processed, with 3 clinic records marked for manual review."
+        a: "A central sheet was used to select the areas and clinic types. An automated scraper collected clinic data from open and commercial directories. Licensed data tools then added social media profiles and staff contact details. In total, 47 of the 50 target clinics were fully identified and processed. Three clinic records were marked for manual review."
       },
       {
         q: "3. How Did AI Create Personal Messages for Clinics?",
-        a: "The AI reviewed clinic websites and recent social media posts looking for services, how each clinic presents its services, staff profiles and qualifications, and clinic achievements. It used those details to create a personal introductory message, and a staff member then reviewed, approved, or changed each message."
+        a: "The AI reviewed clinic websites and recent social media posts. It looked for details such as services, how the clinic presents its services, staff profiles and qualifications, and clinic achievements. The AI used these details to create a personal introductory message for each clinic. A staff member then reviewed, approved, or changed each message."
       },
       {
         q: "4. How Was LinkedIn Engagement Managed?",
-        a: "Approved messages were sent using Unipile's LinkedIn API with a daily limit of around 15–20 actions per account sent at randomized intervals. While these limits gave the team tighter control over outreach with zero accounts restricted during the pilot, they cannot guarantee that LinkedIn will never restrict an account."
+        a: "Approved messages were sent using Unipile's LinkedIn API. Each account had a daily limit of around 15-20 actions. Actions were also sent at different times. These limits gave the team more control over its outreach. However, they cannot guarantee that LinkedIn will never restrict an account."
       },
       {
         q: "5. How Did the AI Concierge Qualify Leads Using BANT?",
-        a: "When a clinic showed interest, the AI Concierge replied in under 60 seconds and used the BANT method to check Budget, Authority, Need, and Timeline conversationally—sending verified qualification details directly to Pipedrive CRM."
+        a: "The AI Concierge used the BANT method to check whether a clinic was a suitable lead. It reviewed four areas: Budget (Did the clinic have the money to use the service?), Authority (Was the person contacted involved in buying decisions?), Need (Did the clinic have a suitable business need?), and Timeline (When did the clinic plan to move forward?). The qualification details were then sent to Pipedrive CRM."
       },
       {
         q: "6. What Tools Were Used in the Lead Generation Tool?",
-        a: "The workflow connected Unipile (LinkedIn activity), Pipedrive CRM (lead and qualification storage), Calendly (appointment booking), a central targeting sheet (target areas, clinic types, and input details), and AI models to personalise messages, classify replies, and qualify buyers."
+        a: "The project used several tools: Unipile (managed LinkedIn activity), Pipedrive CRM (stored lead and qualification details), Calendly (allowed clinics to book appointments), a central sheet (set the areas and clinic types to target and stored input details), and AI models (helped personalise messages, classify replies, and qualify leads). Together, these tools connected lead generation, follow-ups, qualification, and CRM updates."
       },
       {
         q: "7. Can This Lead Generation Tool Be Used in More Areas?",
-        a: "Yes. Miguel could add new areas and clinic types through the central sheet so the same process could find clinics, enhance their data, create personal messages, and manage outreach. The same approach can also support lead generation across other B2B markets."
+        a: "Yes. The tool was built to target clinics in different areas. Miguel could add new areas and clinic types through the central sheet. The same process could then find clinics, improve their data, create personal messages, and manage outreach. The same approach can also support lead generation for other B2B markets. The exact process may change based on the target market and available data."
       }
     ]
   },
