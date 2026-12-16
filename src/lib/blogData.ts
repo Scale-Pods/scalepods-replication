@@ -1739,50 +1739,50 @@ export const blogPosts: BlogPost[] = [
     image: "/images/case-studies/wwr/ai-sales-engine-integrated-zoho.webp",
     sections: [
       {
-        heading: "Overview: Managing Multi-Channel Real Estate Inquiries in Doha",
-        body: "World Wide Real Estate (WWR Qatar), based in Doha since 2016, receives property inquiries across portals, social ads, website forms, phone calls, and WhatsApp. ScalePods engineered an Always-On AI Sales Engine connected directly with Zoho CRM to capture every lead in seconds, prioritize WWR's own Business Centre spaces, run 11-touch multi-channel follow-ups, and reactivate 3,200 historical leads—explore [ScalePods AI Automation for Real Estate](/solutions/real-estate-workflow-automation)."
+        heading: "About World Wide Real Estate (WWR Qatar)",
+        body: "World Wide Real Estate is a property services company based in Doha, Qatar. Established in 2016, it provides residential and commercial real estate services in the country, including property broking, property sales and leasing, property management, corporate maintenance, property valuation, and serviced Business Centres.\n\nScalePods built an **Always-On AI Sales Engine connected to Zoho CRM** to capture enquiries from different channels, respond in under 45 seconds, prioritize WWR's own Business Centre inventory before external broking options, run 11-touch follow-ups over 30 days, and reactivate 3,200 dormant leads alongside [ScalePods AI Automation for Real Estate](/solutions/real-estate-workflow-automation)."
       },
       {
         heading: "The Challenges: Five Problems Slowing Down WWR's Sales Team",
-        body: "Before automation, five bottlenecks held back WWR Qatar's sales capacity:\n\n• Manual Multi-Source Lead Entry: Portal, ad, and form inquiries had to be transcribed into Zoho CRM manually.\n• Portal Inquiries Lost in Personal Chats: Conversations shifted into external WhatsApp threads without central history.\n• Missed Follow-Ups & Dormant Leads: Agents averaged 5–10 manual calls daily while ~3,200–3,500 historical leads sat uncontacted.\n• Unanswered After-Hours Calls: Evening inquiries risked going to competing Doha agencies.\n• Unprioritized Internal Inventory: High-margin Business Centre leads sometimes bypassed internal inventory rules."
+        body: "Managing enquiries across multiple sources remained heavily manual, creating five operational challenges:\n\n• 1. Leads Came from Different Sources and Had to Be Entered Manually: Enquiries from Property Finder, Qatar Living, Meta Ads, Website forms, Email, Phone calls, and WhatsApp required manual entry into Zoho CRM.\n• 2. Some Enquiries Were Handled Through Personal WhatsApp Chats: Conversations moved to external WhatsApp chats outside the central sales process.\n• 3. Follow-Ups Were Missed, and Thousands of Old Leads Remained Untouched: Sales reps managed ~5–10 manual calls daily while ~3,200–3,500 dormant leads lacked structured re-engagement.\n• 4. Calls Outside Business Hours Went Unanswered: Evening or busy-period buyer enquiries risked going to competing Doha agencies.\n• 5. WWR's Own Business Centre Inventory Was Not Getting Priority: Commercial enquiries occasionally reached external brokers before internal Business Centre spaces were checked."
       },
       {
         heading: "The Solution: An Always-On AI Sales Engine Connected to Zoho CRM",
-        body: "ScalePods unified intake, AI conversation, and Zoho CRM synchronization across six pillars:\n\n• One Connected Intake System: Captures Property Finder, Qatar Living, Meta Ads, website forms, emails, calls, and WhatsApp into Zoho CRM within seconds.\n• Unified AI Sales Persona: Maintains shared conversation context across WhatsApp, voice calls, and email.\n• Business Centre Priority Routing: Checks WWR's own Business Centre inventory before external broking options.\n• 11-Touch Follow-Up Over 30 Days: Automatically follows up until buying intent triggers warm handover to a sales executive.\n• Dormant Database Reactivation: Segmented revival sequences across 3,200 older leads.\n• Live Zoho CRM Dashboard: Two-way sync tracking outreach, conversations, follow-up progress, and deal movement."
+        body: "ScalePods built a central AI Sales Engine across six pillars with Zoho CRM as the central system:\n\n• Pillar 1: Bring All Lead Sources into One System: Captures leads from Property Finder, Qatar Living, Meta Ads, Website forms, Direct emails, Phone calls, and WhatsApp into Zoho CRM within seconds.\n• Pillar 2: One AI Sales Persona Across WhatsApp, Voice, and Email: Follows approved scripts while preserving cross-channel conversation history.\n• Pillar 3: Give WWR's Business Centre Inventory First Priority: Checks WWR's own Business Centre spaces before external broking options.\n• Pillar 4: Follow Up Automatically Over 30 Days: Runs an **11-touch follow-up sequence over 30 days**, halting on buying interest for warm executive handover.\n• Pillar 5: Bring 3,200 Dormant Leads Back into the Sales Process: Segmented dormant database revival achieving 18% active conversations and 6% qualified site visits.\n• Pillar 6: Connect All Activities with Zoho CRM and a Live Dashboard: Bi-directional Zoho CRM sync and live executive reporting."
       },
       {
         heading: "Results at a Glance",
-        body: "The Always-On AI Sales Engine delivered measurable gains for WWR Qatar:\n\n• 140–160 Daily Outreach Contacts: Scaled from under 30 manual interactions per day.\n• Under 45 Seconds Response Time: Instant responses to new multi-channel buyer inquiries.\n• 3,200 Dormant Leads Processed: 18% re-engaged into active conversations and 6% progressed to qualified site visits.\n• 34% Increase in Monthly Qualified Site Visits: Converting faster engagement into scheduled property tours."
+        body: "Measurable impact across WWR Qatar's sales operations:\n\n• 140–160 daily outreach contacts: Increased from fewer than 30 manual interactions per day.\n• Under 45 seconds: Average response time for new inbound enquiries.\n• 3,200 dormant leads processed: Existing contacts brought back into the sales process.\n• 18% re-engagement rate: Dormant leads returned to active conversations.\n• 6% progressed to qualified site visits: Dormant contacts moved towards active property visits.\n• 34% increase in qualified site visits: Monthly qualified site visits increased."
       }
     ],
     faqs: [
       {
-        q: "1. What is an AI real estate sales engine?",
-        a: "An AI real estate sales engine helps property businesses manage buyer and tenant inquiries end to end—capturing leads from portals, social media, websites, and WhatsApp, qualifying requirements, managing multi-touch follow-ups, syncing records into Zoho CRM in seconds, and routing qualified buyers to sales executives."
+        q: "1. What Is an AI Real Estate Sales Engine?",
+        a: "An AI real estate sales engine is a system that helps property businesses manage enquiries and sales conversations. It can capture leads from property portals, social media, websites, and WhatsApp. It can also respond to prospects, qualify their requirements, send follow-ups, and pass interested buyers to sales executives. For WWR Qatar, the system also connected these activities with Zoho CRM."
       },
       {
-        q: "2. How does the system capture leads from Property Finder and Qatar Living?",
-        a: "The system collects inquiries across Property Finder, Qatar Living, Meta Ads, website forms, emails, phone calls, and WhatsApp—then organizes and logs each lead record inside Zoho CRM within seconds so no inquiry disappears into third-party chats."
+        q: "2. How Does the System Capture Leads from Property Finder and Qatar Living?",
+        a: "The system collects enquiries from Property Finder, Qatar Living, Meta Ads, website forms, email, phone calls, and WhatsApp. It then organizes the lead information and creates a record in Zoho CRM within seconds. This reduces manual data entry and helps the sales team respond to new enquiries more quickly."
       },
       {
-        q: "3. How does the AI sales persona handle different communication channels?",
-        a: "ScalePods configured one unified AI sales persona that communicates across WhatsApp, AI voice calls, and email using WWR's approved scripts and persistent conversation history across every touchpoint."
+        q: "3. How Does the AI Sales Persona Handle Different Communication Channels?",
+        a: "The AI sales persona communicates through WhatsApp, voice calls, and email. It follows WWR's approved scripts and communication style while maintaining the conversation history for each prospect. This helps the system retain context when a prospect interacts through more than one channel."
       },
       {
-        q: "4. How does the system prioritize WWR's Business Centre inventory?",
-        a: "Whenever a commercial inquiry enters the workflow, the routing rules evaluate WWR's internal Business Centre inventory first before considering external broking options—ensuring high-margin internal spaces receive first priority."
+        q: "4. How Does the System Prioritise WWR's Business Centre Inventory?",
+        a: "When a commercial enquiry comes in, the system checks WWR's internal Business Centre inventory first. If a suitable internal option is available, it is prioritised before external broking options are considered. This helps WWR give its own commercial spaces priority in the lead-routing process."
       },
       {
-        q: "5. How does the 11-touch follow-up process work?",
-        a: "Prospects receive structured follow-ups over 30 days across WhatsApp, email, and voice. The moment a buyer shows serious interest or replies with buying intent, the automated cadence halts immediately and transfers the complete thread to a sales executive."
+        q: "5. How Does the 11-Touch Follow-Up Process Work?",
+        a: "The system follows an 11-touch outreach plan over 30 days. It sends messages at planned intervals across the available communication channels and monitors prospect replies. If a prospect shows strong buying interest, the automated sequence stops. The lead is then handed over to a sales executive with the conversation history."
       },
       {
-        q: "6. What happened when WWR reactivated its dormant leads?",
-        a: "During the initial rollout, the engine processed 3,200 dormant database leads—returning 18% to active conversations and progressing 6% to qualified site visits without additional ad spend."
+        q: "6. What Happened When WWR Reactivated Its Dormant Leads?",
+        a: "During the initial rollout, the system processed 3,200 dormant leads. Around 18% returned to active conversations, while 6% progressed to active, qualified site visits. This helped WWR identify new opportunities in its existing database."
       },
       {
-        q: "7. Does the AI system replace WWR's sales executives?",
-        a: "No. Automation handles repetitive intake, sub-45-second responses, 30-day follow-ups, and CRM updates so sales executives spend their time with qualified buyers and closing transactions."
+        q: "7. Does the AI System Replace WWR's Sales Executives?",
+        a: "No. The system handles routine tasks such as lead capture, initial responses, follow-ups, and lead organization. When a prospect shows serious interest, the system passes the conversation to a sales executive with the relevant history. This allows the team to spend more time with qualified buyers and focus on important sales conversations."
       }
     ]
   },
