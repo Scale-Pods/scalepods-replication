@@ -2000,7 +2000,19 @@ export default function OperationsWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            Operations Pod automates the full audit process. It checks purchase records, sales invoices, and material quality certificates, and helps teams make decisions across transactions.
+            Operations Pod automates the full{" "}
+            <Link href="/resources/blog/business-process-automation-ai-replace-manual-workflows" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              business process automation
+            </Link>{" "}
+            audit lifecycle—checking purchase records, sales invoices, and material quality certificates across teams, as seen in{" "}
+            <Link href="/resources/case-studies/lootah-group-procurement-workflow-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              Lootah Group procurement workflows
+            </Link>{" "}
+            and{" "}
+            <Link href="/resources/case-studies/macro-media-finance-workflow-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              MACRO finance operations
+            </Link>
+            .
           </p>
         </div>
 
@@ -2557,7 +2569,11 @@ export default function OperationsWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-final-cta-desc">
-            Operations Pod automates document matching and verification. Your team can spend less time on administrative checks and more time on work that supports business growth.
+            Operations Pod automates document matching and verification through{" "}
+            <Link href="/resources/blog/5-ways-ai-assistants-transforming-operations" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              AI assistants for operations
+            </Link>
+            . Your team can spend less time on administrative checks and more time on work that supports business growth.
           </p>
 
           <motion.button 

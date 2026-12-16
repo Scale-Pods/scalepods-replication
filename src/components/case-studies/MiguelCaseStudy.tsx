@@ -129,7 +129,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
             This created a clear and repeatable process for finding sales leads across different areas. It also reduced the amount of manual work.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            The project shows how <strong>sales automation</strong> can bring research, outreach, and lead management together. It also shows how <strong>AI sales tools</strong> can help sales teams manage more leads.
+            The project shows how sales automation can bring research, outreach, and lead management together. It also shows how AI sales tools can help sales teams manage more leads.
           </p>
         </div>
 
@@ -235,7 +235,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
           </div>
 
           <p style={{ fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.7, margin: 0 }}>
-            These results show how <strong>sales lead automation</strong> can support the full process, from finding clinics to updating the CRM.
+            These results show how sales lead automation can support the full process, from finding clinics to updating the CRM.
           </p>
         </div>
 
@@ -269,7 +269,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 As Miguel targeted more areas, the amount of work increased.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                ScalePods built an <strong>AI sales automation</strong> tool to bring these tasks into one connected process.
+                ScalePods built an AI sales automation tool to bring these tasks into one connected process.
               </p>
               <p style={{ margin: "4px 0 0", fontWeight: 600, color: "var(--color-text-bright)" }}>
                 The tool:
@@ -296,7 +296,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 <li>Allowed leads to book appointments through Calendly.</li>
               </ul>
               <p style={{ margin: "4px 0 0", textAlign: "justify", textJustify: "inter-word" }}>
-                This type of <strong>sales automation software</strong> helps businesses manage sales tasks through one connected process.
+                This type of sales automation software helps businesses manage sales tasks through one connected process.
               </p>
             </div>
 
@@ -461,7 +461,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   He needed a repeatable way to find clinics without starting the research process from scratch each time.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  <strong>Sales prospecting automation</strong> can help teams find and organize potential customers across different markets. It can also support better <strong>sales lead management</strong> processes as the target market grows.
+                  Sales prospecting automation can help teams find and organize potential customers across different markets. It can also support better sales lead management processes as the target market grows.
                 </p>
               </div>
 
@@ -497,7 +497,10 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   Miguel wanted a more personal approach. Messages needed to use proper research about each clinic rather than start with a general statement.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  <strong>AI for sales prospecting</strong> can help teams research businesses and create more relevant messages. With <strong>AI-powered sales</strong> processes, teams can use business information to make their outreach more personal.
+                  <Link href="/resources/blog/how-to-automate-your-sdr-workflow-with-ai" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                    AI for sales prospecting
+                  </Link>{" "}
+                  can help teams research businesses and create more relevant messages. With AI-powered sales processes, teams can use business information to make their outreach more personal.
                 </p>
               </div>
 
@@ -538,7 +541,10 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   Sometimes, follow-ups were delayed or missed. This made it harder to keep in touch with potential customers.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  <strong>Sales process automation</strong> can help teams send follow-ups at the right time. These features are useful in <strong>sales automation tools</strong>, especially when teams manage many leads at once.
+                  <Link href="/resources/blog/sales-workflow-automation-complete-guide-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                    Sales process automation
+                  </Link>{" "}
+                  can help teams send follow-ups at the right time. These features are useful in sales automation tools, especially when teams manage many leads at once.
                 </p>
               </div>
 
@@ -574,7 +580,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   Without a connected process, leads could wait for a team member to become available. Miguel needed a tool that could respond quickly, qualify leads, and update the sales records.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  A connected <strong>sales automation CRM</strong> process can move lead details into the CRM. This reduces the need for staff to enter the same information by hand.
+                  A connected sales automation CRM process can move lead details into the CRM. This reduces the need for staff to enter the same information by hand.
                 </p>
               </div>
             </div>
@@ -628,7 +634,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 <Link href="/resources/blog/how-to-implement-sales-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                   <strong>sales workflow automation</strong>
                 </Link>
-                . It connects research, messaging, follow-ups, and lead qualification. This is how <strong>sales process automation software</strong> can help teams manage the full sales process.
+                . It connects research, messaging, follow-ups, and lead qualification. This is how sales process automation software can help teams manage the full sales process.
               </p>
             </div>
 
@@ -798,7 +804,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                       <li><strong style={{ color: "var(--color-text-bright)" }}>Consistent process:</strong> Connection requests and messages followed the same process.</li>
                     </ul>
                     <p style={{ fontSize: "15px", color: "var(--color-text-muted)", lineHeight: 1.7, margin: 0 }}>
-                      This type of <strong>outbound sales automation</strong> helps teams manage outreach across different accounts. It also shows how <strong>sales automation solutions</strong> can combine automated tasks with human review.
+                      This type of outbound sales automation helps teams manage outreach across different accounts. It also shows how sales automation solutions can combine automated tasks with human review.
                     </p>
                   </div>
                   <div className="lg:col-span-5">
@@ -942,7 +948,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                 . This can connect sales research, lead generation, qualification, and CRM tasks.
               </p>
               <p style={{ margin: 0 }}>
-                This wider approach to <strong>automation in sales</strong> can help businesses reduce repeated manual work. It also helps connect prospecting, lead management, and CRM updates.
+                This wider approach to automation in sales can help businesses reduce repeated manual work. It also helps connect prospecting, lead management, and CRM updates.
               </p>
             </div>
           </div>
@@ -997,7 +1003,11 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                   A business may want to reach clinics, professional services firms, or other B2B markets. In each case, the aim is to reduce manual work while keeping people involved in important decisions.
                 </p>
                 <p style={{ margin: 0 }}>
-                  Businesses looking at <strong>sales automation software</strong> can explore how connected workflows support lead generation, outreach, and CRM updates. The right <strong>sales automation tools</strong> should support the sales team and allow people to review important actions.
+                  Businesses looking at{" "}
+                  <Link href="/resources/blog/best-sales-automation-software-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                    sales automation software
+                  </Link>{" "}
+                  can explore how connected workflows support lead generation, outreach, and CRM updates. The right sales automation tools should support the sales team and allow people to review important actions.
                 </p>
                 <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
                   Book a Discovery Call to explore how an automated sales lead generation workflow might help your sales team.

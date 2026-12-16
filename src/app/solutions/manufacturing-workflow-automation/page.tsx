@@ -1128,7 +1128,13 @@ export default function ManufacturingWorkflowAutomationPage() {
                 <div className="sp-cap-num-box">02</div>
                 <div className="sp-cap-text">
                   <span className="sp-cap-title">Automated Pricing RFQs</span>
-                  <span className="sp-cap-desc">Automatically generate and dispatch RFQ requests to suppliers when stock hits limits.</span>
+                  <span className="sp-cap-desc">
+                    Automatically generate and dispatch{" "}
+                    <Link href="/resources/case-studies/lootah-group-procurement-workflow-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      RFQ and procurement workflows
+                    </Link>{" "}
+                    to suppliers when stock hits limits.
+                  </span>
                 </div>
               </div>
 
@@ -1165,7 +1171,11 @@ export default function ManufacturingWorkflowAutomationPage() {
             <div className="sp-section-eyebrow">Sales Outreach Pod</div>
             <h2 className="sp-section-heading">Accelerate Your Pipeline with <span style={{ color: "var(--sp-accent)" }}>AI Prospecting</span></h2>
             <p className="sp-section-subheading">
-              Our autonomous Sales Pod scrapes databases, scores accounts, runs outreach loops across multi-channel campaigns, 
+              Our autonomous{" "}
+              <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                Sales Pod
+              </Link>{" "}
+              scrapes databases, scores accounts, runs outreach loops across multi-channel campaigns, 
               and coordinates human handover on interest.
             </p>
 

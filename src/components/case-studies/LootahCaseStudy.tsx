@@ -47,7 +47,7 @@ const defaultFaqs = [
   },
   {
     q: "7. Is it possible to automate procurement workflows for construction and manufacturing businesses?",
-    a: "Yes. Typically, such businesses process high volumes of purchase orders, supplier pricing, and materials data. Automation can be used within manufacturing and purchase to help gather data. It can also assist in recognizing supplier pricing changes and improving reporting. Workflow automation fits your team's real buying steps and data needs. For more information, explore our [AI Automation for Manufacturing solution](/solutions/manufacturing-workflow-automation).",
+    a: "Yes. Typically, such businesses process high volumes of purchase orders, supplier pricing, and materials data. Automation can be used within manufacturing and purchase to help gather data. It can also assist in recognizing supplier pricing changes and improving reporting. Workflow automation fits your team's real buying steps and data needs. For more information, explore our AI Automation for Manufacturing solution.",
   },
   {
     q: "8. How can a business begin to automate procurement workflows?",
@@ -205,7 +205,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
             Staff were thus better enabled to manage procurement data. Senior management also had increased clarity around expenditure.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            This shows <strong>automation in procurement</strong>, where linked steps cut manual work and made data easier to reach.
+            This shows automation in procurement, where linked steps cut manual work and made data easier to reach.
           </p>
         </div>
 
@@ -375,7 +375,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               Client Profile
             </h4>
             <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-              Based in Dubai, UAE, the Lootah Group of Companies is a multi-sector organization across construction, procurement, real estate, and industrial trading—requiring structured handling of supplier pricing, materials, purchase orders, and <strong>automated procurement</strong> oversight.
+              Based in Dubai, UAE, the Lootah Group of Companies is a multi-sector organization across construction, procurement, real estate, and industrial trading—requiring structured handling of supplier pricing, materials, purchase orders, and automated procurement oversight.
             </p>
           </div>
 
@@ -485,7 +485,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 ScalePods devised a procurement automation solution that fulfilled these requirements.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                A centralized system supports <strong>automated procurement</strong> by putting together buying and supplier records.
+                A centralized system supports automated procurement by putting together buying and supplier records.
               </p>
             </div>
           </div>
@@ -544,7 +544,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     Up to 45 minutes could be spent processing a batch of purchase orders. Such time-consuming procedures hampered procurement processes and reduced the time available for staff to analyze procurement data.
                   </p>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Lootah sought an automated purchase order process. The system automatically collects and organizes data, removing the need to enter it manually. <strong>Automated data processing</strong> can help businesses manage large volumes while decreasing manual tasks.
+                    Lootah sought an automated purchase order process. The system automatically collects and organizes data, removing the need to enter it manually. Automated data processing can help businesses manage large volumes while decreasing manual tasks.
                   </p>
                 </div>
               </div>
@@ -562,7 +562,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     Yet it was not always easy to recognize pricing alterations within extensive spreadsheets. Without an automated comparison tool, staff risked not identifying supplier pricing changes and could spend considerable time attempting to do so.
                   </p>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Lootah needed an easy way to find big changes in supplier prices and alert the team. This kind of <strong>supply chain workflow automation</strong> helps the team track orders and spot shifts.
+                    Lootah needed an easy way to find big changes in supplier prices and alert the team. This kind of supply chain workflow automation helps the team track orders and spot shifts.
                   </p>
                 </div>
                 <div style={{ width: "100%", height: "200px", borderRadius: "16px", overflow: "hidden" }}>
@@ -699,7 +699,11 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <li>Staff access and data amendment.</li>
                   </ul>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    These clear rules make it easy to compare and check data. It also builds a strong base for buying and <strong>workflow automation</strong>. A central <strong>workflow automation platform</strong> can also help with <strong>operations automation</strong> by linking info and daily tasks across teams.
+                    These clear rules make it easy to compare and check data. It also builds a strong base for buying and workflow automation. A central{" "}
+                    <Link href="/resources/blog/the-future-of-workflows-why-ai-automation-sets-the-standard-in-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      workflow automation platform
+                    </Link>{" "}
+                    can also help with operations automation by linking info and daily tasks across teams.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -744,7 +748,11 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     </li>
                   </ul>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Overall, batches can be processed in under 2 minutes. This equates to an approximate 95% time saving on the former 30–45 minute procedure. Less manual effort is required, and staff can more readily access well-structured procurement data. This is one example of <strong>intelligent process automation</strong> and <strong>business process automation tools</strong> supporting day-to-day procurement activities.
+                    Overall, batches can be processed in under 2 minutes. This equates to an approximate 95% time saving on the former 30–45 minute procedure. Less manual effort is required, and staff can more readily access well-structured procurement data. This is one example of intelligent process automation and{" "}
+                    <Link href="/resources/blog/business-process-automation-ai-replace-manual-workflows" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      AI business process automation
+                    </Link>{" "}
+                    supporting day-to-day procurement activities.
                   </p>
                 </div>
               </div>
@@ -782,7 +790,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     </div>
                   </div>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Automated price checks help staff review key spending numbers faster and more accurately. These tools support <strong>supply chain automation</strong> by making supplier and item details easier to check.
+                    Automated price checks help staff review key spending numbers faster and more accurately. These tools support supply chain automation by making supplier and item details easier to check.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -821,7 +829,11 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <li>Purchase order line items.</li>
                   </ul>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Daily, monthly, and annual data are also shown. Staff see live buying data right away instead of waiting for manual reports. Fast visibility like this is a major win for supply chain and report automation and demonstrates how <strong>business AI solutions</strong> and <strong>AI and manufacturing</strong> data connectivity support management oversight.
+                    Daily, monthly, and annual data are also shown. Staff see live buying data right away instead of waiting for manual reports. Fast visibility like this is a major win for supply chain and report automation and demonstrates how{" "}
+                    <Link href="/resources/blog/5-ways-ai-assistants-transforming-operations" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      business AI solutions
+                    </Link>{" "}
+                    and AI and manufacturing data connectivity support management oversight.
                   </p>
                 </div>
               </div>
@@ -985,7 +997,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
             </div>
 
             <p style={{ fontSize: "15.5px", color: "var(--color-text-muted)", lineHeight: 1.65, marginBottom: "28px", textAlign: "justify", textJustify: "inter-word" }}>
-              By integrating data handling elements, disparate data can be cohesively structured. This connected approach is an example of <strong>automation in operations</strong>, where different processes work together to support business activities.
+              By integrating data handling elements, disparate data can be cohesively structured. This connected approach is an example of automation in operations, where different processes work together to support business activities.
             </p>
 
             {/* Workflow Diagram (Light & Dark) */}
@@ -1146,7 +1158,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 ScalePods designs workflows according to how businesses operate. In the Lootah Group of Companies’ case, this involved integration of purchase order input, supplier pricing analysis, procurement analysis, reporting, and auditing within a centralised platform. Value was added by resolving genuine business issues, rather than simply adding new software.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                For organizations looking to improve other business processes, <strong>automation tools for business</strong> can help connect routine tasks and information. ScalePods provides solutions for businesses looking to <strong>automate business operations</strong> and improve the way their teams work.
+                For organizations looking to improve other business processes, automation tools for business can help connect routine tasks and information. ScalePods provides solutions for businesses looking to automate business operations and improve the way their teams work.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                 Further information regarding how to automate document validation and operational auditing, alongside associated workflows, can be obtained via our{" "}
@@ -1240,11 +1252,11 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                   Handling buying data by hand slows down decisions and makes it hard to find key facts. Like them, a central buying system cuts manual work, tracks prices, and makes data easy to find.
                 </p>
                 <p style={{ margin: 0 }}>
-                  ScalePods collaborates with organizations to identify business issues and to design workflows accordingly. If your team spends too much time on purchase orders, price checks, or reports, it is time to upgrade your buying process. Explore how ScalePods can assist with this: visit our{" "}
-                  <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
-                    ScalePods Operations Workflow Automation page
-                  </Link>
-                  . Alternatively, contact our ScalePods team.
+                  ScalePods collaborates with organizations to identify business issues and to design workflows accordingly. If your team spends too much time on purchase orders, price checks, or reports, it is time to upgrade your buying process. Explore how{" "}
+                  <Link href="/" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
+                    ScalePods
+                  </Link>{" "}
+                  can help streamline your operations, or contact our ScalePods team.
                 </p>
               </div>
 

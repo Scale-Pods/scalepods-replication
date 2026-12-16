@@ -174,7 +174,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
             <Link href="/" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
               ScalePods
             </Link>{" "}
-            helped create <strong>Bennett Realty Growth OS</strong>. This system links client queries, property deals, and agent support in one platform. It uses <strong>real estate workflow automation</strong> to bring key tasks together.
+            helped create <strong>Bennett Realty Growth OS</strong>. This system links client queries, property deals, and agent support in one platform. It uses real estate workflow automation to bring key tasks together.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
             This helped Bennett Realty reply to clients faster and cut admin work. It also made daily business tasks easier to manage.
@@ -557,8 +557,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                     <li>Handling other daily admin tasks.</li>
                   </ul>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    This left agents with less time to focus on clients and grow the business.{" "}
-                    <strong style={{ color: "var(--color-text-bright)" }}>CRM for real estate teams can help reduce these tasks. Automated systems can also support real estate lead management and follow-up. This gives agents more time to build client links and move deals forward.</strong>
+                    This left agents with less time to focus on clients and grow the business. CRM for real estate teams can help reduce these tasks. Automated systems can also support real estate lead management and follow-up. This gives agents more time to build client links and move deals forward.
                   </p>
                 </div>
                 <div style={{ width: "100%", height: "180px", borderRadius: "16px", overflow: "hidden" }}>
@@ -602,8 +601,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                     As Bennett Realty grew, it needed to hire and support more agents. The company handled lead checks, candidate reviews, and interview bookings by hand. This made the hiring process take around 3 weeks.
                   </p>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Current agents also needed help with contracts, work rules, and legal matters. Many of these queries had to go to senior staff, leaving them with less time for agent training and business growth.{" "}
-                    <strong style={{ color: "var(--color-text-bright)" }}>AI for real estate agents can help answer common questions and support daily tasks. This can reduce the load on senior staff.</strong>
+                    Current agents also needed help with contracts, work rules, and legal matters. Many of these queries had to go to senior staff, leaving them with less time for agent training and business growth. AI for real estate agents can help answer common questions and support daily tasks. This can reduce the load on senior staff.
                   </p>
                 </div>
                 <div style={{ width: "100%", height: "180px", borderRadius: "16px", overflow: "hidden" }}>
@@ -665,8 +663,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                   <li>Agent support.</li>
                 </ul>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  Each task follows a set process. This helps teams share details and track daily work with more ease.{" "}
-                  <strong style={{ color: "var(--color-text-bright)" }}>The system also supports real estate CRM lead management. It links key tasks in one place, so teams do not have to switch between separate tools.</strong>
+                  Each task follows a set process. This helps teams share details and track daily work with more ease. The system also supports real estate CRM lead management. It links key tasks in one place, so teams do not have to switch between separate tools.
                 </p>
               </div>
 
@@ -682,7 +679,11 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                   The system collects client queries from many sources. These include websites, Facebook, Instagram, and SMS. It can then send chat and text replies on its own. This allows Bennett Realty to speak with clients outside office hours.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  The system can also ask questions to find out if a client wants to buy or sell a property. Clients who meet the set needs can then use an online calendar to book a meeting. These tools support <strong>real estate lead generation</strong>, lead checks, and <strong>real estate lead nurturing</strong> by keeping in touch with buyers and sellers, while <strong>AI for real estate leads</strong> helps teams reply faster and more often.
+                  The system can also ask questions to find out if a client wants to buy or sell a property. Clients who meet the set needs can then use an online calendar to book a meeting. These tools support{" "}
+                  <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                    real estate lead generation
+                  </Link>
+                  , lead checks, and real estate lead nurturing by keeping in touch with buyers and sellers, while AI for real estate leads helps teams reply faster and more often.
                 </p>
               </div>
 
@@ -705,8 +706,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                   <li>Closing tasks.</li>
                 </ul>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  The system sends alerts to keep everyone up to date and flags issues that need action so staff do not have to keep checking for updates by hand.{" "}
-                  <strong style={{ color: "var(--color-text-bright)" }}>Real estate workflow automation software can help teams track deal stages, key dates, and follow-up tasks.</strong>
+                  The system sends alerts to keep everyone up to date and flags issues that need action so staff do not have to keep checking for updates by hand. Real estate workflow automation software can help teams track deal stages, key dates, and follow-up tasks.
                 </p>
               </div>
 
@@ -726,8 +726,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                   ). Agents can use it to find details about real estate work, contracts, and rules without always having to ask senior staff.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  This gives senior team members more time for agent training and business growth.{" "}
-                  <strong style={{ color: "var(--color-text-bright)" }}>AI for real estate agents can help teams find answers to common questions. It also makes key work details easier to access.</strong>
+                  This gives senior team members more time for agent training and business growth. AI for real estate agents can help teams find answers to common questions. It also makes key work details easier to access.
                 </p>
               </div>
             </div>
@@ -1023,8 +1022,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 textJustify: "inter-word",
               }}
             >
-              Real estate firms need to manage more than client queries and bookings. They must also track property deals, train agents, and keep client updates clear. ScalePods builds automation tools to help manage these tasks.{" "}
-              <strong style={{ color: "var(--color-text-bright)" }}>Real estate automation can link lead management, client updates, property deals, and agent tasks. The right setup will depend on how each brokerage works and what it needs to improve.</strong>
+              Real estate firms need to manage more than client queries and bookings. They must also track property deals, train agents, and keep client updates clear. ScalePods builds automation tools to help manage these tasks. Real estate automation can link lead management, client updates, property deals, and agent tasks. The right setup will depend on how each brokerage works and what it needs to improve.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -1038,8 +1036,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                     Real Estate-Specific Automation
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Bennett Realty Growth OS was built around the daily needs of a real estate firm. It links client queries, client updates, property deal dates, and agent support, helping teams manage key tasks through one system.{" "}
-                    <strong style={{ color: "var(--color-text-bright)" }}>Instead of using separate real estate lead generation platforms and tools for each task, firms can bring key work together in one system.</strong>
+                    Bennett Realty Growth OS was built around the daily needs of a real estate firm. It links client queries, client updates, property deal dates, and agent support, helping teams manage key tasks through one system. Instead of using separate real estate lead generation platforms and tools for each task, firms can bring key work together in one system.
                   </p>
                 </div>
               </div>
@@ -1084,8 +1081,11 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                     Integrated Functionality
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Many firms use separate spreadsheets, CRMs, and tools to manage daily work, splitting key details across many places. ScalePods links these tasks in one system, giving Bennett Realty a clearer view of client queries, property deals, and other business tasks.{" "}
-                    <strong style={{ color: "var(--color-text-bright)" }}>When choosing CRM tools for real estate, firms should look at how well each tool links leads, client updates and property deals so a connected system supports real estate CRM lead management and cuts manual work.</strong>
+                    Many firms use separate spreadsheets, CRMs, and tools to manage daily work, splitting key details across many places. ScalePods links these tasks in one system, giving Bennett Realty a clearer view of client queries, property deals, and other business tasks. When choosing{" "}
+                    <Link href="/resources/case-studies/ryan-schwartz-fub-crm-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      CRM tools for real estate
+                    </Link>
+                    , firms should look at how well each tool links leads, client updates and property deals so a connected system supports real estate CRM lead management and cuts manual work.
                   </p>
                 </div>
               </div>
@@ -1164,8 +1164,11 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
               }}
             >
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                As a real estate firm grows, it gets more clients and handles more property deals. But growth does not have to mean more admin work. The right tools can help manage client queries, property deals and agent support with less manual effort.{" "}
-                <strong style={{ color: "var(--color-text-bright)" }}>From real estate lead generation and real estate lead follow-up to property deal management, automation can help firms manage key tasks. Real estate agent automation can also cut repeat admin work, giving agents more time to focus on clients and business growth.</strong>
+                As a real estate firm grows, it gets more clients and handles more property deals. But growth does not have to mean more admin work. The right tools can help manage client queries, property deals and agent support with less manual effort. From real estate lead generation and{" "}
+                <Link href="/resources/case-studies/lotus-manor-real-estate-sales-automation-dubai" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  real estate lead follow-up
+                </Link>{" "}
+                to property deal management, automation can help firms manage key tasks. Real estate agent automation can also cut repeat admin work, giving agents more time to focus on clients and business growth.
               </p>
               <p style={{ margin: 0 }}>
                 ScalePods builds custom automation tools around the way each business works. If your real estate firm needs help with client queries, property deal management or agent support, we can help. Book a Discovery Call to find out how ScalePods can support your real estate business.

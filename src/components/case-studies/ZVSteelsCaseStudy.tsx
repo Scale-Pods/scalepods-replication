@@ -585,10 +585,7 @@ export default function ZVSteelsCaseStudy({ faqs }: ZVSteelsProps) {
                   <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                     ERP automation
                   </Link>{" "}
-                  &amp; SAP Build Process Automation for{" "}
-                  <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
-                    logistics audits
-                  </Link>
+                  &amp; SAP Build Process Automation for logistics audits
                 </h3>
 
                 <p style={{

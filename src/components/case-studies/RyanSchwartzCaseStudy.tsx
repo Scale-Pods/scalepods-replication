@@ -136,7 +136,11 @@ export default function RyanSchwartzCaseStudy({ faqs }: RyanSchwartzProps) {
             textJustify: "inter-word"
           }}
         >
-          In a luxury real estate company, time is precious. If you do not respond to a buyer or seller promptly, you lose them. To keep inquiries coming in Naples and Aspen, the team maintained conversations from various sources and managed their follow-ups. Using <strong>FUB CRM automation</strong> allowed the team to streamline the process of responding to leads, communicating with them, booking appointments, and keeping Follow Up Boss updated, without relying on manual work at every step.
+          In a luxury real estate company, time is precious. If you do not respond to a buyer or seller promptly, you lose them. To keep inquiries coming in Naples and Aspen, the team maintained conversations from various sources and managed their follow-ups. Using{" "}
+          <Link href="/resources/blog/sales-workflow-automation-complete-guide-2026" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>
+            FUB CRM automation
+          </Link>{" "}
+          allowed the team to streamline the process of responding to leads, communicating with them, booking appointments, and keeping Follow Up Boss updated, without relying on manual work at every step.
         </p>
 
         {/* ── Animated Key Metrics Grid ── */}
@@ -302,7 +306,11 @@ export default function RyanSchwartzCaseStudy({ faqs }: RyanSchwartzProps) {
                   textJustify: "inter-word"
                 }}
               >
-                Ryan Schwartz leads a premier luxury real estate advisory serving high-net-worth buyers and sellers across Naples, Florida and Aspen, Colorado. Managing multi-million dollar property transactions requires immediate, personalized attention across every channel. Partnering with ScalePods, Ryan deployed an end-to-end <Link href="/solutions/real-estate-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>Real Estate AI ecosystem</Link> integrated directly into Follow Up Boss (FUB), automating lead intake, speed-to-lead qualification, appointment booking, and CRM logging.
+                Ryan Schwartz leads a premier luxury real estate advisory serving high-net-worth buyers and sellers across Naples, Florida and Aspen, Colorado. Managing multi-million dollar property transactions requires immediate, personalized attention across every channel. Partnering with{" "}
+                <Link href="/" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>
+                  ScalePods
+                </Link>
+                , Ryan deployed an end-to-end Real Estate AI ecosystem integrated directly into Follow Up Boss (FUB), automating lead intake, speed-to-lead qualification, appointment booking, and CRM logging.
               </p>
             </div>
 
@@ -1029,7 +1037,7 @@ export default function RyanSchwartzCaseStudy({ faqs }: RyanSchwartzProps) {
                 textJustify: "inter-word"
               }}
             >
-              If your team is juggling inquiries across multiple ad channels, manual CRM updates and inconsistent follow-ups can make it harder to spot the right opportunities. ScalePods builds custom <Link href="/solutions/real-estate-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>real estate workflow automations</Link> and <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>sales CRM engines</Link> that connect your tools and workflows, helping your team respond faster and manage leads with greater consistency.
+              If your team is juggling inquiries across multiple ad channels, manual CRM updates and inconsistent follow-ups can make it harder to spot the right opportunities. ScalePods builds custom real estate workflow automations and <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>sales CRM engines</Link> that connect your tools and workflows, helping your team respond faster and manage leads with greater consistency.
             </p>
             <div style={{ marginTop: "12px", display: "flex", gap: "16px", flexWrap: "wrap", justifyContent: "center" }}>
               <Link

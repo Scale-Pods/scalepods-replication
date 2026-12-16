@@ -1503,7 +1503,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
           </div>
 
           <p style={{ fontSize: "15.5px", color: "var(--color-text-muted)", lineHeight: 1.65, margin: 0 }}>
-            For businesses with similar requirements, <strong>ScalePods&apos; AI Automation for Real Estate</strong> brings together lead capture, multi-channel outreach, lead qualification, and property viewing workflows.
+            For businesses with similar requirements, ScalePods&apos; AI Automation for Real Estate brings together lead capture, multi-channel outreach, lead qualification, and property viewing workflows.
           </p>
         </div>
 

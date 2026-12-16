@@ -2442,16 +2442,32 @@ export default function BlogBodyClient({
             }
           }
         ` }} />
-        <a href="/solutions/hr-workflow-automation" className="creative-cta-card">
+        <div
+          role="button"
+          tabIndex={0}
+          onClick={(e) => {
+            e.preventDefault();
+            setIsSalesPodRequest(false);
+            setIsAuditModalOpen(true);
+          }}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              setIsSalesPodRequest(false);
+              setIsAuditModalOpen(true);
+            }
+          }}
+          className="creative-cta-card"
+        >
           <div className="creative-cta-content">
-            <div className="creative-cta-tag">HR WORKFLOW SOLUTION →</div>
-            <h4 className="creative-cta-title">Explore AI powered HR solutions</h4>
+            <div className="creative-cta-tag">HR WORKFLOW AUDIT →</div>
+            <h4 className="creative-cta-title">Audit Your HR Operations for 2026</h4>
             <p className="creative-cta-desc">Explore how ScalePods integrates candidate screening, employee onboarding, leave management, and payroll into a seamless system.</p>
           </div>
           <div className="creative-cta-action">
             <ArrowUpRight size={20} />
           </div>
-        </a>
+        </div>
       </div>
     );
   };
@@ -2651,16 +2667,32 @@ export default function BlogBodyClient({
             }
           }
         ` }} />
-        <a href="/solutions/marketing-workflow-automation" className="creative-cta-card">
+        <div
+          role="button"
+          tabIndex={0}
+          onClick={(e) => {
+            e.preventDefault();
+            setIsSalesPodRequest(false);
+            setIsAuditModalOpen(true);
+          }}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              setIsSalesPodRequest(false);
+              setIsAuditModalOpen(true);
+            }
+          }}
+          className="creative-cta-card"
+        >
           <div className="creative-cta-content">
-            <div className="creative-cta-tag">MARKETING WORKFLOW SOLUTION →</div>
-            <h4 className="creative-cta-title">Explore AI powered Marketing solutions</h4>
+            <div className="creative-cta-tag">MARKETING WORKFLOW AUDIT →</div>
+            <h4 className="creative-cta-title">Audit Your Marketing Operations for 2026</h4>
             <p className="creative-cta-desc">Learn how ScalePods automates lead capture, qualification, email campaigns, and behavior-triggered customer journeys.</p>
           </div>
           <div className="creative-cta-action">
             <ArrowUpRight size={20} />
           </div>
-        </a>
+        </div>
       </div>
     );
   };

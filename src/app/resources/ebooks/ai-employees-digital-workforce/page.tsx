@@ -283,10 +283,18 @@ export default function AIEmployeesEbookPage() {
                       As a business grows, so does the operational workload. Sales teams research prospects and update CRMs. Marketing teams plan campaigns, create content, and report results. HR teams review applications and coordinate interviews. Operations teams process documents, manage approvals, and keep systems aligned.
                     </p>
                     <p style={{ margin: 0 }}>
-                      <strong>Business workflow automation</strong> connects these activities into consistent, repeatable processes. With <strong>AI workflow automation</strong>, businesses can go beyond simple triggers and rule-based tasks: AI agents can help interpret information, draft content, classify requests, prioritize work, and pass tasks between connected systems. Human review remains important for sensitive decisions, exceptions, and approvals.
+                      Business workflow automation connects these activities into consistent, repeatable processes. With{" "}
+                      <Link href="/resources/blog/ai-employees-digital-workforce-guide" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                        AI workflow automation
+                      </Link>
+                      , businesses can go beyond simple triggers and rule-based tasks: AI agents can help interpret information, draft content, classify requests, prioritize work, and pass tasks between connected systems. Human review remains important for sensitive decisions, exceptions, and approvals.
                     </p>
                     <p style={{ margin: 0 }}>
-                      This free eBook introduces four AI employees—<strong>Alex for sales</strong>, <strong>Maya for marketing</strong>, <strong>Harper for HR</strong>, and <strong>Orion for operations</strong>—and shows how an AI-powered digital workforce can support everyday business processes.
+                      This free eBook introduces four AI employees—Alex for sales, Maya for marketing, Harper for HR, and{" "}
+                      <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                        Orion for operations
+                      </Link>
+                      —and shows how an AI-powered digital workforce can support everyday business processes.
                     </p>
                   </div>
                 </div>
@@ -398,7 +406,15 @@ export default function AIEmployeesEbookPage() {
                       The real opportunity is not adding another disconnected tool. It is connecting the systems and steps that keep the business moving. A lead qualified by a sales workflow may inform a marketing campaign; a new hire recorded by HR may feed workforce and operations reporting. When data and tasks move reliably between systems, teams gain better visibility and spend less time chasing updates.
                     </p>
                     <p style={{ margin: 0 }}>
-                      A <strong>workflow automation platform</strong> can help coordinate triggers, AI agents, integrations, approvals, and actions across the tools a business already uses. ScalePods designs and implements <strong>AI automation services</strong> around real operational needs—from workflow discovery and design to integration, deployment, and ongoing optimization.
+                      A{" "}
+                      <Link href="/resources/blog/the-future-of-workflows-why-ai-automation-sets-the-standard-in-2026" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                        workflow automation platform
+                      </Link>{" "}
+                      can help coordinate triggers, AI agents, integrations, approvals, and actions across the tools a business already uses.{" "}
+                      <Link href="/" style={{ color: "var(--color-blue-mid, #3B82F6)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                        ScalePods
+                      </Link>{" "}
+                      designs and implements AI automation services around real operational needs—from workflow discovery and design to integration, deployment, and ongoing optimization.
                     </p>
                   </div>
 

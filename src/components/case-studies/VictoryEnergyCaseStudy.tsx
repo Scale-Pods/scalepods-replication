@@ -157,7 +157,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             Recruitment staff spend considerable time reviewing CVs and managing interviews. The sales team takes an average of 6 hours to respond to new leads. Marketing struggled to both develop and approve material, a process that sometimes took 5 days. Finally, across the 17 businesses, the finance department was responsible for bookkeeping and spent 9 days closing the books at month-end.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            For organizations facing similar challenges, <strong>business process automation tools</strong> can help connect departments, reduce manual administration, and improve visibility across business operations.
+            For organizations facing similar challenges, business process automation tools can help connect departments, reduce manual administration, and improve visibility across business operations.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
             Beyond individual automation, Victory Energy requires an integrated solution for its business processes.
@@ -181,7 +181,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             <li><strong style={{ color: "var(--color-text-bright)" }}>Financial OS:</strong> for bookkeeping, including bank reconciliation, invoice processing, and chasing payments, in all 17 businesses.</li>
           </ul>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            These systems demonstrate how <strong>AI business process automation</strong> can support multiple departments through connected workflows rather than isolated automation tools.
+            These systems demonstrate how AI business process automation can support multiple departments through connected workflows rather than isolated automation tools.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
             With basic processes automated, staff can use their judgment when making decisions.
@@ -669,7 +669,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 As Victory Energy grew, managing information processes and approvals became more complex. Siloed workflows slowed coordination, delayed decisions, and made performance tracking difficult.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                A structured <strong>workflow automation</strong> approach can help businesses coordinate information and approvals across different departments.
+                A structured workflow automation approach can help businesses coordinate information and approvals across different departments.
               </p>
               <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
                 Each area faced different challenges.
@@ -713,7 +713,11 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     These factors slowed the recruitment process and restricted time available for recruiters to analyze and engage with candidates.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Businesses looking to improve these processes can explore <strong>recruitment workflow automation</strong>, <strong>HR recruitment automation</strong>, and <strong>talent acquisition automation</strong> to streamline candidate screening, interview scheduling, and onboarding.
+                    Businesses looking to improve these processes can explore recruitment workflow automation,{" "}
+                    <Link href="/resources/blog/hr-automation-complete-guide-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      HR recruitment automation
+                    </Link>
+                    , and talent acquisition automation to streamline candidate screening, interview scheduling, and onboarding.
                   </p>
                 </div>
               </div>
@@ -757,7 +761,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Victory Energy wanted to improve its query response procedures. It also wished to analyze lead interest levels and successfully transfer well-matched leads onto sales appointments.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    A connected <strong>sales workflow automation</strong> process can help businesses improve lead response, qualification, and follow-up. It can also support <strong>sales lead management software</strong> requirements by keeping lead information and engagement activity organized.
+                    A connected sales workflow automation process can help businesses improve lead response, qualification, and follow-up. It can also support sales lead management software requirements by keeping lead information and engagement activity organized.
                   </p>
                 </div>
               </div>
@@ -799,7 +803,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Therefore, Victory Energy wanted to streamline its marketing material development and improve its campaign analysis provision.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    <strong>Marketing process automation</strong> and <strong>marketing automation software</strong> can help coordinate content creation, approvals, publishing and campaign monitoring.
+                    Marketing process automation and marketing automation software can help coordinate content creation, approvals, publishing and campaign monitoring.
                   </p>
                 </div>
               </div>
@@ -891,7 +895,11 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 Information, processes, and approvals were integrated. Whilst automated procedures were implemented, staff maintained control over judgements.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                This approach illustrates how <strong>intelligent process automation</strong> and <strong>operations automation</strong> can connect department-specific processes within a wider business structure.
+                This approach illustrates how intelligent process automation and{" "}
+                <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  operations automation
+                </Link>{" "}
+                can connect department-specific processes within a wider business structure.
               </p>
             </div>
 
@@ -952,7 +960,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Following an offer being accepted, Gusto is used to automatically instigate new employee setup and ensure payroll compliance. The onboarding process can then be completed in under an hour.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    These capabilities support <strong>automated resume screening</strong> and <strong>automated job interview</strong> workflows, helping recruitment teams manage high volumes of candidates more efficiently.
+                    These capabilities support automated resume screening and automated job interview workflows, helping recruitment teams manage high volumes of candidates more efficiently.
                   </p>
                   <p style={{ fontSize: "14px", fontWeight: 700, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
                     Benefits of Talent OS
@@ -1028,7 +1036,11 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     As a result, Victory Energy was able to boost the number of appointments booked by 38%. Furthermore, leadership was provided with 3.2 times greater visibility of pipeline value.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    These functions reflect how <strong>sales automation software</strong> and <strong>sales pipeline automation</strong> can help businesses manage prospect engagement and improve sales visibility.
+                    These functions reflect how{" "}
+                    <Link href="/resources/blog/best-sales-automation-software-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      sales automation software
+                    </Link>{" "}
+                    and sales pipeline automation can help businesses manage prospect engagement and improve sales visibility.
                   </p>
                   <p style={{ fontSize: "14px", fontWeight: 700, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
                     Benefits of Growth OS (sales)
@@ -1117,7 +1129,11 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Content planning times were cut to under 6 hours. In addition, there was a 58% improvement in approval times.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    The system demonstrates how <strong>marketing automation platform</strong> capabilities can support <strong>marketing content automation</strong>, campaign coordination, and publishing workflows.
+                    The system demonstrates how{" "}
+                    <Link href="/resources/blog/marketing-automation-complete-guide-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      marketing automation platform
+                    </Link>{" "}
+                    capabilities can support marketing content automation, campaign coordination, and publishing workflows.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
                     Find out more about ScalePods&apos;{" "}
@@ -1225,7 +1241,11 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 Information flows through the stages of capture, organization, analysis, action, and evaluation.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                This is an example of <strong>business process automation</strong> in which information moves through connected stages, with defined actions and human oversight.
+                This is an example of{" "}
+                <Link href="/resources/blog/business-process-automation-ai-replace-manual-workflows" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  business process automation
+                </Link>{" "}
+                in which information moves through connected stages, with defined actions and human oversight.
               </p>
             </div>
 
@@ -1476,7 +1496,11 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Leaders can also analyze recruitment, sales, marketing, and multi-business financial information. This facilitates the identification of bottlenecks and provides greater awareness of business performance. Importantly, no extra administrative labour is required to achieve this.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    For industrial businesses looking to <strong>automate business operations</strong>, integrated <strong>operations automation tools</strong> can help bring departmental information together and support more consistent reporting.
+                    For industrial businesses looking to automate business operations, integrated{" "}
+                    <Link href="/resources/blog/operations-automation-guide-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                      operations automation tools
+                    </Link>{" "}
+                    can help bring departmental information together and support more consistent reporting.
                   </p>
                 </div>
               </div>
@@ -1685,7 +1709,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 Whether you wish to enhance recruitment candidate screening, optimize sales lead follow-up, improve marketing workflows, or effectively process financial information, the aim is always to facilitate more straightforward business process management.
               </p>
               <p style={{ margin: 0 }}>
-                By combining <strong>AI automation tools</strong> with connected workflows, businesses can explore <strong>enterprise workflow automation</strong> across different functions while maintaining appropriate human oversight.{" "}
+                By combining AI automation tools with connected workflows, businesses can explore enterprise workflow automation across different functions while maintaining appropriate human oversight.{" "}
                 <Link
                   href="/"
                   style={{

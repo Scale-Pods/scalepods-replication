@@ -421,9 +421,13 @@ const capabilitiesData = [
     title: "Lead Capture & Demand Nurturing",
     desc: (
       <>
-        Turn website visitors and inquiries into qualified leads. Our <strong>lead generation automation</strong> captures interest from forms, chats, and event channels, and helps teams manage follow-ups.
+        Turn website visitors and inquiries into qualified leads. Our{" "}
+        <Link href="/resources/case-studies/miguel-clinic-lead-generation-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+          lead generation automation
+        </Link>{" "}
+        captures interest from forms, chats, and event channels, and helps teams manage follow-ups.
         <span style={{ display: "block", marginTop: "10px" }}>
-          With <strong>marketing funnel automation</strong>, businesses can guide prospects through each stage of the buyer journey while supporting <strong>marketing automation for lead generation</strong>, <strong>lead-generation marketing automation</strong>, and <strong>lead capture automation</strong> across channels.
+          With marketing funnel automation, businesses can guide prospects through each stage of the buyer journey while supporting marketing automation for lead generation, lead-generation marketing automation, and lead capture automation across channels.
         </span>
       </>
     ),
@@ -453,13 +457,13 @@ const capabilitiesData = [
     title: "AI-Driven Campaign Orchestration",
     desc: (
       <>
-        Manage campaigns with less manual work. Our <strong>AI-driven marketing automation</strong> helps teams create personalized messages and manage audience groups using <strong>AI and marketing automation</strong> for campaign planning and delivery.
+        Manage campaigns with less manual work. Our AI-driven marketing automation helps teams create personalized messages and manage audience groups using AI and marketing automation for campaign planning and delivery.
         <span style={{ display: "block", marginTop: "10px" }}>
           With{" "}
           <Link href="/resources/blog/advertising-automation-ai-campaigns-budget-performance" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
-            <strong>AI marketing automation</strong>
+            AI marketing automation
           </Link>{" "}
-          tools, teams can organize audience segments, personalize campaign messages, choose suitable delivery times, and manage <strong>automated marketing campaigns</strong> with <strong>marketing campaign automation tools</strong>.
+          tools, teams can organize audience segments, personalize campaign messages, choose suitable delivery times, and manage automated marketing campaigns with marketing campaign automation tools.
         </span>
       </>
     ),
@@ -489,12 +493,12 @@ const capabilitiesData = [
     title: "Social & Content Engagement Automation",
     desc: (
       <>
-        Maintain a consistent brand presence across digital channels. Our <strong>social media marketing automation</strong> helps teams plan, schedule, and track social content across several channels using <strong>social media automation platforms</strong>. Check how we created social media automation for{" "}
+        Maintain a consistent brand presence across digital channels. Our social media marketing automation helps teams plan, schedule, and track social content across several channels using social media automation platforms. Check how we created social media automation for{" "}
         <Link href="/resources/case-studies/victory-energy-business-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
           Victory Energy
         </Link>.
         <span style={{ display: "block", marginTop: "10px" }}>
-          Our <strong>social media marketing automation tools</strong> support <strong>automation in social media</strong> and <strong>automated social media posting</strong>, helping teams <strong>automate social media posts</strong> and <strong>automate your social media posts</strong> through planned publishing workflows.
+          Our social media marketing automation tools support automation in social media and automated social media posting, helping teams automate social media posts and automate your social media posts through planned publishing workflows.
         </span>
       </>
     ),
@@ -524,9 +528,9 @@ const capabilitiesData = [
     title: "Lifecycle Messaging & Email Workflows",
     desc: (
       <>
-        Build better relationships with customers through timely messages. Our <strong>email marketing automation</strong> helps teams manage communication across the customer journey using an <strong>email automation workflow</strong> that triggers welcome messages, follow-ups, and renewal reminders based on user activity.
+        Build better relationships with customers through timely messages. Our email marketing automation helps teams manage communication across the customer journey using an email automation workflow that triggers welcome messages, follow-ups, and renewal reminders based on user activity.
         <span style={{ display: "block", marginTop: "10px" }}>
-          Supported by our <strong>email marketing automation software</strong>, teams can also use AI <strong>email automation</strong> for <strong>email marketing and automation</strong> and <strong>email marketing and marketing automation</strong>.
+          Supported by our email marketing automation software, teams can also use AI email automation for email marketing and automation and email marketing and marketing automation.
         </span>
       </>
     ),
@@ -556,9 +560,13 @@ const capabilitiesData = [
     title: "Revenue Operations & System Alignment",
     desc: (
       <>
-        Connect your marketing activities with your sales systems. Our <strong>CRM automation</strong> and <strong>marketing automation CRM</strong> keep prospect profiles and engagement history connected while reducing manual data updates.
+        Connect your marketing activities with your sales systems. Our CRM automation and marketing automation CRM keep prospect profiles and engagement history connected while reducing manual data updates.
         <span style={{ display: "block", marginTop: "10px" }}>
-          This supports <strong>marketing automation and CRM</strong> (and <strong>marketing automation &amp; CRM</strong>) alongside <strong>marketing and sales automation</strong> in one connected process.
+          This supports marketing automation and CRM (and marketing automation &amp; CRM) alongside{" "}
+          <Link href="/solutions/sales-workflow-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+            marketing and sales automation
+          </Link>{" "}
+          in one connected process.
         </span>
       </>
     ),
@@ -588,9 +596,9 @@ const capabilitiesData = [
     title: "Growth Analytics & Campaign Intelligence",
     desc: (
       <>
-        Understand what is working across your marketing channels. Our enterprise <strong>marketing automation platform</strong> brings campaign data into one dashboard so leadership can review performance and make better decisions.
+        Understand what is working across your marketing channels. Our enterprise marketing automation platform brings campaign data into one dashboard so leadership can review performance and make better decisions.
         <span style={{ display: "block", marginTop: "10px" }}>
-          Our system supports <strong>performance marketing automation</strong> and helps teams improve their <strong>marketing automation strategy</strong>.
+          Our system supports performance marketing automation and helps teams improve their marketing automation strategy.
         </span>
       </>
     ),
@@ -1713,10 +1721,18 @@ export default function MarketingWorkflowAutomationPage() {
             {/* Subtext */}
             <div className="sp-hero-desc" style={{ textAlign: "center", marginBottom: isMobile ? "24px" : "32px", marginInline: "auto" }}>
               <p style={{ margin: 0 }}>
-                Fragmented campaigns slow down growth and make it harder to track results. ScalePods brings your marketing activities into one connected system. Our <strong>marketing workflow automation</strong> helps teams manage campaigns, capture leads, and improve customer engagement.
+                Fragmented campaigns slow down growth and make it harder to track results.{" "}
+                <Link href="/" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  ScalePods
+                </Link>{" "}
+                brings your marketing activities into one connected system. Our marketing workflow automation helps teams manage campaigns, capture leads, and improve customer engagement.
               </p>
               <p style={{ margin: "12px 0 0 0" }}>
-                With <strong>AI workflow automation</strong>, your team can capture and nurture leads, plan and manage campaigns, create and publish content, automate email and social media activities, connect marketing data with your CRM, and track campaign performance in one place. Our system helps marketing teams reduce manual work and focus on growth.
+                With{" "}
+                <Link href="/resources/blog/the-future-of-workflows-why-ai-automation-sets-the-standard-in-2026" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  AI workflow automation
+                </Link>
+                , your team can capture and nurture leads, plan and manage campaigns, create and publish content, automate email and social media activities, connect marketing data with your CRM, and track campaign performance in one place. Our system helps marketing teams reduce manual work and focus on growth.
               </p>
             </div>
 
@@ -2206,7 +2222,7 @@ export default function MarketingWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            Marketing teams manage many tasks every day, including campaign planning, content creation, publishing, and reporting. ScalePods brings these activities into one system—combining our <strong>marketing automation platform</strong> and <strong>marketing automation software</strong> with AI-powered workflows so your team can manage campaigns with less manual effort.
+            Marketing teams manage many tasks every day, including campaign planning, content creation, publishing, and reporting. ScalePods brings these activities into one system—combining our marketing automation platform and marketing automation software with AI-powered workflows so your team can manage campaigns with less manual effort.
           </p>
         </div>
 
@@ -2313,7 +2329,7 @@ export default function MarketingWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            Our <strong>marketing automation system</strong> connects lead capture, campaign management, email workflows, and CRM activities. These <strong>marketing automation solutions</strong> and connected{" "}
+            Our marketing automation system connects lead capture, campaign management, email workflows, and CRM activities. These marketing automation solutions and connected{" "}
             <Link href="/resources/blog/marketing-automation-complete-guide-2026" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
               marketing automation tools
             </Link>{" "}
@@ -2398,7 +2414,11 @@ export default function MarketingWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ marginLeft: "auto", marginRight: "auto" }}>
-            MarketingPod supports the full marketing lifecycle—helping teams manage data-backed strategy, content creation, design and approvals, publishing, and campaign reporting. This makes <strong>digital marketing automation</strong> easier across channels and supports <strong>digital marketing automation tools</strong> for planning and measurement.
+            MarketingPod supports the full marketing lifecycle—helping teams manage data-backed strategy, content creation, design and approvals, publishing, and campaign reporting. This makes{" "}
+            <Link href="/resources/blog/how-ai-is-reshaping-marketing-in-2026" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              digital marketing automation
+            </Link>{" "}
+            easier across channels and supports digital marketing automation tools for planning and measurement.
           </p>
         </div>
 
@@ -2480,7 +2500,7 @@ export default function MarketingWorkflowAutomationPage() {
             <div className="sp-why-use-item">
               <h4 className="sp-why-use-item-title">Brand-Compliant Content</h4>
               <p className="sp-why-use-item-desc">
-                Generate AI-powered visual creatives that follow your brand guidelines and maintain a consistent brand identity—supporting <strong>automated branding</strong> while keeping your guidelines in place.
+                Generate AI-powered visual creatives that follow your brand guidelines and maintain a consistent brand identity—supporting automated branding while keeping your guidelines in place.
               </p>
             </div>
             <div className="sp-why-use-item">
@@ -2548,7 +2568,7 @@ export default function MarketingWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-hero-desc" style={{ fontSize: "13px", lineHeight: "1.4", margin: "0 auto", color: "var(--color-text-muted)", maxWidth: "600px" }}>
-            Adding <strong>marketing process automation</strong> to your workflow can reduce manual tasks and improve campaign management.
+            Adding marketing process automation to your workflow can reduce manual tasks and improve campaign management.
           </p>
         </div>
 
@@ -2661,7 +2681,7 @@ export default function MarketingWorkflowAutomationPage() {
           </h2>
 
           <p className="sp-final-cta-desc">
-            Book a free workflow audit today and discover how scalable <strong>marketing automation software</strong> can improve your growth operations. ScalePods helps teams <strong>automate their marketing</strong> through connected workflows—from campaign planning to reporting, manage more work with less manual effort.
+            Book a free workflow audit today and discover how scalable marketing automation software can improve your growth operations. ScalePods helps teams automate their marketing through connected workflows—from campaign planning to reporting, manage more work with less manual effort.
           </p>
 
           <motion.button 
@@ -2770,7 +2790,7 @@ export default function MarketingWorkflowAutomationPage() {
                     <li>Track customer activity.</li>
                     <li>Measure campaign performance.</li>
                   </ul>
-                  <strong>Marketing automation is</strong> a way to make marketing work more organized and efficient—replacing repeated manual tasks with connected workflows so teams can manage more activity without increasing manual workload.
+                  Marketing automation is a way to make marketing work more organized and efficient—replacing repeated manual tasks with connected workflows so teams can manage more activity without increasing manual workload.
                 </>
               )
             },
@@ -2786,7 +2806,11 @@ export default function MarketingWorkflowAutomationPage() {
                     <li>It sends relevant content or a follow-up.</li>
                     <li>The team tracks the response.</li>
                   </ol>
-                  This is how <strong>marketing automation using AI</strong> can support timely and relevant communication.
+                  This is how{" "}
+                  <Link href="/resources/ebooks/ai-employees-digital-workforce" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                    marketing automation using AI
+                  </Link>{" "}
+                  can support timely and relevant communication.
                 </>
               )
             },
@@ -2800,7 +2824,10 @@ export default function MarketingWorkflowAutomationPage() {
                     <li>Faster campaign delivery and connected marketing data.</li>
                     <li>More consistent customer communication and better campaign visibility.</li>
                   </ul>
-                  <strong>Business marketing automation</strong> also helps teams manage more campaigns without increasing administrative work.
+                  <Link href="/resources/blog/ai-automation-roi-real-business-impact" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                    Business marketing automation
+                  </Link>{" "}
+                  also helps teams manage more campaigns without increasing administrative work.
                 </>
               )
             },
@@ -2808,9 +2835,9 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is the difference between email marketing and marketing automation?",
               a: (
                 <>
-                  Email marketing focuses on sending emails to customers and prospects, whereas <strong>email marketing automation</strong> uses customer activity to trigger messages automatically—such as welcome emails, follow-up messages, re-engagement campaigns, and renewal reminders.
+                  Email marketing focuses on sending emails to customers and prospects, whereas email marketing automation uses customer activity to trigger messages automatically—such as welcome emails, follow-up messages, re-engagement campaigns, and renewal reminders.
                   <span style={{ display: "block", marginTop: "8px" }}>
-                    Businesses can use <strong>email marketing automation tools</strong> and <strong>email marketing automation platforms</strong> (alongside dedicated <strong>email automation platforms</strong>) to manage these customer communications.
+                    Businesses can use email marketing automation tools and email marketing automation platforms (alongside dedicated email automation platforms) to manage these customer communications.
                   </span>
                 </>
               )
@@ -2819,7 +2846,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is the difference between marketing automation and a CRM?",
               a: (
                 <>
-                  Marketing automation helps businesses attract, capture, and nurture leads, while a CRM stores customer information and helps sales teams manage relationships. When connected, <strong>marketing automation and CRM</strong> work together to connect marketing activity with sales information across the full customer journey.
+                  Marketing automation helps businesses attract, capture, and nurture leads, while a CRM stores customer information and helps sales teams manage relationships. When connected, marketing automation and CRM work together to connect marketing activity with sales information across the full customer journey.
                 </>
               )
             },
@@ -2827,7 +2854,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is an email marketing automation platform?",
               a: (
                 <>
-                  An <strong>email marketing automation platform</strong> helps businesses create and manage automated email workflows—supporting welcome sequences, follow-up emails, customer updates, re-engagement campaigns, and transactional messages—paired with a clear <strong>email marketing automation strategy</strong> to plan when and how messages reach customers.
+                  An email marketing automation platform helps businesses create and manage automated email workflows—supporting welcome sequences, follow-up emails, customer updates, re-engagement campaigns, and transactional messages—paired with a clear email marketing automation strategy to plan when and how messages reach customers.
                 </>
               )
             },
@@ -2835,7 +2862,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What are automated email campaigns?",
               a: (
                 <>
-                  <strong>Automated email campaigns</strong> send messages based on customer activity or predefined conditions—for example, sending a welcome email to a new subscriber or a follow-up to an inactive customer. Teams can use <strong>automated email marketing platforms</strong> to build and run <strong>automated email marketing campaigns</strong> through an integrated <strong>automated email marketing system</strong>.
+                  Automated email campaigns send messages based on customer activity or predefined conditions—for example, sending a welcome email to a new subscriber or a follow-up to an inactive customer. Teams can use automated email marketing platforms to build and run automated email marketing campaigns through an integrated automated email marketing system.
                 </>
               )
             },
@@ -2843,7 +2870,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is an email automation funnel?",
               a: (
                 <>
-                  An <strong>email automation funnel</strong> guides subscribers through a series of messages—including welcome emails, educational content, product information, follow-up messages, and conversion-focused emails—managed cleanly through an <strong>email marketing automation workflow</strong>.
+                  An email automation funnel guides subscribers through a series of messages—including welcome emails, educational content, product information, follow-up messages, and conversion-focused emails—managed cleanly through an email marketing automation workflow.
                 </>
               )
             },
@@ -2851,7 +2878,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is content marketing automation?",
               a: (
                 <>
-                  <strong>Content marketing automation platform</strong> solutions help teams plan, organize, and manage content activities—covering planning, creation, approval workflows, publishing, and performance tracking—supported by <strong>content marketing automation tools</strong> and <strong>content automation platforms</strong> to reduce manual work.
+                  Content marketing automation platform solutions help teams plan, organize, and manage content activities—covering planning, creation, approval workflows, publishing, and performance tracking—supported by content marketing automation tools and content automation platforms to reduce manual work.
                 </>
               )
             },
@@ -2859,7 +2886,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is automated publishing?",
               a: (
                 <>
-                  <strong>Automated publishing</strong> allows teams to schedule and publish approved content across selected channels. It helps reduce manual posting and keeps campaigns organized.
+                  Automated publishing allows teams to schedule and publish approved content across selected channels. It helps reduce manual posting and keeps campaigns organized.
                 </>
               )
             },
@@ -2867,7 +2894,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is advertising automation?",
               a: (
                 <>
-                  <strong>Advertising automation</strong> uses software and workflows to manage advertising tasks, including campaign setup, audience management, and performance tracking. Using an <strong>advertising automation platform</strong> and <strong>automation in advertising</strong> helps teams organize campaigns and reduce repetitive manual work.
+                  Advertising automation uses software and workflows to manage advertising tasks, including campaign setup, audience management, and performance tracking. Using an advertising automation platform and automation in advertising helps teams organize campaigns and reduce repetitive manual work.
                 </>
               )
             },
@@ -2875,7 +2902,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is the difference between marketing automation and digital marketing automation?",
               a: (
                 <>
-                  <strong>Digital marketing automation</strong> focuses specifically on automating activities across digital channels such as email, social media, websites, and online campaigns. A <strong>digital marketing automation platform</strong> helps teams manage all of these channels inside one connected system.
+                  Digital marketing automation focuses specifically on automating activities across digital channels such as email, social media, websites, and online campaigns. A digital marketing automation platform helps teams manage all of these channels inside one connected system.
                 </>
               )
             },
@@ -2883,7 +2910,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is a marketing automation company?",
               a: (
                 <>
-                  A <strong>marketing automation company</strong> helps businesses design and implement marketing workflows. When comparing providers, look at their understanding of your marketing process, ability to connect existing tools, campaign and reporting capabilities, implementation support, and ability to scale—and compare available <strong>marketing automation products</strong> and <strong>marketing automation software platforms</strong> before choosing a solution.
+                  A marketing automation company helps businesses design and implement marketing workflows. When comparing providers, look at their understanding of your marketing process, ability to connect existing tools, campaign and reporting capabilities, implementation support, and ability to scale—and compare available marketing automation products and marketing automation software platforms before choosing a solution.
                 </>
               )
             },
@@ -2891,7 +2918,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is the difference between marketing automation software and marketing automation tools?",
               a: (
                 <>
-                  <strong>Marketing automation software</strong> usually refers to a comprehensive platform that manages multiple marketing activities, whereas <strong>automation tools for marketing</strong> often focus on specific tasks such as email, social media, or lead capture—such as <strong>automation tools for email marketing</strong>—or guide a team&apos;s <strong>marketing automation software</strong> evaluation.
+                  Marketing automation software usually refers to a comprehensive platform that manages multiple marketing activities, whereas automation tools for marketing often focus on specific tasks such as email, social media, or lead capture—such as automation tools for email marketing—or guide a team&apos;s marketing automation software evaluation.
                 </>
               )
             },
@@ -2899,7 +2926,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "How can businesses automate social media?",
               a: (
                 <>
-                  Businesses can use social media tools to plan, schedule, and publish posts, monitor brand mentions, track engagement, repurpose existing content, and review post performance. These activities support <strong>social media automation platforms</strong> and make it easier to <strong>automate social media posts</strong>.
+                  Businesses can use social media tools to plan, schedule, and publish posts, monitor brand mentions, track engagement, repurpose existing content, and review post performance. These activities support social media automation platforms and make it easier to automate social media posts.
                 </>
               )
             },
@@ -2907,7 +2934,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is the difference between marketing automation and sales automation?",
               a: (
                 <>
-                  Marketing automation helps attract and nurture potential customers, while sales automation helps sales teams manage leads and move them through the sales pipeline. Together, <strong>sales and marketing automation tools</strong> and a unified <strong>sales and marketing automation platform</strong> connect both teams for a smoother customer journey.
+                  Marketing automation helps attract and nurture potential customers, while sales automation helps sales teams manage leads and move them through the sales pipeline. Together, sales and marketing automation tools and a unified sales and marketing automation platform connect both teams for a smoother customer journey.
                 </>
               )
             },
@@ -2915,13 +2942,13 @@ export default function MarketingWorkflowAutomationPage() {
               q: "How do businesses implement marketing automation?",
               a: (
                 <>
-                  A successful <strong>marketing automation implementation</strong> starts with a clear plan:
+                  A successful marketing automation implementation starts with a clear plan:
                   <ol style={{ margin: "8px 0", paddingLeft: "20px", listStyleType: "decimal" }}>
                     <li>Review current marketing processes and identify repetitive tasks.</li>
                     <li>Choose the right workflows to automate and connect required systems.</li>
                     <li>Set clear performance measures, review results, and refine workflows.</li>
                   </ol>
-                  This structured rollout helps teams build a practical approach to <strong>marketing and automation</strong>.
+                  This structured rollout helps teams build a practical approach to marketing and automation.
                 </>
               )
             }

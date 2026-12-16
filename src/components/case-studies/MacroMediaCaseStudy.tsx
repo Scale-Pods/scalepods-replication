@@ -192,7 +192,11 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
             <li>Plus a collaborative cloud database, login, and real-time updates.</li>
           </ul>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            This is an example of <strong>workflow automation</strong>, where teams use a shared system to manage tasks and processes more easily.
+            This is an example of{" "}
+            <Link href="/resources/blog/the-future-of-workflows-why-ai-automation-sets-the-standard-in-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              workflow automation
+            </Link>
+            , where teams use a shared system to manage tasks and processes more easily.
           </p>
           <p style={{ margin: "4px 0 0", fontWeight: 600, color: "var(--color-text-bright)" }}>
             Benefits included:
@@ -456,23 +460,19 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               Core Capabilities
             </h4>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
-              <Link
-                href="/solutions/operations-workflow-automation"
+              <span
                 style={{
                   fontSize: "12px",
                   padding: "4px 10px",
                   borderRadius: "6px",
                   background: "var(--color-bg-card-alt)",
                   border: "1px solid var(--color-border)",
-                  color: "var(--color-blue-mid)",
-                  textDecoration: "none",
+                  color: "var(--color-text-bright)",
                   fontWeight: 600,
-                  transition: "all 0.2s ease",
                 }}
-                className="hover:border-blue-400"
               >
                 Operations Automation
-              </Link>
+              </span>
               <Link
                 href="/solutions/sales-workflow-automation"
                 style={{
@@ -578,7 +578,11 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 This therefore enhanced MACRO&apos;s ability to coordinate processes from various locations.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                The project shows how <strong>business process automation tools</strong> can help teams manage shared tasks, deadlines, and work updates.
+                The project shows how{" "}
+                <Link href="/resources/blog/5-ways-ai-assistants-transforming-operations" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  business process automation tools
+                </Link>{" "}
+                can help teams manage shared tasks, deadlines, and work updates.
               </p>
             </div>
           </div>
@@ -661,7 +665,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     MACRO therefore required a common location where team members could access consistent process information.
                   </p>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Using <strong>automation tools for business</strong> can help teams reduce manual work and keep information in one shared location.
+                    Using automation tools for business can help teams reduce manual work and keep information in one shared location.
                   </p>
                 </div>
               </div>
@@ -697,7 +701,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     Unfortunately, the earlier file was not equipped to meet these requirements.
                   </p>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    <strong>Intelligent automation tools</strong> can help businesses manage routine processes while keeping access and responsibilities clearly defined.
+                    Intelligent automation tools can help businesses manage routine processes while keeping access and responsibilities clearly defined.
                   </p>
                 </div>
               </div>
@@ -795,7 +799,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     MACRO therefore had a unified system in which to co-ordinate its finance function.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    This is one way to <strong>automate business operations</strong> and make it easier for teams to manage their daily work.
+                    This is one way to automate business operations and make it easier for teams to manage their daily work.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -942,7 +946,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     This further facilitated progress monitoring and highlighted who owned which process.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    These features are part of <strong>operations automation</strong>, as they help teams organize work and track progress through a shared system.
+                    These features are part of operations automation, as they help teams organize work and track progress through a shared system.
                   </p>
                 </div>
               </div>
@@ -971,7 +975,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     Primarily, ScalePods sought to address MACRO&apos;s main coordination issues and ensure that its system was suited to future requirements.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    This approach reflects <strong>intelligent process automation</strong>, where businesses improve processes in stages instead of changing everything at once.
+                    This approach reflects intelligent process automation, where businesses improve processes in stages instead of changing everything at once.
                   </p>
                 </div>
                 <div className="md:col-span-6" style={{ borderRadius: "14px", overflow: "hidden" }}>
@@ -1046,7 +1050,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 This therefore provided MACRO&apos;s finance team with a clear method for defining process owners and deadlines. It additionally facilitated multi-location team coordination.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                The process also shows how <strong>workflow automation tools</strong> can connect different tasks and help teams work from the same information.
+                The process also shows how workflow automation tools can connect different tasks and help teams work from the same information.
               </p>
             </div>
 
@@ -1257,14 +1261,14 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                   By optimising MACRO&apos;s previous finance file, ScalePods enabled the company to shift away from using individual files and from manually updating processes.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  This is the essence of{" "}
-                  <Link href="/solutions/operations-workflow-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
-                    business operations automation
-                  </Link>
-                  . It enables firms to improve existing operations without increasing complexity.
+                  This is the essence of business operations automation. It enables firms to improve existing operations without increasing complexity.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  Businesses can use <strong>operations automation tools</strong> to connect tasks, improve visibility, and reduce repeated manual work. These are useful parts of wider <strong>operations and automation</strong> strategies.
+                  Businesses can use{" "}
+                  <Link href="/resources/blog/operations-automation-guide-2026" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                    operations automation tools
+                  </Link>{" "}
+                  to connect tasks, improve visibility, and reduce repeated manual work. These are useful parts of wider operations and automation strategies.
                 </p>
               </div>
 
@@ -1279,7 +1283,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                   Primarily, ScalePods aimed to resolve MACRO&apos;s main coordination issues. However, it also ensured that MACRO&apos;s system was appropriately prepared for future requirements.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  This staged approach is also useful when considering <strong>automation in operations</strong>. Businesses can first improve their existing processes and then add more automation as their needs grow.
+                  This staged approach is also useful when considering automation in operations. Businesses can first improve their existing processes and then add more automation as their needs grow.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                   To see further examples of how inter-linked systems can be used to enhance business operations, you can also review{" "}
@@ -1339,7 +1343,11 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 We support teams to minimise manual labour by providing collaborative environments, secure authorisation, and interlinked systems.
               </p>
               <p style={{ margin: 0 }}>
-                Our <strong>business AI solutions</strong> can help companies improve how they manage daily processes. The aim is to make work easier to organize, track, and complete.
+                Our{" "}
+                <Link href="/resources/blog/ai-automation-roi-real-business-impact" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  business AI solutions
+                </Link>{" "}
+                can help companies improve how they manage daily processes. The aim is to make work easier to organize, track, and complete.
               </p>
               <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
                 Would you like to simplify and further structure your team&apos;s operations?
