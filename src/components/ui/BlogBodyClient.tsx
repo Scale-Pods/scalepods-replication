@@ -627,6 +627,8 @@ function WorkflowAuditCTA({
     ];
   } else if (titleLower.includes("hr")) {
     dynamicTitle = "Build an HR system that works even when your team is offline";
+  } else if (titleLower.includes("operation")) {
+    dynamicTitle = "Build an operations system that works even when your team is offline";
   } else if (titleLower.includes("marketing")) {
     dynamicTitle = "Build a marketing system that works even when your team is offline";
   }

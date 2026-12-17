@@ -87,6 +87,7 @@ export default function BlogFaqAccordion({ faqData }: BlogFaqAccordionProps) {
                       fontFamily: F.inter,
                       fontSize: "14px",
                       lineHeight: 1.7,
+                      whiteSpace: "pre-line",
                     }}
                   >
                     {parseMarkdownInline(item.a)}
