@@ -163,7 +163,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
             Beyond individual automation, Victory Energy requires an integrated solution for its business processes.
           </p>
           <p style={{ margin: "4px 0 0", fontWeight: 600, color: "var(--color-text-bright)" }}>
-            ScalePods therefore produced 4 customised AI Operating Systems:
+            ScalePods therefore produced 4 customized AI Operating Systems:
           </p>
           <ul
             style={{
@@ -590,7 +590,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   The aims were to:
                 </p>
                 <ul style={{ margin: 0, paddingLeft: "22px", display: "flex", flexDirection: "column", gap: "6px", fontSize: "15.5px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
-                  <li>Minimise the amount of manual labour.</li>
+                  <li>Minimize the amount of manual labor.</li>
                   <li>Accelerate business processes.</li>
                   <li>Provide improved insights for leadership.</li>
                 </ul>
@@ -651,7 +651,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em",
               }}
             >
-              Challenges: Dealing with 17 Businesses increased manual labour.
+              Challenges: Dealing with 17 Businesses increased manual labor.
             </h2>
             <div
               style={{
@@ -749,7 +749,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     .
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Victory Energy did not have a defined method for qualifying and rating leads. Consequently, sales staff frequently spent time chasing up uninterested leads, whilst more interested leads had to wait for responses.
+                    Victory Energy did not have a defined method for qualifying and rating leads. Consequently, sales staff frequently spent time chasing up uninterested leads, while more interested leads had to wait for responses.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     On average, it was taking 6 hours to reply to new leads.
@@ -828,7 +828,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Staff within the finance team were responsible for bookkeeping for the 17 businesses.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Much finance-related labour was undertaken manually. For example, bank transactions had to be cross-referenced and invoice details extracted; this took around 15 minutes per invoice. Approvals for invoices and chasing of late payments were also undertaken manually.
+                    Much finance-related labor was undertaken manually. For example, bank transactions had to be cross-referenced and invoice details extracted; this took around 15 minutes per invoice. Approvals for invoices and chasing of late payments were also undertaken manually.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     Closing the books each month was taking 9 business days. Consequently, it was proving difficult to promptly assess group financial performance.
@@ -856,7 +856,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 letterSpacing: "-0.02em",
               }}
             >
-              Solutions: 4 Customised AI Operating Systems
+              Solutions: 4 Customized AI Operating Systems
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, marginBottom: "28px" }}>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
@@ -892,7 +892,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
               </div>
 
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                Information, processes, and approvals were integrated. Whilst automated procedures were implemented, staff maintained control over judgements.
+                Information, processes, and approvals were integrated. While automated procedures were implemented, staff maintained control over judgments.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                 This approach illustrates how intelligent process automation and{" "}
@@ -1120,7 +1120,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
                     <li>Accelerated content planning.</li>
                     <li>Marketing material aligned to brand.</li>
-                    <li>Formalised analysis and approval procedures.</li>
+                    <li>Formalized analysis and approval procedures.</li>
                     <li>Cross-channel marketing publishing.</li>
                     <li>Effective marketing campaign analysis.</li>
                     <li>Earlier detection of underperforming advertising.</li>
@@ -1209,7 +1209,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     <li>Accelerated book closing.</li>
                   </ul>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    All in all, the financial process had therefore become more structured. Moreover, there was greater awareness of financial group performance and less time was spent on manual financial labour.
+                    All in all, the financial process had therefore become more structured. Moreover, there was greater awareness of financial group performance and less time was spent on manual financial labor.
                   </p>
                 </div>
               </div>
@@ -1262,7 +1262,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   step: "Stage 02: Organization",
                   intro: "Information is formatted in a manner that is suitable for each area to use.",
                   lead: "Systems:",
-                  items: ["Compile structured candidate profiles.", "Categorise sales leads.", "Classify marketing material.", "And develop bookkeeping information."],
+                  items: ["Compile structured candidate profiles.", "Categorize sales leads.", "Classify marketing material.", "And develop bookkeeping information."],
                 },
                 {
                   step: "Stage 03: Analysis",
@@ -1286,7 +1286,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   step: "Stage 06: Evaluation",
                   intro: "Staff continue to play an evaluative role.",
                   items: ["Recruiters analyze candidates and then make appointment decisions.", "Sales staff manage crucial sales discussions.", "Marketing teams evaluate and approve marketing material.", "And finance staff analyze and approve financial items."],
-                  outro: "Thus, human judgement continues to be an integral part of the process.",
+                  outro: "Thus, human judgment continues to be an integral part of the process.",
                 },
                 {
                   step: "Stage 07: Assessment",
@@ -1424,7 +1424,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 Over time, this can make it more challenging to share, monitor and approve information. It can also impede understanding of overall business performance.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                Whilst Victory Energy recognized the need for automation, it also required systems which were in line with its actual business processes.
+                While Victory Energy recognized the need for automation, it also required systems which were in line with its actual business processes.
               </p>
               <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
                 ScalePods therefore devised 4 integrated operating systems for Victory Energy.
@@ -1451,7 +1451,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     <li>Financial OS for multi-business bookkeeping and reconciliation.</li>
                   </ul>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0 }}>
-                    Whilst systems were not imposed upon all areas, they were developed to fit with how each one worked.
+                    While systems were not imposed upon all areas, they were developed to fit with how each one worked.
                   </p>
                 </div>
               </div>
@@ -1466,13 +1466,13 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     Automation with Human Oversight
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Whilst systems automate processes such as data extraction, alerting, follow-up, and coordination, staff retain responsibility for decision-making.
+                    While systems automate processes such as data extraction, alerting, follow-up, and coordination, staff retain responsibility for decision-making.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     Recruiters decide who to appoint. Sales staff manage key sales dialogue. Marketing teams approve marketing material. And finance personnel analyze and approve financial items.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    This decreases manual labour and yet maintains human decision-making involvement.
+                    This decreases manual labor and yet maintains human decision-making involvement.
                   </p>
                 </div>
               </div>
@@ -1493,7 +1493,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                     The 4 operating systems collate key information and present it on integrated dashboards.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Leaders can also analyze recruitment, sales, marketing, and multi-business financial information. This facilitates the identification of bottlenecks and provides greater awareness of business performance. Importantly, no extra administrative labour is required to achieve this.
+                    Leaders can also analyze recruitment, sales, marketing, and multi-business financial information. This facilitates the identification of bottlenecks and provides greater awareness of business performance. Importantly, no extra administrative labor is required to achieve this.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     For industrial businesses looking to automate business operations, integrated{" "}
@@ -1530,7 +1530,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 By implementing an integrated suite of AI Operating Systems in place of individual automations, Victory Energy enhanced business process speed and insights.
               </p>
               <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
-                Improvements were realised for the 4 business areas.
+                Improvements were realized for the 4 business areas.
               </p>
             </div>
 
@@ -1649,7 +1649,7 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                   <li>And cash position for the 17 businesses.</li>
                 </ul>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                  This therefore facilitated more effective business information review and highlighted where further attention may be required. Again, no extra administrative labour was needed.
+                  This therefore facilitated more effective business information review and highlighted where further attention may be required. Again, no extra administrative labor was needed.
                 </p>
               </div>
             </div>
@@ -1696,11 +1696,11 @@ export default function VictoryEnergyCaseStudy({ faqs }: VictoryEnergyProps) {
                 maxWidth: "740px",
               }}
             >
-              Scale Businesses Effectively, And Avoid Exponential Administrative Labour
+              Scale Businesses Effectively, And Avoid Exponential Administrative Labor
             </h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "15.5px", color: "var(--color-text-muted)", lineHeight: 1.65, maxWidth: "720px" }}>
               <p style={{ margin: 0 }}>
-                Extending business operations to include multiple business entities can generate substantial volumes of manual labour in the areas of recruitment, sales, marketing, and finance.
+                Extending business operations to include multiple business entities can generate substantial volumes of manual labor in the areas of recruitment, sales, marketing, and finance.
               </p>
               <p style={{ margin: 0 }}>
                 ScalePods develops tailored AI Operating Systems to match how a business works.

@@ -380,7 +380,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "5. How should businesses measure sales automation ROI?",
-        a: "Businesses should compare their performance before and after automation. Important metrics include cost per qualified lead, lead-to-meeting conversion rate, meeting-to-opportunity conversion, average response time, sales cycle duration, administrative hours saved, pipeline value generated, and revenue attributed to automated workflows. Businesses looking to streamline these activities can also explore sales workflow automation."
+        a: "Businesses should compare their performance before and after automation. Important metrics include cost per qualified lead, lead-to-meeting conversion rate, meeting-to-opportunity conversion, average response time, sales cycle duration, administrative hours saved, pipeline value generated, and revenue attributed to automated workflows. These metrics help businesses understand whether automation is improving sales efficiency and business outcomes. Businesses looking to streamline these activities can also explore sales workflow automation."
       }
     ]
   },
@@ -779,7 +779,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             title: "5. Analyze Performance",
-            content: "Assess processes pre- and post-implementation against criteria including time taken to complete processes, reduction in manual involvement, volume of information validated, recognition of information gaps or issues, outstanding authorizations, and staff time saved. Suitable operations automation tools help managers access relevant performance data efficiently."
+            content: "Assess processes pre- and post-implementation against criteria including time taken to complete processes, reduction in manual involvement, volume of information validated, recognition of information gaps or issues, outstanding authorizations, and staff time saved. Such analysis can show how effectively automation is functioning, while suitable operations automation tools help managers access relevant performance data efficiently."
           },
           {
             title: "6. Further Develop Automation",
@@ -1408,21 +1408,21 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Solution",
-        body: "ScalePods built a central buying automation system that fit how the company already worked, applying [AI automation for manufacturing](/solutions/manufacturing-workflow-automation) and operations principles:\n\n• 1. Centralised data\n• 2. 3 Stage Smart Import Procedure (cutting processing to under 2 minutes — ~95% time saved)\n• 3. Automatic supplier pricing analysis (Multi-Change Item Analysis and High Price Variance Analysis for estimated 2%–5% increases)\n• 4. Live procurement data visibility via the PR Quote Data Dashboard\n• 5. Role-based access controls (Admin, Editor, Viewer)\n• 6. AI-based audit function tracking what, when, who, and how data was altered"
+        body: "ScalePods built a central buying automation system that fit how the company already worked, applying [AI automation for manufacturing](/solutions/manufacturing-workflow-automation) and operations principles:\n\n• 1. Centralized data\n• 2. 3 Stage Smart Import Procedure (cutting processing to under 2 minutes — ~95% time saved)\n• 3. Automatic supplier pricing analysis (Multi-Change Item Analysis and High Price Variance Analysis for estimated 2%–5% increases)\n• 4. Live procurement data visibility via the PR Quote Data Dashboard\n• 5. Role-based access controls (Admin, Editor, Viewer)\n• 6. AI-based audit function tracking what, when, who, and how data was altered"
       },
       {
         heading: "Results",
-        body: "Implementing a centralised procurement automation solution in place of individual spreadsheets delivered:\n\n• A 95% time saving on batch purchase order processing — from 30–45 minutes to under 2 minutes.\n• Identification of estimated 2–5% supplier pricing increases for further analysis.\n• Live data visibility on procurement expenditure, suppliers, and line items via the dashboard.\n• Instant access to procurement data without waiting 2–3 days for manually generated reports.\n• Improved data governance via access controls and audit tracking."
+        body: "Implementing a centralized procurement automation solution in place of individual spreadsheets delivered:\n\n• A 95% time saving on batch purchase order processing — from 30–45 minutes to under 2 minutes.\n• Identification of estimated 2–5% supplier pricing increases for further analysis.\n• Live data visibility on procurement expenditure, suppliers, and line items via the dashboard.\n• Instant access to procurement data without waiting 2–3 days for manually generated reports.\n• Improved data governance via access controls and audit tracking."
       }
     ],
     faqs: [
       {
         q: "1. What is procurement automation?",
-        a: "Procurement automation employs technology to automate and manage procurement procedures. These can include purchase order processing, supplier data handling, price analysis, reporting, and auditing. It can therefore help organizations further minimise manual effort and better manage procurement data."
+        a: "Procurement automation employs technology to automate and manage procurement procedures. These can include purchase order processing, supplier data handling, price analysis, reporting, and auditing. It can therefore help organizations further minimize manual effort and better manage procurement data."
       },
       {
         q: "2. How did ScalePods achieve a 95% time saving on Lootah’s purchase order processing?",
-        a: "ScalePods deployed a 3-stage ‘Smart Import’ procedure. Staff can paste original purchase order data into the platform. Columns and data are then automatically aligned, and data is subsequently categorised as new, updated, and/or aligned. Batches can be processed in under 2 minutes, as opposed to the former 30–45 minutes."
+        a: "ScalePods deployed a 3-stage ‘Smart Import’ procedure. Staff can paste original purchase order data into the platform. Columns and data are then automatically aligned, and data is subsequently categorized as new, updated, and/or aligned. Batches can be processed in under 2 minutes, as opposed to the former 30–45 minutes."
       },
       {
         q: "3. How does automated supplier pricing analysis work?",
@@ -1434,7 +1434,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "5. How does procurement automation improve data visibility?",
-        a: "A centralised procurement dashboard is utilized to collate key procurement data. Senior management can then analyze statistics such as total procurement expenditure, current suppliers, and purchase order line items. Unlike previously, they no longer have to await manually generated reports to obtain this information."
+        a: "A centralized procurement dashboard is utilized to collate key procurement data. Senior management can then analyze statistics such as total procurement expenditure, current suppliers, and purchase order line items. Unlike previously, they no longer have to await manually generated reports to obtain this information."
       },
       {
         q: "6. Why is an audit function important?",
@@ -1462,7 +1462,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "Introduction",
-        body: "As well as producing financial reports, people working within finance must be able to organize and coordinate, and communicate effectively so that everybody understands what needs to be done.\n\nMACRO Media used a single HTML file to co-ordinate their finance processes and procedures. Whilst this initially worked well, there was a key issue – it was created for individual use only. Team members located in Los Angeles and the Philippines were unable to see each other’s work immediately. People had to physically pass on updated versions of the file, which was time-consuming and affected team coordination.\n\nScalePods transformed MACRO’s previous finance file into a collaborative online application called Macro Studio. It was specifically designed for MACRO’s finance team.\n\nThe new system consolidated:\n• Finance coordination\n• Finance procedures and accounting procedures\n• Task owners and deadlines\n• Plus a collaborative cloud database, login, and real-time updates.\n\nThis is an example of [workflow automation](/resources/blog/business-process-automation-ai-replace-manual-workflows), where teams use a shared system to manage tasks and processes more easily."
+        body: "As well as producing financial reports, people working within finance must be able to organize and coordinate, and communicate effectively so that everybody understands what needs to be done.\n\nMACRO Media used a single HTML file to coordinate their finance processes and procedures. While this initially worked well, there was a key issue – it was created for individual use only. Team members located in Los Angeles and the Philippines were unable to see each other’s work immediately. People had to physically pass on updated versions of the file, which was time-consuming and affected team coordination.\n\nScalePods transformed MACRO’s previous finance file into a collaborative online application called Macro Studio. It was specifically designed for MACRO’s finance team.\n\nThe new system consolidated:\n• Finance coordination\n• Finance procedures and accounting procedures\n• Task owners and deadlines\n• Plus a collaborative cloud database, login, and real-time updates.\n\nThis is an example of [workflow automation](/resources/blog/business-process-automation-ai-replace-manual-workflows), where teams use a shared system to manage tasks and processes more easily."
       },
       {
         heading: "About MACRO Media and Macro Studio",
@@ -1478,7 +1478,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "The Outcomes – Enhanced Finance Function and Reduced Coordination Time",
-        body: "Within the first month of operation, MACRO saw benefits for team coordination, data accessibility, and process monitoring:\n\n• Six users: Six people could work on Macro Studio simultaneously.\n• Under 2 seconds: Other logged-in users could view process edits and completions in less than 2 seconds.\n• 100% of process owners defined: Around 90 MACRO finance processes had defined owners and deadlines.\n• Around 30% reduction in coordination time: Less need to share files and email for status updates.\n• No data loss: Zero data loss issues following transition to the cloud database.\n• Authorised access: Verified company email login with Edit and View roles."
+        body: "Within the first month of operation, MACRO saw benefits for team coordination, data accessibility, and process monitoring:\n\n• Six users: Six people could work on Macro Studio simultaneously.\n• Under 2 seconds: Other logged-in users could view process edits and completions in less than 2 seconds.\n• 100% of process owners defined: Around 90 MACRO finance processes had defined owners and deadlines.\n• Around 30% reduction in coordination time: Less need to share files and email for status updates.\n• No data loss: Zero data loss issues following transition to the cloud database.\n• Authorized access: Verified company email login with Edit and View roles."
       }
     ],
     faqs: [
@@ -1492,11 +1492,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "3) How does Macro Studio enable multi-location team coordination?",
-        a: "Macro Studio employs a common cloud database. If an authorised team member makes process edits, other current users can then view these in under 2 seconds. This facilitates effective multi-location coordination as team members can all access the same information."
+        a: "Macro Studio employs a common cloud database. If an authorized team member makes process edits, other current users can then view these in under 2 seconds. This facilitates effective multi-location coordination as team members can all access the same information."
       },
       {
         q: "4) How does Macro Studio ensure data security?",
-        a: "It utilizes Clerk to provide a secure login and RBAC. Only those with an authorised company email address can log in. Furthermore, the Edit and View roles determine who can edit and who can merely review data."
+        a: "It utilizes Clerk to provide a secure login and RBAC. Only those with an authorized company email address can log in. Furthermore, the Edit and View roles determine who can edit and who can merely review data."
       },
       {
         q: "5) How was process ownership enhanced following Macro Studio’s implementation?",
@@ -1504,11 +1504,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "6) What was ScalePods’ methodology for enhancing MACRO’s finance function?",
-        a: "Initially, ScalePods developed the Macro Studio application and cloud database. It then implemented secure authorisation and roles. Real-time process updates were also introduced. This thus provided a robust foundation for future automated functions including approvals and alerts."
+        a: "Initially, ScalePods developed the Macro Studio application and cloud database. It then implemented secure authorization and roles. Real-time process updates were also introduced. This thus provided a robust foundation for future automated functions including approvals and alerts."
       },
       {
         q: "7) How did ScalePods assist MACRO?",
-        a: "ScalePods converted MACRO’s individual HTML finance file into a multi-user online application – Macro Studio. The system therefore enhanced team coordination, ensured secure authorisation, and clarified process ownership. Coordination time was also reduced by around 30%."
+        a: "ScalePods converted MACRO’s individual HTML finance file into a multi-user online application – Macro Studio. The system therefore enhanced team coordination, ensured secure authorization, and clarified process ownership. Coordination time was also reduced by around 30%."
       },
       {
         q: "8) Can workflow automation support multi-location finance functions?",
@@ -1582,14 +1582,14 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "About Victory Energy",
-        body: "Managing a single business is already challenging. Managing four areas (recruitment, sales, marketing, and finance) across 17 different businesses is even more complex. Victory Energy produces boilers, burners, and heat recovery systems for specialist steam, heat, and process provision, and partnered with ScalePods to minimise manual labour, accelerate business processes, and provide improved insights for leadership using four customised AI Operating Systems."
+        body: "Managing a single business is already challenging. Managing four areas (recruitment, sales, marketing, and finance) across 17 different businesses is even more complex. Victory Energy produces boilers, burners, and heat recovery systems for specialist steam, heat, and process provision, and partnered with ScalePods to minimize manual labor, accelerate business processes, and provide improved insights for leadership using four customized AI Operating Systems."
       },
       {
-        heading: "Challenges: Dealing with 17 Businesses increased manual labour.",
+        heading: "Challenges: Dealing with 17 Businesses increased manual labor.",
         body: "Each core department faced siloed manual bottlenecks:\n\n• Challenge 01: Recruitment was taking too long: Reviewing CVs took approx. 12 minutes each alongside duplicate candidate records, constant interview re-collation, slow feedback, and manual onboarding.\n• Challenge 02: Sales were not responding quickly enough: Fragmented workflows without structured [sales and marketing automation software](/resources/blog/how-to-implement-sales-workflow-automation) caused 6-hour average lead replies.\n• Challenge 03: Marketing content development was proving slow: Coordinating copywriters, graphic designers, and department approvals took up to 5 days alongside delayed Meta and Google ad reviews.\n• Challenge 04: Financial processes were proving complex to manage for 17 businesses: Manual bank reconciliation, ~15-minute invoice extraction, and manual approvals stretched month-end book close to 9 business days."
       },
       {
-        heading: "Solutions: 4 Customised AI Operating Systems",
+        heading: "Solutions: 4 Customized AI Operating Systems",
         body: "ScalePods built four connected operating systems operating across a Seven Stage Workflow Architecture:\n\n• System 01 — Talent OS: Automates CV analysis, duplicate detection, candidate self-scheduling with pre-interview alerts (24h, 2h, 30m), and Gusto onboarding under 1 hour—explore [HR Workflow Automation](/solutions/hr-workflow-automation).\n• System 02 — Growth OS (sales): Cuts lead replies under 2 minutes across WhatsApp, SMS, email, and telephone, rates leads 1–100, and runs 21-day follow-ups—explore [Sales Workflow Automation](/solutions/sales-workflow-automation) and our [A Squared Real Estate automation case study](/resources/case-studies/asquared-real-estate-sales-automation-dubai).\n• System 03 — Growth OS (marketing): Connects brand guidance and Canva/Figma creation with maker-checker approvals, cross-channel publishing, and 48-hour ad performance alerts—see [AI Marketing Workflow Automation](/solutions/marketing-workflow-automation).\n• System 04 — Financial OS: Consolidates Xero, live bank feeds, and payroll across 17 businesses with >90% automatic bank reconciliation and under 3-minute invoice extraction."
       },
       {
@@ -1710,7 +1710,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "The Solution: AI-led Lead Generation and Sales Tool",
-        body: "ScalePods built one connected [sales workflow automation](/resources/blog/how-to-implement-sales-workflow-automation) system across five parts:\n\n• Engine 01: Clinic Lead Identification and Data Enhancement: Collects clinic directories via an automated scraper and enriches Instagram, Facebook, LinkedIn, emails, and telephone numbers.\n• Engine 02: Personalised Messages Reviewed by People: Reviews clinic websites and recent social posts to draft personal messages on a human review dashboard.\n• Engine 03: LinkedIn Engagement Through Unipile: Sends approved outreach via Unipile's LinkedIn API with 15–20 daily actions and randomized gaps.\n• Engine 04 Automated Follow-Ups and Reply Classification: Sends Day 3, Day 5, and Day 7 follow-ups and redirects automatic replies to email.\n• Engine 05: AI Concierge and Pipedrive CRM Lead Qualification: Replies in less than one minute, qualifies BANT criteria, books via Calendly, and updates Pipedrive CRM alongside [Sales Workflow Automation](/solutions/sales-workflow-automation)."
+        body: "ScalePods built one connected [sales workflow automation](/resources/blog/how-to-implement-sales-workflow-automation) system across five parts:\n\n• Engine 01: Clinic Lead Identification and Data Enhancement: Collects clinic directories via an automated scraper and enriches Instagram, Facebook, LinkedIn, emails, and telephone numbers.\n• Engine 02: Personalized Messages Reviewed by People: Reviews clinic websites and recent social posts to draft personal messages on a human review dashboard.\n• Engine 03: LinkedIn Engagement Through Unipile: Sends approved outreach via Unipile's LinkedIn API with 15–20 daily actions and randomized gaps.\n• Engine 04 Automated Follow-Ups and Reply Classification: Sends Day 3, Day 5, and Day 7 follow-ups and redirects automatic replies to email.\n• Engine 05: AI Concierge and Pipedrive CRM Lead Qualification: Replies in less than one minute, qualifies BANT criteria, books via Calendly, and updates Pipedrive CRM alongside [Sales Workflow Automation](/solutions/sales-workflow-automation)."
       }
     ],
     faqs: [
@@ -1736,7 +1736,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "6. What Tools Were Used in the Lead Generation Tool?",
-        a: "The project used several tools: Unipile (managed LinkedIn activity), Pipedrive CRM (stored lead and qualification details), Calendly (allowed clinics to book appointments), a central sheet (set the areas and clinic types to target and stored input details), and AI models (helped personalise messages, classify replies, and qualify leads). Together, these tools connected lead generation, follow-ups, qualification, and CRM updates."
+        a: "The project used several tools: Unipile (managed LinkedIn activity), Pipedrive CRM (stored lead and qualification details), Calendly (allowed clinics to book appointments), a central sheet (set the areas and clinic types to target and stored input details), and AI models (helped personalize messages, classify replies, and qualify leads). Together, these tools connected lead generation, follow-ups, qualification, and CRM updates."
       },
       {
         q: "7. Can This Lead Generation Tool Be Used in More Areas?",
@@ -1756,11 +1756,11 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "About World Wide Real Estate (WWR Qatar)",
-        body: "World Wide Real Estate is a property services company based in Doha, Qatar. Established in 2016, it provides residential and commercial real estate services in the country, including property broking, property sales and leasing, property management, corporate maintenance, property valuation, and serviced Business Centres.\n\n[ScalePods](/) built an Always-On AI Sales Engine connected to Zoho CRM to capture enquiries from different channels, respond in under 45 seconds, prioritize WWR's own Business Centre inventory before external broking options, run 11-touch follow-ups over 30 days, and reactivate 3,200 dormant leads alongside [ScalePods AI Automation for Real Estate](/solutions/real-estate-workflow-automation)."
+        body: "World Wide Real Estate is a property services company based in Doha, Qatar. Established in 2016, it provides residential and commercial real estate services in the country, including property broking, property sales and leasing, property management, corporate maintenance, property valuation, and serviced Business Centres.\n\n[ScalePods](/) built an Always-On AI Sales Engine connected to Zoho CRM to capture inquiries from different channels, respond in under 45 seconds, prioritize WWR's own Business Centre inventory before external broking options, run 11-touch follow-ups over 30 days, and reactivate 3,200 dormant leads alongside [ScalePods AI Automation for Real Estate](/solutions/real-estate-workflow-automation)."
       },
       {
         heading: "The Challenges: Five Problems Slowing Down WWR's Sales Team",
-        body: "Managing enquiries across multiple sources remained heavily manual, creating five operational challenges:\n\n• 1. Leads Came from Different Sources and Had to Be Entered Manually: Enquiries from Property Finder, Qatar Living, Meta Ads, Website forms, Email, Phone calls, and WhatsApp required manual entry into Zoho CRM.\n• 2. Some Enquiries Were Handled Through Personal WhatsApp Chats: Conversations moved to external WhatsApp chats outside the central sales process.\n• 3. Follow-Ups Were Missed, and Thousands of Old Leads Remained Untouched: Sales reps managed ~5–10 manual calls daily while ~3,200–3,500 dormant leads lacked structured re-engagement.\n• 4. Calls Outside Business Hours Went Unanswered: Evening or busy-period buyer enquiries risked going to competing Doha agencies.\n• 5. WWR's Own Business Centre Inventory Was Not Getting Priority: Commercial enquiries occasionally reached external brokers before internal Business Centre spaces were checked."
+        body: "Managing inquiries across multiple sources remained heavily manual, creating five operational challenges:\n\n• 1. Leads Came from Different Sources and Had to Be Entered Manually: Inquiries from Property Finder, Qatar Living, Meta Ads, Website forms, Email, Phone calls, and WhatsApp required manual entry into Zoho CRM.\n• 2. Some Inquiries Were Handled Through Personal WhatsApp Chats: Conversations moved to external WhatsApp chats outside the central sales process.\n• 3. Follow-Ups Were Missed, and Thousands of Old Leads Remained Untouched: Sales reps managed ~5–10 manual calls daily while ~3,200–3,500 dormant leads lacked structured re-engagement.\n• 4. Calls Outside Business Hours Went Unanswered: Evening or busy-period buyer inquiries risked going to competing Doha agencies.\n• 5. WWR's Own Business Centre Inventory Was Not Getting Priority: Commercial inquiries occasionally reached external brokers before internal Business Centre spaces were checked."
       },
       {
         heading: "The Solution: An Always-On AI Sales Engine Connected to Zoho CRM",
@@ -1768,25 +1768,25 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Results at a Glance",
-        body: "Measurable impact across WWR Qatar's sales operations:\n\n• 140–160 daily outreach contacts: Increased from fewer than 30 manual interactions per day.\n• Under 45 seconds: Average response time for new inbound enquiries.\n• 3,200 dormant leads processed: Existing contacts brought back into the sales process.\n• 18% re-engagement rate: Dormant leads returned to active conversations.\n• 6% progressed to qualified site visits: Dormant contacts moved towards active property visits.\n• 34% increase in qualified site visits: Monthly qualified site visits increased."
+        body: "Measurable impact across WWR Qatar's sales operations:\n\n• 140–160 daily outreach contacts: Increased from fewer than 30 manual interactions per day.\n• Under 45 seconds: Average response time for new inbound inquiries.\n• 3,200 dormant leads processed: Existing contacts brought back into the sales process.\n• 18% re-engagement rate: Dormant leads returned to active conversations.\n• 6% progressed to qualified site visits: Dormant contacts moved toward active property visits.\n• 34% increase in qualified site visits: Monthly qualified site visits increased."
       }
     ],
     faqs: [
       {
         q: "1. What Is an AI Real Estate Sales Engine?",
-        a: "An AI real estate sales engine is a system that helps property businesses manage enquiries and sales conversations. It can capture leads from property portals, social media, websites, and WhatsApp. It can also respond to prospects, qualify their requirements, send follow-ups, and pass interested buyers to sales executives. For WWR Qatar, the system also connected these activities with Zoho CRM."
+        a: "An AI real estate sales engine is a system that helps property businesses manage inquiries and sales conversations. It can capture leads from property portals, social media, websites, and WhatsApp. It can also respond to prospects, qualify their requirements, send follow-ups, and pass interested buyers to sales executives. For WWR Qatar, the system also connected these activities with Zoho CRM."
       },
       {
         q: "2. How Does the System Capture Leads from Property Finder and Qatar Living?",
-        a: "The system collects enquiries from Property Finder, Qatar Living, Meta Ads, website forms, email, phone calls, and WhatsApp. It then organizes the lead information and creates a record in Zoho CRM within seconds. This reduces manual data entry and helps the sales team respond to new enquiries more quickly."
+        a: "The system collects inquiries from Property Finder, Qatar Living, Meta Ads, website forms, email, phone calls, and WhatsApp. It then organizes the lead information and creates a record in Zoho CRM within seconds. This reduces manual data entry and helps the sales team respond to new inquiries more quickly."
       },
       {
         q: "3. How Does the AI Sales Persona Handle Different Communication Channels?",
         a: "The AI sales persona communicates through WhatsApp, voice calls, and email. It follows WWR's approved scripts and communication style while maintaining the conversation history for each prospect. This helps the system retain context when a prospect interacts through more than one channel."
       },
       {
-        q: "4. How Does the System Prioritise WWR's Business Centre Inventory?",
-        a: "When a commercial enquiry comes in, the system checks WWR's internal Business Centre inventory first. If a suitable internal option is available, it is prioritised before external broking options are considered. This helps WWR give its own commercial spaces priority in the lead-routing process."
+        q: "4. How Does the System Prioritize WWR's Business Centre Inventory?",
+        a: "When a commercial inquiry comes in, the system checks WWR's internal Business Centre inventory first. If a suitable internal option is available, it is prioritized before external broking options are considered. This helps WWR give its own commercial spaces priority in the lead-routing process."
       },
       {
         q: "5. How Does the 11-Touch Follow-Up Process Work?",

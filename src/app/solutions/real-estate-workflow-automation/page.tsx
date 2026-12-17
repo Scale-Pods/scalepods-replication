@@ -861,6 +861,9 @@ export default function RealEstateWorkflowAutomationPage() {
                       ) : null}
                       <span>{loading ? "Transmitting Requirements..." : "Book Free Audit"}</span>
                     </motion.button>
+                    <p style={{ fontSize: "11px", color: "var(--color-text-muted)", textAlign: "center", marginTop: "8px", marginBottom: 0 }}>
+                      Your data is secure. No spam. Ever.
+                    </p>
                   </div>
                 </form>
               )}

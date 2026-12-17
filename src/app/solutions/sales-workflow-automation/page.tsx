@@ -3293,7 +3293,7 @@ export default function SalesPodPage() {
               q: "How do sales and marketing automation work together?",
               a: (
                 <>
-                  Sales &amp; marketing automation connects marketing campaigns with sales follow-ups—allowing teams to share lead data, track engagement, close gaps between teams, and measure which activities drive conversions across the customer journey.
+                  Sales &amp; marketing automation connects marketing campaigns with sales follow-ups—allowing teams to share lead data, track engagement, close gaps between teams, and measure which activities drive conversions across the wider customer journey using connected sales &amp; marketing automation solutions.
                 </>
               )
             },

@@ -2150,6 +2150,9 @@ export default function MarketingWorkflowAutomationPage() {
                         <span>Configure My Pod</span>
                       )}
                     </motion.button>
+                    <p style={{ fontSize: "11px", color: "var(--color-text-muted)", textAlign: "center", marginTop: "8px", marginBottom: 0 }}>
+                      Your data is secure. No spam. Ever.
+                    </p>
                   </div>
 
                 </form>
@@ -2919,7 +2922,7 @@ export default function MarketingWorkflowAutomationPage() {
               q: "What is the difference between marketing automation software and marketing automation tools?",
               a: (
                 <>
-                  Marketing automation software usually refers to a comprehensive platform that manages multiple marketing activities, whereas automation tools for marketing often focus on specific tasks such as email, social media, or lead capture—such as automation tools for email marketing—or guide a team&apos;s marketing automation software evaluation.
+                  Marketing automation software usually refers to a comprehensive platform that manages multiple marketing activities, whereas automation tools for marketing often focus on specific tasks such as email, social media, or lead capture—such as automation tools for email marketing—or guide a team&apos;s marketing automation software comparison.
                 </>
               )
             },

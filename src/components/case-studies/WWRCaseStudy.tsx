@@ -24,19 +24,19 @@ interface WWRCaseStudyProps {
 const defaultFaqs = [
   {
     q: "1. What Is an AI Real Estate Sales Engine?",
-    a: "An AI real estate sales engine is a system that helps property businesses manage enquiries and sales conversations. It can capture leads from property portals, social media, websites, and WhatsApp. It can also respond to prospects, qualify their requirements, send follow-ups, and pass interested buyers to sales executives. For WWR Qatar, the system also connected these activities with Zoho CRM.",
+    a: "An AI real estate sales engine is a system that helps property businesses manage inquiries and sales conversations. It can capture leads from property portals, social media, websites, and WhatsApp. It can also respond to prospects, qualify their requirements, send follow-ups, and pass interested buyers to sales executives. For WWR Qatar, the system also connected these activities with Zoho CRM.",
   },
   {
     q: "2. How Does the System Capture Leads from Property Finder and Qatar Living?",
-    a: "The system collects enquiries from Property Finder, Qatar Living, Meta Ads, website forms, email, phone calls, and WhatsApp. It then organizes the lead information and creates a record in Zoho CRM within seconds. This reduces manual data entry and helps the sales team respond to new enquiries more quickly.",
+    a: "The system collects inquiries from Property Finder, Qatar Living, Meta Ads, website forms, email, phone calls, and WhatsApp. It then organizes the lead information and creates a record in Zoho CRM within seconds. This reduces manual data entry and helps the sales team respond to new inquiries more quickly.",
   },
   {
     q: "3. How Does the AI Sales Persona Handle Different Communication Channels?",
     a: "The AI sales persona communicates through WhatsApp, voice calls, and email. It follows WWR's approved scripts and communication style while maintaining the conversation history for each prospect. This helps the system retain context when a prospect interacts through more than one channel.",
   },
   {
-    q: "4. How Does the System Prioritise WWR's Business Centre Inventory?",
-    a: "When a commercial enquiry comes in, the system checks WWR's internal Business Centre inventory first. If a suitable internal option is available, it is prioritised before external broking options are considered. This helps WWR give its own commercial spaces priority in the lead-routing process.",
+    q: "4. How Does the System Prioritize WWR's Business Centre Inventory?",
+    a: "When a commercial inquiry comes in, the system checks WWR's internal Business Centre inventory first. If a suitable internal option is available, it is prioritized before external broking options are considered. This helps WWR give its own commercial spaces priority in the lead-routing process.",
   },
   {
     q: "5. How Does the 11-Touch Follow-Up Process Work?",
@@ -68,17 +68,17 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
     {
       step: "01",
       name: "Step 1: Capture the Lead",
-      desc: "The system collects enquiries from property portals, Meta Ads, website forms, email, phone calls, and WhatsApp.",
+      desc: "The system collects inquiries from property portals, Meta Ads, website forms, email, phone calls, and WhatsApp.",
     },
     {
       step: "02",
       name: "Step 2: Create the CRM Record",
-      desc: "A contact and deal record is created in Zoho CRM within seconds. The sales team no longer needs to enter every new enquiry manually.",
+      desc: "A contact and deal record is created in Zoho CRM within seconds. The sales team no longer needs to enter every new inquiry manually.",
     },
     {
       step: "03",
       name: "Step 3: Check Internal Inventory First",
-      desc: "Commercial enquiries are checked against WWR's own Business Centre inventory before external broking options are considered.",
+      desc: "Commercial inquiries are checked against WWR's own Business Centre inventory before external broking options are considered.",
     },
     {
       step: "04",
@@ -201,25 +201,25 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
           }}
         >
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Real estate enquiries can come from anywhere: property portals, social media campaigns, websites, phone calls, and WhatsApp. The challenge is not simply receiving these leads. It is responding quickly, keeping conversations organized, and following up before potential buyers lose interest.
+            Real estate inquiries can come from anywhere: property portals, social media campaigns, websites, phone calls, and WhatsApp. The challenge is not simply receiving these leads. It is responding quickly, keeping conversations organized, and following up before potential buyers lose interest.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            For World Wide Real Estate (WWR Qatar), managing enquiries across multiple channels was becoming increasingly difficult.
+            For World Wide Real Estate (WWR Qatar), managing inquiries across multiple channels was becoming increasingly difficult.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
             Sales representatives had to enter leads into Zoho CRM manually. Some WhatsApp conversations happened outside the company&apos;s central process. Calls went unanswered after business hours, and follow-ups were sometimes missed.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            The company also had a database of approx. 3,200–3,500 dormant leads that had not been contacted again. Meanwhile, enquiries for WWR&apos;s own Business Centre spaces were sometimes routed to external brokers before the company&apos;s inventory was considered.
+            The company also had a database of approx. 3,200–3,500 dormant leads that had not been contacted again. Meanwhile, inquiries for WWR&apos;s own Business Centre spaces were sometimes routed to external brokers before the company&apos;s inventory was considered.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
             ScalePods built an <strong>Always-On AI Sales Engine connected to Zoho CRM</strong> to bring these activities into one connected workflow.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            The system captures enquiries from different channels, responds to prospects, manages follow-ups, identifies serious buyers, and keeps CRM records updated. It also checks WWR&apos;s own Business Centre inventory before considering external broking options.
+            The system captures inquiries from different channels, responds to prospects, manages follow-ups, identifies serious buyers, and keeps CRM records updated. It also checks WWR&apos;s own Business Centre inventory before considering external broking options.
           </p>
           <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)", textAlign: "justify", textJustify: "inter-word" }}>
-            The result was a more connected sales process that could manage 140–160 daily outreach contacts, respond to new enquiries in under 45 seconds, and increase monthly qualified site visits by 34%.
+            The result was a more connected sales process that could manage 140–160 daily outreach contacts, respond to new inquiries in under 45 seconds, and increase monthly qualified site visits by 34%.
           </p>
         </div>
 
@@ -269,7 +269,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               Under 45s
             </div>
             <div style={{ fontSize: "14.5px", color: "var(--color-text-muted)", lineHeight: 1.4, maxWidth: "180px" }}>
-              Average response time for new inbound enquiries
+              Average response time for new inbound inquiries
             </div>
           </div>
 
@@ -341,10 +341,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
             }}
           >
             <li><strong style={{ color: "var(--color-text-bright)" }}>140–160 daily outreach contacts:</strong> Increased from fewer than 30 manual interactions per day.</li>
-            <li><strong style={{ color: "var(--color-text-bright)" }}>Under 45 seconds:</strong> Average response time for new inbound enquiries.</li>
+            <li><strong style={{ color: "var(--color-text-bright)" }}>Under 45 seconds:</strong> Average response time for new inbound inquiries.</li>
             <li><strong style={{ color: "var(--color-text-bright)" }}>3,200 dormant leads processed:</strong> Existing contacts brought back into the sales process.</li>
             <li><strong style={{ color: "var(--color-text-bright)" }}>18% re-engagement rate:</strong> Dormant leads returned to active conversations.</li>
-            <li><strong style={{ color: "var(--color-text-bright)" }}>6% progressed to qualified site visits:</strong> Dormant contacts moved towards active property visits.</li>
+            <li><strong style={{ color: "var(--color-text-bright)" }}>6% progressed to qualified site visits:</strong> Dormant contacts moved toward active property visits.</li>
             <li><strong style={{ color: "var(--color-text-bright)" }}>34% increase in qualified site visits:</strong> Monthly qualified site visits increased.</li>
           </ul>
         </div>
@@ -433,7 +433,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   textJustify: "inter-word",
                 }}
               >
-                “As WWR offers many services and multiple sources of leads across Qatar, having an automated sales system ensures our inquiries from Property Finder, Qatar Living, and WhatsApp are captured in real time, high-margin Business Centre inventory is prioritised, and qualified prospects are handed over directly to our sales executives.”
+                “As WWR offers many services and multiple sources of leads across Qatar, having an automated sales system ensures our inquiries from Property Finder, Qatar Living, and WhatsApp are captured in real time, high-margin Business Centre inventory is prioritized, and qualified prospects are handed over directly to our sales executives.”
               </blockquote>
             </div>
           </div>
@@ -469,7 +469,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 <a href="https://wwrqatar.com/" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-blue-mid)", textDecoration: "underline" }}>
                   WWR Qatar
                 </a>{" "}
-                is a property services company based in Doha, Qatar. Established in 2016, it provides residential and commercial real estate services in the country—handling enquiries across property portals, social campaigns, website forms, email, calls, and WhatsApp.
+                is a property services company based in Doha, Qatar. Established in 2016, it provides residential and commercial real estate services in the country—handling inquiries across property portals, social campaigns, website forms, email, calls, and WhatsApp.
               </p>
             </div>
 
@@ -580,13 +580,13 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 ))}
               </ul>
               <p style={{ fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                WWR receives enquiries through property portals, social media campaigns, website forms, email, phone calls, and WhatsApp.
+                WWR receives inquiries through property portals, social media campaigns, website forms, email, phone calls, and WhatsApp.
               </p>
               <p style={{ fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                 Managing these channels manually made it harder to respond quickly, maintain complete conversation histories, and ensure that every prospect received the right follow-up.
               </p>
               <p style={{ fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                ScalePods worked with WWR to build one connected sales system. The objective was to capture every enquiry, manage conversations, follow up consistently, and route qualified opportunities to the right sales executive.
+                ScalePods worked with WWR to build one connected sales system. The objective was to capture every inquiry, manage conversations, follow up consistently, and route qualified opportunities to the right sales executive.
               </p>
             </div>
 
@@ -653,7 +653,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
           </h2>
           <div style={{ display: "flex", flexDirection: "column", gap: "10px", fontSize: "16px", color: "var(--color-text-muted)", lineHeight: 1.65, marginBottom: "36px" }}>
             <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-              WWR received enquiries from several sources, but the process of managing those leads remained heavily manual.
+              WWR received inquiries from several sources, but the process of managing those leads remained heavily manual.
             </p>
             <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
               This created five major operational challenges.
@@ -678,7 +678,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   1. Leads Came from Different Sources and Had to Be Entered Manually
                 </h3>
                 <p style={{ fontSize: "13.5px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
-                  WWR received enquiries through:
+                  WWR received inquiries through:
                 </p>
                 <ul style={{ margin: 0, paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
                   <li>Property Finder.</li>
@@ -693,7 +693,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   Sales representatives had to collect lead information and enter it into Zoho CRM manually.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  This took time and increased the possibility of data-entry errors. It also meant that new enquiries were not always visible to the sales team immediately.
+                  This took time and increased the possibility of data-entry errors. It also meant that new inquiries were not always visible to the sales team immediately.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                   As the number of incoming leads increased, manual data entry became a bottleneck.
@@ -715,10 +715,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   CHALLENGE 02
                 </div>
                 <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
-                  2. Some Enquiries Were Handled Through Personal WhatsApp Chats
+                  2. Some Inquiries Were Handled Through Personal WhatsApp Chats
                 </h3>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  Some property portal enquiries moved directly into external WhatsApp conversations instead of remaining within WWR&apos;s central sales process.
+                  Some property portal inquiries moved directly into external WhatsApp conversations instead of remaining within WWR&apos;s central sales process.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                   This created gaps in visibility.
@@ -752,7 +752,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   Sales representatives could manage only around 5–10 manual calls per day.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  With a steady flow of new enquiries, it became difficult to follow up with every prospect while also handling existing conversations.
+                  With a steady flow of new inquiries, it became difficult to follow up with every prospect while also handling existing conversations.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                   At the same time, WWR had approximately 3,200–3,500 older leads that had not been contacted again.
@@ -786,10 +786,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   Property buyers do not always contact agencies during working hours.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  Some enquiries arrived late at night or during busy periods when sales representatives were already occupied.
+                  Some inquiries arrived late at night or during busy periods when sales representatives were already occupied.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  Without an always-on response process, these calls and enquiries could go unanswered.
+                  Without an always-on response process, these calls and inquiries could go unanswered.
                 </p>
                 <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                   Interested buyers might then approach another real estate agency in Doha.
@@ -821,10 +821,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                     WWR offers several services, including property broking, property management, and Business Centre spaces.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    However, the existing lead-routing process did not always prioritise the company&apos;s own Business Centre inventory.
+                    However, the existing lead-routing process did not always prioritize the company&apos;s own Business Centre inventory.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Some suitable commercial enquiries were passed to external brokers before WWR&apos;s internal spaces were considered.
+                    Some suitable commercial inquiries were passed to external brokers before WWR&apos;s internal spaces were considered.
                   </p>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     The company needed a clear routing rule: check its own inventory first, then consider external options where necessary.
@@ -862,7 +862,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               <Link href="/solutions/real-estate-workflow-automation" style={{ color: "var(--color-blue-mid)", fontWeight: 600, textDecoration: "underline" }}>
                 real estate automation engine
               </Link>
-              —to manage WWR&apos;s incoming enquiries, conversations, and follow-ups.
+              —to manage WWR&apos;s incoming inquiries, conversations, and follow-ups.
             </p>
             <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
               The system connects lead sources, AI-powered communication, automated outreach, and sales team handovers.
@@ -906,7 +906,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   Pillar 1: Bring All Lead Sources into One System
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  The first step was to bring enquiries from different channels into one connected process.
+                  The first step was to bring inquiries from different channels into one connected process.
                 </p>
                 <p style={{ fontSize: "14px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
                   The system captures leads from:
@@ -924,10 +924,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   Each new lead is organized and added to Zoho CRM within seconds.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  This removes the need for sales representatives to download enquiry details and enter them manually.
+                  This removes the need for sales representatives to download inquiry details and enter them manually.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  It also gives the team a more complete view of incoming leads, regardless of where the enquiry originated.
+                  It also gives the team a more complete view of incoming leads, regardless of where the inquiry originated.
                 </p>
                 <p style={{ fontSize: "14px", fontWeight: 700, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
                   What this improved
@@ -936,7 +936,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   <li>Less manual data entry.</li>
                   <li>Faster lead capture.</li>
                   <li>Fewer opportunities for data-entry errors.</li>
-                  <li>Better visibility across enquiry sources.</li>
+                  <li>Better visibility across inquiry sources.</li>
                   <li>A more organized starting point for every sales conversation.</li>
                 </ul>
               </div>
@@ -1013,7 +1013,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   Pillar 3: Give WWR&apos;s Business Centre Inventory First Priority
                 </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  Not every commercial enquiry needs to go to an external broker.
+                  Not every commercial inquiry needs to go to an external broker.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                   When the system receives a commercial requirement, it checks WWR&apos;s own Business Centre inventory first.
@@ -1025,14 +1025,14 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   Only after checking the internal inventory does the workflow consider external broking options.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  This creates a clearer process for handling commercial enquiries and helps WWR prioritise its own suitable spaces.
+                  This creates a clearer process for handling commercial inquiries and helps WWR prioritize its own suitable spaces.
                 </p>
                 <p style={{ fontSize: "14px", fontWeight: 700, color: "var(--color-text-bright)", margin: "4px 0 0" }}>
                   What this improved
                 </p>
                 <ul style={{ margin: 0, paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px", fontSize: "14px", color: "var(--color-text-muted)", listStyleType: "disc" }}>
                   <li>Internal Business Centre inventory gets priority.</li>
-                  <li>Suitable commercial enquiries are handled through a defined process.</li>
+                  <li>Suitable commercial inquiries are handled through a defined process.</li>
                   <li>Fewer suitable opportunities are passed to external brokers prematurely.</li>
                   <li>Commercial lead routing follows clear rules.</li>
                 </ul>
@@ -1116,7 +1116,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                   Rather than leaving those contacts untouched, ScalePods created a structured process to reach them again.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  The system divided the dormant leads into groups and prepared personalised follow-up messages for each segment.
+                  The system divided the dormant leads into groups and prepared personalized follow-up messages for each segment.
                 </p>
                 <p style={{ fontSize: "14px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
                   During the initial rollout:
@@ -1345,10 +1345,10 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 Under 45 Seconds for New Lead Responses
               </h3>
               <div style={{ fontSize: "13px", fontWeight: 600, color: "var(--color-blue-mid)" }}>
-                Faster responses to buyer enquiries
+                Faster responses to buyer inquiries
               </div>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                New enquiries from Property Finder, Qatar Living, WhatsApp, and website forms received an average response in under 45 seconds.
+                New inquiries from Property Finder, Qatar Living, WhatsApp, and website forms received an average response in under 45 seconds.
               </p>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
                 This helped WWR connect with potential buyers while their interest was still active.
@@ -1411,7 +1411,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 With faster responses, regular follow-ups, and better lead qualification, monthly qualified site visits for high-margin properties increased by 34%.
               </p>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                This helped WWR move more prospects from an initial enquiry towards an actual property visit.
+                This helped WWR move more prospects from an initial inquiry toward an actual property visit.
               </p>
             </div>
           </div>
@@ -1439,7 +1439,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
               WWR considered standard chatbots and basic CRM integrations before choosing ScalePods.
             </p>
             <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-              The company needed more than an automatic reply tool. It needed a connected sales process that could manage enquiries, conversations, follow-ups, and handovers.
+              The company needed more than an automatic reply tool. It needed a connected sales process that could manage inquiries, conversations, follow-ups, and handovers.
             </p>
             <p style={{ margin: 0, fontWeight: 500, color: "var(--color-text-bright)" }}>
               Three elements made the difference.
@@ -1476,7 +1476,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 The system checks internal Business Centre spaces before considering external broking options.
               </p>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                This helps WWR prioritise suitable internal inventory and manage commercial opportunities through a clear routing process.
+                This helps WWR prioritize suitable internal inventory and manage commercial opportunities through a clear routing process.
               </p>
             </div>
 
@@ -1488,7 +1488,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 3. AI Handles Routine Work, People Handle Important Conversations
               </h3>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
-                The AI manages initial enquiries, routine follow-ups, and dormant lead reactivation.
+                The AI manages initial inquiries, routine follow-ups, and dormant lead reactivation.
               </p>
               <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0 }}>
                 When a prospect shows serious interest, the system passes the conversation to a designated sales executive.
@@ -1538,13 +1538,13 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
           </h2>
           <div style={{ display: "flex", flexDirection: "column", gap: "12px", fontSize: "15px", color: "var(--color-text-muted)", maxWidth: "680px", lineHeight: 1.65 }}>
             <p style={{ margin: 0 }}>
-              Real estate teams receive enquiries from property portals, social media, websites, phone calls, and WhatsApp.
+              Real estate teams receive inquiries from property portals, social media, websites, phone calls, and WhatsApp.
             </p>
             <p style={{ margin: 0 }}>
               Managing every lead manually can slow down responses, create gaps in follow-ups, and leave valuable opportunities untouched.
             </p>
             <p style={{ margin: 0 }}>
-              ScalePods builds connected AI sales systems that capture enquiries, qualify prospects, manage follow-ups, and keep CRM records updated.
+              ScalePods builds connected AI sales systems that capture inquiries, qualify prospects, manage follow-ups, and keep CRM records updated.
             </p>
             <p style={{ margin: 0 }}>
               Whether you want to respond faster, reactivate old leads, or improve your sales team&apos;s daily workflow, we can help design a system around the way your agency operates.

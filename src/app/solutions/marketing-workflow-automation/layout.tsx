@@ -106,7 +106,7 @@ const marketingSchema = buildSolutionSchemaGraph({
     },
     {
       q: "What is the difference between marketing automation software and marketing automation tools?",
-      a: "Marketing automation software usually refers to a comprehensive platform that manages multiple marketing activities, whereas automation tools for marketing often focus on specific tasks such as email, social media, or lead capture—such as automation tools for email marketing—or guide a team's marketing automation software evaluation.",
+      a: "Marketing automation software usually refers to a comprehensive platform that manages multiple marketing activities, whereas automation tools for marketing often focus on specific tasks such as email, social media, or lead capture—such as automation tools for email marketing—or guide a team's marketing automation software comparison.",
     },
     {
       q: "How can businesses automate social media?",

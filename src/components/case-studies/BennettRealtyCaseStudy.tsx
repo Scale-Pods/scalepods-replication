@@ -1083,7 +1083,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                     Integrated Functionality
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Many firms use separate spreadsheets, CRMs, and tools to manage daily work, splitting key details across many places. ScalePods links these tasks in one system, giving Bennett Realty a clearer view of client queries, property deals, and other business tasks. When choosing{" "}
+                    Many firms use separate spreadsheets, CRMs, and tools to manage daily work, splitting key details across many places and making work harder to track. ScalePods links these tasks in one system, giving Bennett Realty a clearer view of client queries, property deals, and other business tasks. When choosing{" "}
                     <Link href="/resources/case-studies/ryan-schwartz-fub-crm-automation" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                       CRM tools for real estate
                     </Link>

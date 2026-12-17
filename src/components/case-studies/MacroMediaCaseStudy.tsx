@@ -28,11 +28,11 @@ const defaultFaqs = [
   },
   {
     q: "3) How does Macro Studio enable multi-location team coordination?",
-    a: "Macro Studio employs a common cloud database. If an authorised team member makes process edits, other current users can then view these in under 2 seconds. This facilitates effective multi-location coordination as team members can all access the same information.",
+    a: "Macro Studio employs a common cloud database. If an authorized team member makes process edits, other current users can then view these in under 2 seconds. This facilitates effective multi-location coordination as team members can all access the same information.",
   },
   {
     q: "4) How does Macro Studio ensure data security?",
-    a: "It utilizes Clerk to provide a secure login and RBAC. Only those with an authorised company email address can log in. Furthermore, the Edit and View roles determine who can edit and who can merely review data.",
+    a: "It utilizes Clerk to provide a secure login and RBAC. Only those with an authorized company email address can log in. Furthermore, the Edit and View roles determine who can edit and who can merely review data.",
   },
   {
     q: "5) How was process ownership enhanced following Macro Studio’s implementation?",
@@ -40,11 +40,11 @@ const defaultFaqs = [
   },
   {
     q: "6) What was ScalePods’ methodology for enhancing MACRO’s finance function?",
-    a: "Initially, ScalePods developed the Macro Studio application and cloud database. It then implemented secure authorisation and roles. Real-time process updates were also introduced. This thus provided a robust foundation for future automated functions including approvals and alerts.",
+    a: "Initially, ScalePods developed the Macro Studio application and cloud database. It then implemented secure authorization and roles. Real-time process updates were also introduced. This thus provided a robust foundation for future automated functions including approvals and alerts.",
   },
   {
     q: "7) How did ScalePods assist MACRO?",
-    a: "ScalePods converted MACRO’s individual HTML finance file into a multi-user online application – Macro Studio. The system therefore enhanced team coordination, ensured secure authorisation, and clarified process ownership. Coordination time was also reduced by around 30%.",
+    a: "ScalePods converted MACRO’s individual HTML finance file into a multi-user online application – Macro Studio. The system therefore enhanced team coordination, ensured secure authorization, and clarified process ownership. Coordination time was also reduced by around 30%.",
   },
   {
     q: "8) Can workflow automation support multi-location finance functions?",
@@ -159,10 +159,10 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
             As well as producing financial reports, people working within finance must be able to organize and coordinate, and communicate effectively so that everybody understands what needs to be done.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            MACRO Media used a single HTML file to co-ordinate their finance processes and procedures.
+            MACRO Media used a single HTML file to coordinate their finance processes and procedures.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-            Whilst this initially worked well, there was a key issue – it was created for individual use only.
+            While this initially worked well, there was a key issue – it was created for individual use only.
           </p>
           <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
             Team members located in Los Angeles and the Philippines were unable to see each other&apos;s work immediately. People had to physically pass on updated versions of the file, which was time-consuming and affected team coordination.
@@ -548,7 +548,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                 ScalePods worked alongside MACRO&apos;s finance leaders to further develop their finance coordination.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                The aim was to devise a secure location where staff could access procedures and co-ordinate processes. This would also allow managers to monitor progress.
+                The aim was to devise a secure location where staff could access procedures and coordinate processes. This would also allow managers to monitor progress.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                 ScalePods developed Macro Studio for MACRO.
@@ -796,7 +796,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     solution and incorporated a cloud database.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    MACRO therefore had a unified system in which to co-ordinate its finance function.
+                    MACRO therefore had a unified system in which to coordinate its finance function.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     This is one way to automate business operations and make it easier for teams to manage their daily work.
@@ -830,7 +830,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     1) A cloud database was introduced so that team members could access common data
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Previously, information had been held locally on individuals&apos; computers. ScalePods relocated this data to a cloud database. Authorised team members were thereby able to access common data.
+                    Previously, information had been held locally on individuals&apos; computers. ScalePods relocated this data to a cloud database. Authorized team members were thereby able to access common data.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     If a user edited a process, other current users could then see the update in less than 2 seconds.
@@ -856,7 +856,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                     2) A secure login facility was introduced to regulate team member access
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    As the previous finance file had not contained a function log, ScalePods implemented Clerk. This enabled authorised access to Macro Studio and introduced role-based access control (RBAC), so that team members only have access that is appropriate for their role.
+                    As the previous finance file had not contained a function log, ScalePods implemented Clerk. This enabled authorized access to Macro Studio and introduced role-based access control (RBAC), so that team members only have access that is appropriate for their role.
                   </p>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                     Just those team members whose email address was recognized by the company were permitted to log in.
@@ -1023,12 +1023,12 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
             {/* 7 Steps Horizontal/Grid Cards */}
             <div className="grid grid-cols-1 md:grid-cols-7 gap-3 mb-8">
               {[
-                { num: "01", name: "Log in", desc: "Team members log in using their authorised company email address." },
+                { num: "01", name: "Log in", desc: "Team members log in using their authorized company email address." },
                 { num: "02", name: "Access", desc: "Staff then access the common work guide and monthly close tracker." },
                 { num: "03", name: "Allocate", desc: "Process owners and deadlines can be defined." },
                 { num: "04", name: "Edit", desc: "Members of staff can edit process status and progress." },
                 { num: "05", name: "Synchronise", desc: "Other current users can view process edits in less than 2 seconds." },
-                { num: "06", name: "Co-ordinate", desc: "Team members in Los Angeles and the Philippines can therefore co-ordinate using common data." },
+                { num: "06", name: "Coordinate", desc: "Team members in Los Angeles and the Philippines can therefore coordinate using common data." },
                 { num: "07", name: "Extend", desc: "The system can then be further developed to introduce additional automated functions such as approvals and alerts." },
               ].map((step) => (
                 <div key={step.num} className="premium-card" style={{ padding: "16px 12px", textAlign: "center" }}>
@@ -1198,7 +1198,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               {/* Result 6 */}
               <div className="premium-card" style={{ padding: "28px" }}>
                 <div style={{ fontSize: "26px", fontWeight: 700, color: "var(--color-blue-mid)", marginBottom: "8px", lineHeight: 1.2 }}>
-                  Authorised access
+                  Authorized access
                 </div>
                 <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", marginBottom: "8px" }}>
                   Improved data security
@@ -1234,7 +1234,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                   Why ScalePods? Developing a Suitable System
                 </h2>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  Whilst MACRO did not require additional spreadsheets or an advanced finance file, it did require a collaborative system which could support its multi-location finance function.
+                  While MACRO did not require additional spreadsheets or an advanced finance file, it did require a collaborative system which could support its multi-location finance function.
                 </p>
                 <p style={{ fontSize: "14px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
                   ScalePods concentrated on:
@@ -1252,13 +1252,13 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
                   }}
                 >
                   <li>Real-time data sharing:</li>
-                  <li>Secure authorisation:</li>
+                  <li>Secure authorization:</li>
                   <li>Fast process updates:</li>
                   <li>Defining process owners:</li>
                   <li>And enhanced progress monitoring for managers.</li>
                 </ul>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                  By optimising MACRO&apos;s previous finance file, ScalePods enabled the company to shift away from using individual files and from manually updating processes.
+                  By optimizing MACRO&apos;s previous finance file, ScalePods enabled the company to shift away from using individual files and from manually updating processes.
                 </p>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                   This is the essence of business operations automation. It enables firms to improve existing operations without increasing complexity.
@@ -1334,13 +1334,13 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               }}
             >
               <p style={{ margin: 0 }}>
-                Whilst a basic file may suffice for processes undertaken by an individual, effective multi-person coordination, along with data security, requires a more sophisticated solution than a single file.
+                While a basic file may suffice for processes undertaken by an individual, effective multi-person coordination, along with data security, requires a more sophisticated solution than a single file.
               </p>
               <p style={{ margin: 0 }}>
                 ScalePods develops bespoke applications and workflows to suit how businesses operate.
               </p>
               <p style={{ margin: 0 }}>
-                We support teams to minimise manual labour by providing collaborative environments, secure authorisation, and interlinked systems.
+                We support teams to minimize manual labor by providing collaborative environments, secure authorization, and interlinked systems.
               </p>
               <p style={{ margin: 0 }}>
                 Our{" "}

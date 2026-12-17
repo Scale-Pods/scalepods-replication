@@ -40,7 +40,7 @@ const defaultFaqs = [
   },
   {
     q: "6. What Tools Were Used in the Lead Generation Tool?",
-    a: "The project used several tools: Unipile (managed LinkedIn activity), Pipedrive CRM (stored lead and qualification details), Calendly (allowed clinics to book appointments), a central sheet (set the areas and clinic types to target and stored input details), and AI models (helped personalise messages, classify replies, and qualify leads). Together, these tools connected lead generation, follow-ups, qualification, and CRM updates.",
+    a: "The project used several tools: Unipile (managed LinkedIn activity), Pipedrive CRM (stored lead and qualification details), Calendly (allowed clinics to book appointments), a central sheet (set the areas and clinic types to target and stored input details), and AI models (helped personalize messages, classify replies, and qualify leads). Together, these tools connected lead generation, follow-ups, qualification, and CRM updates.",
   },
   {
     q: "7. Can This Lead Generation Tool Be Used in More Areas?",
@@ -719,7 +719,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                     <div style={{ position: "relative", width: "100%", height: "260px", borderRadius: "12px", overflow: "hidden" }}>
                       <Image
                         src="/images/case-studies/miguel/engine-02-personalise-outreach.webp"
-                        alt="A graphical workflow showing an AI icon automatically generating a personalised email or text document."
+                        alt="A graphical workflow showing an AI icon automatically generating a personalized email or text document."
                         fill
                         sizes="(max-width: 768px) 100vw, 450px"
                         style={{ objectFit: "cover" }}
@@ -732,7 +732,7 @@ export default function MiguelCaseStudy({ faqs }: MiguelCaseStudyProps) {
                         ENGINE 02
                       </span>
                       <h3 style={{ fontSize: "22px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                        Engine 02: Personalised Messages Reviewed by People
+                        Engine 02: Personalized Messages Reviewed by People
                       </h3>
                     </div>
                     <p style={{ fontSize: "15px", color: "var(--color-text-muted)", lineHeight: 1.7, margin: 0 }}>

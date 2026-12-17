@@ -23,11 +23,11 @@ interface LootahProps {
 const defaultFaqs = [
   {
     q: "1. What is procurement automation?",
-    a: "Procurement automation employs technology to automate and manage procurement procedures. These can include purchase order processing, supplier data handling, price analysis, reporting, and auditing. It can therefore help organizations further minimise manual effort and better manage procurement data.",
+    a: "Procurement automation employs technology to automate and manage procurement procedures. These can include purchase order processing, supplier data handling, price analysis, reporting, and auditing. It can therefore help organizations further minimize manual effort and better manage procurement data.",
   },
   {
     q: "2. How did ScalePods achieve a 95% time saving on Lootah’s purchase order processing?",
-    a: "ScalePods deployed a 3-stage ‘Smart Import’ procedure. Staff can paste original purchase order data into the platform. Columns and data are then automatically aligned, and data is subsequently categorised as new, updated, and/or aligned. Batches can be processed in under 2 minutes, as opposed to the former 30–45 minutes.",
+    a: "ScalePods deployed a 3-stage ‘Smart Import’ procedure. Staff can paste original purchase order data into the platform. Columns and data are then automatically aligned, and data is subsequently categorized as new, updated, and/or aligned. Batches can be processed in under 2 minutes, as opposed to the former 30–45 minutes.",
   },
   {
     q: "3. How does automated supplier pricing analysis work?",
@@ -39,7 +39,7 @@ const defaultFaqs = [
   },
   {
     q: "5. How does procurement automation improve data visibility?",
-    a: "A centralised procurement dashboard is utilized to collate key procurement data. Senior management can then analyze statistics such as total procurement expenditure, current suppliers, and purchase order line items. Unlike previously, they no longer have to await manually generated reports to obtain this information.",
+    a: "A centralized procurement dashboard is utilized to collate key procurement data. Senior management can then analyze statistics such as total procurement expenditure, current suppliers, and purchase order line items. Unlike previously, they no longer have to await manually generated reports to obtain this information.",
   },
   {
     q: "6. Why is an audit function important?",
@@ -660,7 +660,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               <ul style={listStyle}>
                 <li>Procurement data.</li>
                 <li>Supplier and material data.</li>
-                <li>Automated data alignment and categorisation.</li>
+                <li>Automated data alignment and categorization.</li>
                 <li>Procurement analysis.</li>
                 <li>Executive reporting.</li>
                 <li>Access controls.</li>
@@ -678,7 +678,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               </p>
             </div>
 
-            {/* Solution Block 1: Centralised data */}
+            {/* Solution Block 1: Centralized data */}
             <div className="premium-card" style={{ padding: "32px", marginBottom: "32px" }}>
               <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
                 <div className="md:col-span-6" style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
@@ -686,10 +686,10 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <Workflow style={{ width: "32px", height: "32px" }} />
                   </div>
                   <h3 style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>
-                    1. Centralised data
+                    1. Centralized data
                   </h3>
                   <p style={{ fontSize: "14px", color: "var(--color-text-muted)", lineHeight: 1.6, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Staff can open one central place for buying data. Instead of switching between many spreadsheets, staff can check all data in one place. Standardisation was implemented for:
+                    Staff can open one central place for buying data. Instead of switching between many spreadsheets, staff can check all data in one place. Standardization was implemented for:
                   </p>
                   <ul style={cardListStyle}>
                     <li>The input of purchase order data.</li>
@@ -744,15 +744,15 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                       <strong style={{ color: "var(--color-text-bright)" }}>Stage 2 – Smart Align:</strong> Columns and data are automatically aligned with relevant existing data. New data is also compared against historic procurement data. This assists staff to recognize data modifications and enables better data governance.
                     </li>
                     <li style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.5 }}>
-                      <strong style={{ color: "var(--color-text-bright)" }}>Stage 3 – Categorise:</strong> New data is categorised as either <strong>New</strong> (it has not been seen previously), <strong>Updated</strong> (existing data has been altered), or <strong>Aligned</strong> (it corresponds to existing data).
+                      <strong style={{ color: "var(--color-text-bright)" }}>Stage 3 – Categorize:</strong> New data is categorized as either <strong>New</strong> (it has not been seen previously), <strong>Updated</strong> (existing data has been altered), or <strong>Aligned</strong> (it corresponds to existing data).
                     </li>
                   </ul>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Overall, batches can be processed in under 2 minutes. This equates to an approximate 95% time saving on the former 30–45 minute procedure. Less manual effort is required, and staff can more readily access well-structured procurement data. This is one example of intelligent process automation and{" "}
+                    Overall, batches can be processed in under 2 minutes. This equates to an approximate 95% time saving on the former 30–45 minute procedure. Less manual effort is required, and staff can more readily access well-structured procurement data. This is one example of intelligent process automation—where technology helps organize information and reduce repetitive work—alongside{" "}
                     <Link href="/resources/blog/business-process-automation-ai-replace-manual-workflows" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                       AI business process automation
                     </Link>{" "}
-                    supporting day-to-day procurement activities.
+                    and business process automation tools supporting day-to-day procurement activities.
                   </p>
                 </div>
               </div>
@@ -829,11 +829,11 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     <li>Purchase order line items.</li>
                   </ul>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Daily, monthly, and annual data are also shown. Staff see live buying data right away instead of waiting for manual reports. Fast visibility like this is a major win for supply chain and report automation and demonstrates how{" "}
+                    Daily, monthly, and annual data are also shown. Staff see live buying data right away instead of waiting for manual reports. Further, this assists discussion around supplier behavior, procurement, and material pricing. Fast visibility like this is a major win for supply chain and report automation and demonstrates how{" "}
                     <Link href="/resources/blog/5-ways-ai-assistants-transforming-operations" style={{ color: "var(--color-blue-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                       business AI solutions
                     </Link>{" "}
-                    and AI and manufacturing data connectivity support management oversight.
+                    and AI and manufacturing data connectivity improve visibility across production and supply lines while supporting reporting and management oversight.
                   </p>
                 </div>
               </div>
@@ -888,7 +888,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     </h3>
                   </div>
                   <p style={{ fontSize: "13px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Procurement data is frequently amended—such as supplier pricing, purchase orders, or materials data. Within the platform, an AI-based audit function monitors and logs data and alignment amendments. Staff can thereby establish:
+                    Procurement data is frequently amended—such as supplier pricing, purchase orders, or materials data. Without an accurate audit function, it can be difficult to analyze why data may differ. Within the platform, an AI-based audit function monitors and logs data and alignment amendments. Staff can thereby establish:
                   </p>
                   <ul style={cardListStyle}>
                     <li>What data was amended.</li>
@@ -961,7 +961,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               {[
                 { step: "01", title: "1. Input", desc: "Original data on purchase orders, suppliers, and materials is input." },
                 { step: "02", title: "2. Align", desc: "New columns and data are aligned with extant data." },
-                { step: "03", title: "3. Categorise", desc: "Data is labelled as new, updated, or aligned." },
+                { step: "03", title: "3. Categorize", desc: "Data is labeled as new, updated, or aligned." },
                 { step: "04", title: "4. Analyze", desc: "Supplier pricing and procurement data are analyzed to recognize any alterations." },
                 { step: "05", title: "5. Highlight", desc: "Multi-Change Item and High Price Variance Analysis identify data that may require further analysis." },
                 { step: "06", title: "6. Report", desc: "Key procurement data – including total expenditure, current suppliers and purchase order line items – is shown on the executive dashboard." },
@@ -1046,7 +1046,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 textJustify: "inter-word",
               }}
             >
-              Implementing a centralised procurement automation solution in place of individual spreadsheets enabled the Lootah Group of Companies to both enhance and increase the visibility of their procurement functioning.
+              Implementing a centralized procurement automation solution in place of individual spreadsheets enabled the Lootah Group of Companies to both enhance and increase the visibility of their procurement functioning.
             </p>
             <p style={{ fontSize: "16px", fontWeight: 600, color: "var(--color-text-bright)", marginBottom: "24px" }}>
               Benefits included:
@@ -1108,7 +1108,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                     Improved data governance
                   </h3>
                   <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                    Enhanced via Admin/Editor/Viewer access controls and the audit function. Whilst faster data input was a major benefit, staff were also better enabled to collate, recognize data variations, and control data access for the correct personnel.
+                    Enhanced via Admin/Editor/Viewer access controls and the audit function. While faster data input was a major benefit, staff were also better enabled to collate, recognize data variations, and control data access for the correct personnel.
                   </p>
                 </div>
               </div>
@@ -1155,7 +1155,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
                 Although spreadsheets can be a good way of structuring data, as organizations develop, it can become increasingly difficult to effectively manage extensive procurement data contained within separate spreadsheets.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
-                ScalePods designs workflows according to how businesses operate. In the Lootah Group of Companies’ case, this involved integration of purchase order input, supplier pricing analysis, procurement analysis, reporting, and auditing within a centralised platform. Value was added by resolving genuine business issues, rather than simply adding new software.
+                ScalePods designs workflows according to how businesses operate. In the Lootah Group of Companies’ case, this involved integration of purchase order input, supplier pricing analysis, procurement analysis, reporting, and auditing within a centralized platform. Value was added by resolving genuine business issues, rather than simply adding new software.
               </p>
               <p style={{ margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                 For organizations looking to improve other business processes, automation tools for business can help connect routine tasks and information. ScalePods provides solutions for businesses looking to automate business operations and improve the way their teams work.

@@ -2005,7 +2005,7 @@ export default function OperationsWorkflowAutomationPage() {
             <Link href="/resources/blog/business-process-automation-ai-replace-manual-workflows" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
               business process automation
             </Link>{" "}
-            audit lifecycle—checking purchase records, sales invoices, and material quality certificates across teams, as seen in{" "}
+            audit lifecycle—checking purchase records, sales invoices, and material quality certificates across teams to help teams make decisions across transactions, as seen in{" "}
             <Link href="/resources/case-studies/lootah-group-procurement-workflow-automation" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
               Lootah Group procurement workflows
             </Link>{" "}
