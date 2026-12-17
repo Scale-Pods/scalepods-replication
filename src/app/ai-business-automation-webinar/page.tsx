@@ -882,22 +882,24 @@ export default function WebinarPage() {
               const isOpen = openFaq === index;
               return (
                 <div key={index} className="wb-faq-row">
-                  <button
-                    onClick={() => toggleFaq(index)}
-                    className="wb-faq-btn"
-                    aria-expanded={isOpen}
-                  >
-                    <span>{faq.q}</span>
-                    <ChevronDown
-                      size={20}
-                      style={{
-                        transform: isOpen ? "rotate(180deg)" : "rotate(0deg)",
-                        transition: "transform 0.25s ease",
-                        color: isOpen ? "#48DD83" : "var(--wb-text-muted)",
-                        flexShrink: 0,
-                      }}
-                    />
-                  </button>
+                  <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+                    <button
+                      onClick={() => toggleFaq(index)}
+                      className="wb-faq-btn"
+                      aria-expanded={isOpen}
+                    >
+                      <span>{faq.q}</span>
+                      <ChevronDown
+                        size={20}
+                        style={{
+                          transform: isOpen ? "rotate(180deg)" : "rotate(0deg)",
+                          transition: "transform 0.25s ease",
+                          color: isOpen ? "#48DD83" : "var(--wb-text-muted)",
+                          flexShrink: 0,
+                        }}
+                      />
+                    </button>
+                  </h3>
                   {isOpen && (
                     <div className="wb-faq-answer">
                       {faq.a}

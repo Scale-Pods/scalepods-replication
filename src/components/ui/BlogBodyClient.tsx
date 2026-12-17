@@ -16,6 +16,8 @@ interface AccordionItem {
 
 interface BlogSection {
   heading: string;
+  headingLevel?: 2 | 3 | 4;
+  accordionLevel?: 3 | 4;
   body: string;
   image?: string;
   imageLight?: string;
@@ -270,6 +272,56 @@ interface BlogBodyClientProps {
   ctaUrl?: string;
 }
 
+function renderBodyHeading(
+  key: number,
+  tag: "h2" | "h3" | "h4",
+  content: string
+) {
+  const HeadingTag = tag;
+  const stylesByTag = {
+    h2: {
+      fontSize: "24px",
+      lineHeight: 1.3,
+      letterSpacing: "-0.01em",
+      marginTop: "28px",
+      marginBottom: "10px",
+    },
+    h3: {
+      fontSize: "20px",
+      lineHeight: 1.4,
+      letterSpacing: undefined,
+      marginTop: "24px",
+      marginBottom: "8px",
+    },
+    h4: {
+      fontSize: "17px",
+      lineHeight: 1.4,
+      letterSpacing: undefined,
+      marginTop: "18px",
+      marginBottom: "6px",
+    },
+  }[tag];
+
+  return (
+    <HeadingTag
+      key={key}
+      style={{
+        fontFamily: "var(--font-inter), sans-serif",
+        fontSize: stylesByTag.fontSize,
+        fontWeight: 700,
+        color: "var(--color-text-bright)",
+        lineHeight: stylesByTag.lineHeight,
+        letterSpacing: stylesByTag.letterSpacing,
+        textAlign: "left",
+        marginTop: stylesByTag.marginTop,
+        marginBottom: stylesByTag.marginBottom,
+      }}
+    >
+      {parseMarkdownInline(content)}
+    </HeadingTag>
+  );
+}
+
 function renderBodyContent(body: string, hasFooter: boolean) {
   const lines = body.split("\n").map(l => l.trim()).filter(Boolean);
   if (lines.length === 0) return null;
@@ -277,30 +329,31 @@ function renderBodyContent(body: string, hasFooter: boolean) {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "16px", width: "100%", marginBottom: hasFooter ? "24px" : "0" }}>
       {lines.map((line, idx) => {
-        const isH3 = line.startsWith("### ") || line.startsWith("## ") || (line.startsWith("**") && line.endsWith("**") && line.length < 90);
+        // Clamp any external CMS #####/###### to H4 since only H1-H4 headings are used
+        const isH4 = /^#{4,6}\s/.test(line);
+        const isH3Markdown = line.startsWith("### ");
+        const isH2Markdown = line.startsWith("## ");
+        const isBoldHeading =
+          line.startsWith("**") &&
+          line.endsWith("**") &&
+          line.length < 90 &&
+          !line.slice(2, -2).trim().endsWith(".");
         const isBullet = line.startsWith("•") || line.startsWith("- ") || (line.startsWith("* ") && !line.startsWith("**"));
-        const isStep = line.startsWith("Step ") || /^\d+\.\s/.test(line) || line.startsWith("💡 Example:") || line.startsWith("✅ Result:");
+        const isStepHeading = line.startsWith("Step ");
+        const isCallout = line.startsWith("💡 Example:") || line.startsWith("✅ Result:");
         const isHighlight = line.startsWith("✅") || line.startsWith("💡");
         
-        if (isH3) {
-          const cleanLine = line.replace(/^#{2,3}\s*/, "").replace(/^\*\*/, "").replace(/\*\*$/, "");
-          return (
-            <h3
-              key={idx}
-              style={{
-                fontFamily: "var(--font-inter), sans-serif",
-                fontSize: "20px",
-                fontWeight: 700,
-                color: "var(--color-text-bright)",
-                lineHeight: 1.4,
-                textAlign: "left",
-                marginTop: "24px",
-                marginBottom: "8px"
-              }}
-            >
-              {parseMarkdownInline(cleanLine)}
-            </h3>
-          );
+        if (isH4) {
+          return renderBodyHeading(idx, "h4", line.replace(/^#{4,6}\s*/, ""));
+        }
+
+        if (isH3Markdown || isBoldHeading) {
+          const cleanLine = line.replace(/^#{3}\s*/, "").replace(/^\*\*/, "").replace(/\*\*$/, "");
+          return renderBodyHeading(idx, "h3", cleanLine);
+        }
+
+        if (isH2Markdown) {
+          return renderBodyHeading(idx, "h2", line.replace(/^##\s*/, ""));
         }
         
         if (isBullet) {
@@ -419,7 +472,7 @@ function renderBodyContent(body: string, hasFooter: boolean) {
           );
         }
         
-        if (isStep) {
+        if (isStepHeading) {
           return (
             <h3
               key={idx}
@@ -436,6 +489,25 @@ function renderBodyContent(body: string, hasFooter: boolean) {
             >
               {parseMarkdownInline(line)}
             </h3>
+          );
+        }
+
+        if (isCallout) {
+          return (
+            <p
+              key={idx}
+              style={{
+                fontFamily: "var(--font-inter), sans-serif",
+                fontSize: "16px",
+                fontWeight: 600,
+                color: "var(--color-text-bright)",
+                lineHeight: 1.6,
+                textAlign: "left",
+                margin: "8px 0 4px 0"
+              }}
+            >
+              {parseMarkdownInline(line)}
+            </p>
           );
         }
         
@@ -946,7 +1018,7 @@ export default function BlogBodyClient({
             boxShadow: isDark ? "0 10px 30px rgba(0, 0, 0, 0.4)" : "0 10px 30px rgba(15, 23, 42, 0.05)"
           }}>
             <span style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-green)", letterSpacing: "0.05em", textTransform: "uppercase" }}>People Challenge</span>
-            <h4 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Resistance to change is the biggest barrier.</h4>
+            <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Resistance to change is the biggest barrier.</h3>
             <p style={{ fontSize: "13px", color: "var(--color-text-muted)", margin: 0, lineHeight: 1.6 }}>
               70% of HR transformation projects fail due to poor change management, not technology. Clear communication and structured training cut resistance.
             </p>
@@ -976,7 +1048,7 @@ export default function BlogBodyClient({
             boxShadow: isDark ? "0 10px 30px rgba(0, 0, 0, 0.4)" : "0 10px 30px rgba(15, 23, 42, 0.05)"
           }}>
             <span style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-blue-mid)", letterSpacing: "0.05em", textTransform: "uppercase" }}>Data Challenge</span>
-            <h4 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Dirty data derails migrations and automation.</h4>
+            <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Dirty data derails migrations and automation.</h3>
             <p style={{ fontSize: "13px", color: "var(--color-text-muted)", margin: 0, lineHeight: 1.6 }}>
               Organisations with poor data hygiene spend 3x longer on system migrations. Cleaning and standardising records cuts go-live delays significantly.
             </p>
@@ -1006,7 +1078,7 @@ export default function BlogBodyClient({
             boxShadow: isDark ? "0 10px 30px rgba(0, 0, 0, 0.4)" : "0 10px 30px rgba(15, 23, 42, 0.05)"
           }}>
             <span style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-green)", letterSpacing: "0.05em", textTransform: "uppercase" }}>Compliance & Integration</span>
-            <h4 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Disconnected systems put operations at risk.</h4>
+            <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Disconnected systems put operations at risk.</h3>
             <p style={{ fontSize: "13px", color: "var(--color-text-muted)", margin: 0, lineHeight: 1.6 }}>
               Only 19% of HR teams have full audit trails across all people systems. Secure software with native payroll integrations reduces exposure.
             </p>
@@ -1046,7 +1118,7 @@ export default function BlogBodyClient({
             boxShadow: isDark ? "0 10px 30px rgba(0, 0, 0, 0.4)" : "0 10px 30px rgba(15, 23, 42, 0.05)"
           }}>
             <span style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-blue-mid)", letterSpacing: "0.05em", textTransform: "uppercase" }}>Automation Scope</span>
-            <h4 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Up to 56% of HR tasks can be automated today.</h4>
+            <h3 style={{ fontSize: "15px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Up to 56% of HR tasks can be automated today.</h3>
             <p style={{ fontSize: "13px", color: "var(--color-text-muted)", margin: 0, lineHeight: 1.6 }}>
               McKinsey research shows most headroom sits in repetitive admin — data entry, approvals, and reporting — not sensitive people decisions.
             </p>
@@ -1080,7 +1152,7 @@ export default function BlogBodyClient({
           gap: "8px"
         }}>
           <span style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-green)", letterSpacing: "0.05em", textTransform: "uppercase" }}>Human Touch</span>
-          <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Automate the routine. Protect the human moments.</h4>
+          <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>Automate the routine. Protect the human moments.</h3>
           <p style={{ fontSize: "14px", color: "var(--color-text-body)", margin: 0, lineHeight: 1.7 }}>
             78% of employees say they still want a human involved in sensitive HR conversations, even when AI handles the admin around them. Automation works best when it clears space for empathy, not replaces it.
           </p>
@@ -1157,9 +1229,9 @@ export default function BlogBodyClient({
                 {step.letter}
               </div>
               <div style={{ display: "flex", flexDirection: "column", gap: "4px", flexGrow: 1 }}>
-                <h4 style={{ fontSize: "16px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
+                <h3 style={{ fontSize: "16px", fontWeight: 600, color: "var(--color-text-bright)", margin: 0 }}>
                   {step.title}
-                </h4>
+                </h3>
                 <p style={{ fontSize: "14px", color: "var(--color-text-muted)", margin: 0, lineHeight: 1.6 }}>
                   {step.desc}
                 </p>
@@ -1210,9 +1282,9 @@ export default function BlogBodyClient({
           <span style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-blue-mid)", letterSpacing: "0.05em", textTransform: "uppercase" }}>
             HR Automation Software Guide
           </span>
-          <h4 style={{ fontSize: "20px", fontWeight: 800, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
+          <h3 style={{ fontSize: "20px", fontWeight: 800, color: "var(--color-text-bright)", margin: 0, lineHeight: 1.3 }}>
             What to look for before you commit to an HR platform
-          </h4>
+          </h3>
           <p style={{ fontSize: "14px", color: "var(--color-text-muted)", margin: 0, lineHeight: 1.6 }}>
             Not all HR automation tools are built the same. The right platform should be easy to use, secure, and scalable — and it needs to handle your core HR workflows without requiring heavy customisation. Before signing up, check how it integrates with your stack.
           </p>
@@ -1529,7 +1601,7 @@ export default function BlogBodyClient({
                   <IconComponent style={{ width: "22px", height: "22px" }} />
                 </div>
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-                  <h4 style={{
+                  <h3 style={{
                     fontSize: "16px",
                     fontWeight: 700,
                     color: "var(--color-text-bright)",
@@ -1537,7 +1609,7 @@ export default function BlogBodyClient({
                     lineHeight: 1.4
                   }}>
                     {item.title}
-                  </h4>
+                  </h3>
                   <p style={{
                     fontSize: "14px",
                     color: "var(--color-text-body)",
@@ -1956,7 +2028,7 @@ export default function BlogBodyClient({
                 >
                   <IconComponent size={20} />
                 </div>
-                <h4 style={{
+                <h3 style={{
                   fontFamily: "var(--font-inter), sans-serif",
                   fontSize: "14px",
                   fontWeight: 700,
@@ -1965,7 +2037,7 @@ export default function BlogBodyClient({
                   lineHeight: 1.3
                 }}>
                   {p.title}
-                </h4>
+                </h3>
                 <p style={{
                   fontFamily: "var(--font-inter), sans-serif",
                   fontSize: "12px",
@@ -2253,7 +2325,7 @@ export default function BlogBodyClient({
                 >
                   <IconComponent size={20} />
                 </div>
-                <h4 style={{
+                <h3 style={{
                   fontFamily: "var(--font-inter), sans-serif",
                   fontSize: "14px",
                   fontWeight: 700,
@@ -2262,7 +2334,7 @@ export default function BlogBodyClient({
                   lineHeight: 1.3
                 }}>
                   {p.title}
-                </h4>
+                </h3>
                 <p style={{
                   fontFamily: "var(--font-inter), sans-serif",
                   fontSize: "12px",
@@ -2461,7 +2533,7 @@ export default function BlogBodyClient({
         >
           <div className="creative-cta-content">
             <div className="creative-cta-tag">HR WORKFLOW AUDIT →</div>
-            <h4 className="creative-cta-title">Audit Your HR Operations for 2026</h4>
+            <h3 className="creative-cta-title">Audit Your HR Operations for 2026</h3>
             <p className="creative-cta-desc">Explore how ScalePods integrates candidate screening, employee onboarding, leave management, and payroll into a seamless system.</p>
           </div>
           <div className="creative-cta-action">
@@ -2569,7 +2641,7 @@ export default function BlogBodyClient({
         >
           <div className="creative-cta-content">
             <div className="creative-cta-tag">HR RESOURCES & DATASHEETS →</div>
-            <h4 className="creative-cta-title">List ScalePods HR Datasheets</h4>
+            <h3 className="creative-cta-title">List ScalePods HR Datasheets</h3>
             <p className="creative-cta-desc">Get instant access to our comprehensive HR workflow blueprints, automation readiness checklists, and resource calculators.</p>
           </div>
           <div className="creative-cta-action">
@@ -2686,7 +2758,7 @@ export default function BlogBodyClient({
         >
           <div className="creative-cta-content">
             <div className="creative-cta-tag">MARKETING WORKFLOW AUDIT →</div>
-            <h4 className="creative-cta-title">Audit Your Marketing Operations for 2026</h4>
+            <h3 className="creative-cta-title">Audit Your Marketing Operations for 2026</h3>
             <p className="creative-cta-desc">Learn how ScalePods automates lead capture, qualification, email campaigns, and behavior-triggered customer journeys.</p>
           </div>
           <div className="creative-cta-action">
@@ -2794,7 +2866,7 @@ export default function BlogBodyClient({
         >
           <div className="creative-cta-content">
             <div className="creative-cta-tag">MARKETING RESOURCES & DATASHEETS →</div>
-            <h4 className="creative-cta-title">List ScalePods Marketing Datasheets</h4>
+            <h3 className="creative-cta-title">List ScalePods Marketing Datasheets</h3>
             <p className="creative-cta-desc">Download marketing integration playbooks, campaign setup templates, and advanced marketing attribution flowcharts.</p>
           </div>
           <div className="creative-cta-action">
@@ -3061,9 +3133,9 @@ export default function BlogBodyClient({
             }}>
               END-TO-END WORKFLOW PIPELINE
             </span>
-            <h4 style={{ fontSize: "20px", fontWeight: 800, color: "var(--color-text-bright)", marginTop: "10px", marginBottom: "4px" }}>
+            <h3 style={{ fontSize: "20px", fontWeight: 800, color: "var(--color-text-bright)", marginTop: "10px", marginBottom: "4px" }}>
               The Automated Lead Journey in 2026
-            </h4>
+            </h3>
             <p style={{ fontSize: "14px", color: "var(--color-text-muted)" }}>
               From initial prospect discovery to customer success handoff without friction
             </p>
@@ -3220,7 +3292,7 @@ export default function BlogBodyClient({
                 <span style={{ fontSize: "11px", fontWeight: 700, textTransform: "uppercase", padding: "4px 10px", borderRadius: "6px", background: "rgba(var(--color-blue-mid-rgb), 0.12)", color: "var(--color-blue-mid)" }}>{p.phase}</span>
                 <span style={{ fontSize: "13px", fontWeight: 600, color: "var(--color-green-text)" }}>{p.time}</span>
               </div>
-              <h4 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>{p.title}</h4>
+              <h3 style={{ fontSize: "16px", fontWeight: 700, color: "var(--color-text-bright)", margin: 0 }}>{p.title}</h3>
               <p style={{ fontSize: "13px", color: "var(--color-text-body)", margin: 0, lineHeight: 1.6 }}>{p.desc}</p>
             </div>
           ))}
@@ -3326,7 +3398,7 @@ export default function BlogBodyClient({
         >
           <div className="creative-cta-content">
             <div className="creative-cta-tag">SALES WORKFLOW AUDIT →</div>
-            <h4 className="creative-cta-title">Audit Your Sales Operations for 2026</h4>
+            <h3 className="creative-cta-title">Audit Your Sales Operations for 2026</h3>
             <p className="creative-cta-desc">Discover where your reps lose admin hours, pinpoint lead leakages, and get a customized AI sales automation blueprint.</p>
           </div>
           <div className="creative-cta-action">
@@ -3351,7 +3423,7 @@ export default function BlogBodyClient({
         >
           <div className="creative-cta-content">
             <div className="creative-cta-tag">SALES RESOURCES & DATASHEETS →</div>
-            <h4 className="creative-cta-title">Download ScalePods Sales Automation Playbook</h4>
+            <h3 className="creative-cta-title">Download ScalePods Sales Automation Playbook</h3>
             <p className="creative-cta-desc">Access outreach sequence templates, CRM integration diagrams, and automated lead scoring frameworks.</p>
           </div>
           <div className="creative-cta-action">
@@ -3565,16 +3637,28 @@ export default function BlogBodyClient({
               marginTop: section.isContinuation ? "-32px" : "0px"
             }}
           >
-            {section.heading && (
-              <h2 style={{
-                fontFamily: "var(--font-inter), sans-serif", fontSize: "24px", fontWeight: 700,
-                color: "var(--color-text-bright)", marginBottom: "18px", lineHeight: 1.3,
-                letterSpacing: "-0.01em",
-                textAlign: (section.heading === "The HR Automation Software Checklist" || section.heading === "How ScalePods Helps Businesses Automate HR Operations") ? "center" : "left"
-              }}>
-                {section.heading}
-              </h2>
-            )}
+            {section.heading && (() => {
+              const HeadingTag = section.headingLevel === 4 ? "h4" : section.headingLevel === 3 ? "h3" : "h2";
+              const isCenteredHeading =
+                section.heading === "The HR Automation Software Checklist" ||
+                section.heading === "How ScalePods Helps Businesses Automate HR Operations";
+              return (
+                <HeadingTag
+                  style={{
+                    fontFamily: "var(--font-inter), sans-serif",
+                    fontSize: HeadingTag === "h4" ? "17px" : HeadingTag === "h3" ? "20px" : "24px",
+                    fontWeight: 700,
+                    color: "var(--color-text-bright)",
+                    marginBottom: HeadingTag === "h4" ? "10px" : HeadingTag === "h3" ? "14px" : "18px",
+                    lineHeight: HeadingTag === "h2" ? 1.3 : 1.35,
+                    letterSpacing: "-0.01em",
+                    textAlign: isCenteredHeading ? "center" : "left",
+                  }}
+                >
+                  {section.heading}
+                </HeadingTag>
+              );
+            })()}
 
             {/* Top Positioned Section Image */}
             {section.imagePosition === "top" && (section.image || (section.imageLight && section.imageDark)) && (
@@ -3679,16 +3763,21 @@ export default function BlogBodyClient({
                           {tagPrefix} {String(idx + 1).padStart(2, '0')}
                         </div>
                       )}
-                      <h3 style={{
-                        fontFamily: "var(--font-inter), sans-serif",
-                        fontSize: "18px",
-                        fontWeight: 700,
-                        color: "var(--color-text-bright)",
-                        margin: 0,
-                        lineHeight: 1.4
-                      }}>
-                        {item.title}
-                      </h3>
+                      {(() => {
+                        const AccordionTag = section.accordionLevel === 4 ? "h4" : "h3";
+                        return (
+                          <AccordionTag style={{
+                            fontFamily: "var(--font-inter), sans-serif",
+                            fontSize: AccordionTag === "h4" ? "16px" : "18px",
+                            fontWeight: 700,
+                            color: "var(--color-text-bright)",
+                            margin: 0,
+                            lineHeight: 1.4
+                          }}>
+                            {item.title}
+                          </AccordionTag>
+                        );
+                      })()}
                       <p style={{
                         fontFamily: "var(--font-inter), sans-serif",
                         fontSize: "15px",

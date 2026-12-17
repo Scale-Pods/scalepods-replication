@@ -552,38 +552,40 @@ export default function AIEmployeesEbookPage() {
                             transition: "all 0.2s ease"
                           }}
                         >
-                          <button
-                            type="button"
-                            onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
-                            aria-expanded={isOpen}
-                            style={{
-                              width: "100%",
-                              padding: "18px 22px",
-                              display: "flex",
-                              alignItems: "center",
-                              justifyContent: "space-between",
-                              gap: "16px",
-                              background: "none",
-                              border: "none",
-                              cursor: "pointer",
-                              textAlign: "left"
-                            }}
-                          >
-                            <span style={{
-                              fontFamily: "var(--font-inter), sans-serif",
-                              fontSize: "16px",
-                              fontWeight: 600,
-                              color: isOpen ? "var(--color-text-bright)" : "var(--color-text-body)"
-                            }}>
-                              {faq.question}
-                            </span>
-                            <span style={{
-                              color: isOpen ? "#6DB6FF" : "var(--color-text-muted)",
-                              flexShrink: 0
-                            }}>
-                              {isOpen ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
-                            </span>
-                          </button>
+                          <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+                            <button
+                              type="button"
+                              onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                              aria-expanded={isOpen}
+                              style={{
+                                width: "100%",
+                                padding: "18px 22px",
+                                display: "flex",
+                                alignItems: "center",
+                                justifyContent: "space-between",
+                                gap: "16px",
+                                background: "none",
+                                border: "none",
+                                cursor: "pointer",
+                                textAlign: "left"
+                              }}
+                            >
+                              <span style={{
+                                fontFamily: "var(--font-inter), sans-serif",
+                                fontSize: "16px",
+                                fontWeight: 600,
+                                color: isOpen ? "var(--color-text-bright)" : "var(--color-text-body)"
+                              }}>
+                                {faq.question}
+                              </span>
+                              <span style={{
+                                color: isOpen ? "#6DB6FF" : "var(--color-text-muted)",
+                                flexShrink: 0
+                              }}>
+                                {isOpen ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
+                              </span>
+                            </button>
+                          </h3>
 
                           {isOpen && (
                             <div style={{

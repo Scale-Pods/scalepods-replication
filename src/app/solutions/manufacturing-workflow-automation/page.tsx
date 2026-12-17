@@ -545,17 +545,18 @@ export default function ManufacturingWorkflowAutomationPage() {
                   >
                     <CheckCircle2 style={{ width: "24px", height: "24px", color: "var(--sp-accent)" }} />
                   </div>
-                  <h3 
-                    style={{ 
-                      fontFamily: "var(--font-sans), sans-serif", 
-                      fontSize: "18px", 
-                      fontWeight: 700, 
-                      color: "var(--color-text-bright)", 
+                  <h2
+                    className="sp-preserve-font"
+                    style={{
+                      fontFamily: "var(--font-sans), sans-serif",
+                      fontSize: "18px",
+                      fontWeight: 700,
+                      color: "var(--color-text-bright)",
                       marginBottom: "12px"
                     }}
                   >
                     Audit Booked Successfully
-                  </h3>
+                  </h2>
                   <p 
                     style={{ 
                       fontFamily: "var(--font-sans), sans-serif", 
@@ -1304,50 +1305,50 @@ export default function ManufacturingWorkflowAutomationPage() {
 
         <div className="sp-advantage-grid">
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               End-to-End Automation
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Sales, hiring, support, and warehousing workflows unified in one platform. Eliminate fragmented tool stacks.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Custom-Built Operations
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               We map your actual processes — sourcing, RFQs, dispatch, and plant hiring — building workflows around your operation.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               30-Day Go-Live Guarantee
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Pilot workflows are designed, wired, and deployed live in under 30 days. High velocity execution.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Human + AI Precision
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               ScalePods SDRs and operators work alongside AI agents, ensuring 100% accuracy and customized personalization.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               No Lock-In Flexibility
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Start with modular pods and expand as you scale. No forced long-term lock-in contracts.
             </p>
@@ -1365,13 +1366,15 @@ export default function ManufacturingWorkflowAutomationPage() {
         <div className="sp-faq-list">
           {/* FAQ 1 */}
           <div className="sp-faq-item">
-            <button 
-              onClick={() => setExpandedFaq(expandedFaq === 0 ? null : 0)} 
-              className="sp-faq-trigger"
-            >
-              <span className="sp-faq-question">What are the top AI use cases in manufacturing?</span>
-              {expandedFaq === 0 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
-            </button>
+            <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+              <button 
+                onClick={() => setExpandedFaq(expandedFaq === 0 ? null : 0)} 
+                className="sp-faq-trigger"
+              >
+                <span className="sp-faq-question">What are the top AI use cases in manufacturing?</span>
+                {expandedFaq === 0 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
+              </button>
+            </h3>
             <AnimatePresence>
               {expandedFaq === 0 && (
                 <motion.div 
@@ -1391,13 +1394,15 @@ export default function ManufacturingWorkflowAutomationPage() {
 
           {/* FAQ 2 */}
           <div className="sp-faq-item">
-            <button 
-              onClick={() => setExpandedFaq(expandedFaq === 1 ? null : 1)} 
-              className="sp-faq-trigger"
-            >
-              <span className="sp-faq-question">How does AI improve manufacturing quality control?</span>
-              {expandedFaq === 1 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
-            </button>
+            <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+              <button 
+                onClick={() => setExpandedFaq(expandedFaq === 1 ? null : 1)} 
+                className="sp-faq-trigger"
+              >
+                <span className="sp-faq-question">How does AI improve manufacturing quality control?</span>
+                {expandedFaq === 1 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
+              </button>
+            </h3>
             <AnimatePresence>
               {expandedFaq === 1 && (
                 <motion.div 
@@ -1417,13 +1422,15 @@ export default function ManufacturingWorkflowAutomationPage() {
 
           {/* FAQ 3 */}
           <div className="sp-faq-item">
-            <button 
-              onClick={() => setExpandedFaq(expandedFaq === 2 ? null : 2)} 
-              className="sp-faq-trigger"
-            >
-              <span className="sp-faq-question">What is agentic AI in manufacturing?</span>
-              {expandedFaq === 2 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
-            </button>
+            <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+              <button 
+                onClick={() => setExpandedFaq(expandedFaq === 2 ? null : 2)} 
+                className="sp-faq-trigger"
+              >
+                <span className="sp-faq-question">What is agentic AI in manufacturing?</span>
+                {expandedFaq === 2 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
+              </button>
+            </h3>
             <AnimatePresence>
               {expandedFaq === 2 && (
                 <motion.div 
@@ -1443,13 +1450,15 @@ export default function ManufacturingWorkflowAutomationPage() {
 
           {/* FAQ 4 */}
           <div className="sp-faq-item">
-            <button 
-              onClick={() => setExpandedFaq(expandedFaq === 3 ? null : 3)} 
-              className="sp-faq-trigger"
-            >
-              <span className="sp-faq-question">How do I integrate AI with legacy manufacturing systems?</span>
-              {expandedFaq === 3 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
-            </button>
+            <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+              <button 
+                onClick={() => setExpandedFaq(expandedFaq === 3 ? null : 3)} 
+                className="sp-faq-trigger"
+              >
+                <span className="sp-faq-question">How do I integrate AI with legacy manufacturing systems?</span>
+                {expandedFaq === 3 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
+              </button>
+            </h3>
             <AnimatePresence>
               {expandedFaq === 3 && (
                 <motion.div 
@@ -1469,13 +1478,15 @@ export default function ManufacturingWorkflowAutomationPage() {
 
           {/* FAQ 5 */}
           <div className="sp-faq-item">
-            <button 
-              onClick={() => setExpandedFaq(expandedFaq === 4 ? null : 4)} 
-              className="sp-faq-trigger"
-            >
-              <span className="sp-faq-question">What is the role of AI in manufacturing automation?</span>
-              {expandedFaq === 4 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
-            </button>
+            <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+              <button 
+                onClick={() => setExpandedFaq(expandedFaq === 4 ? null : 4)} 
+                className="sp-faq-trigger"
+              >
+                <span className="sp-faq-question">What is the role of AI in manufacturing automation?</span>
+                {expandedFaq === 4 ? <ChevronUp size={16} className="sp-faq-icon" /> : <ChevronDown size={16} className="sp-faq-icon" />}
+              </button>
+            </h3>
             <AnimatePresence>
               {expandedFaq === 4 && (
                 <motion.div 

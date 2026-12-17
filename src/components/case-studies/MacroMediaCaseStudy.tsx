@@ -379,7 +379,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Overview Summary (6 cols) */}
           <div className="md:col-span-6">
-            <h4
+            <h3
               style={{
                 fontSize: "11px",
                 fontWeight: 600,
@@ -390,7 +390,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               }}
             >
               Client Overview
-            </h4>
+            </h3>
             <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
               MACRO is a Los Angeles-based media and entertainment business producing film, television, and digital content. ScalePods developed Macro Studio for MACRO&apos;s finance team—replacing an individual local HTML file with a secure collaborative application across Los Angeles and the Philippines.
             </p>
@@ -447,7 +447,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
 
           {/* Core Capabilities (3 cols) */}
           <div className="md:col-span-3">
-            <h4
+            <h3
               style={{
                 fontSize: "11px",
                 fontWeight: 600,
@@ -458,7 +458,7 @@ export default function MacroMediaCaseStudy({ faqs }: MacroMediaProps) {
               }}
             >
               Core Capabilities
-            </h4>
+            </h3>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
               <span
                 style={{

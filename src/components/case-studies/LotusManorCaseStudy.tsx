@@ -294,16 +294,19 @@ export default function LotusManorCaseStudy({ faqs }: LotusManorProps) {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* About (6 cols) */}
           <div className="md:col-span-6">
-            <h4 style={{
-              fontSize: "11px",
-              fontWeight: 600,
-              color: "var(--color-text-muted)",
-              textTransform: "uppercase",
-              letterSpacing: "0.05em",
-              marginBottom: "8px"
-            }}>
+            <h2
+              className="sp-preserve-font"
+              style={{
+                fontSize: "11px",
+                fontWeight: 600,
+                color: "var(--color-text-muted)",
+                textTransform: "uppercase",
+                letterSpacing: "0.05em",
+                marginBottom: "8px"
+              }}
+            >
               About Lotus Manor Real Estate
-            </h4>
+            </h2>
             <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
               Lotus Manor Real Estate is a UAE-based property agency focused on helping clients discover, evaluate, and secure real estate opportunities in Dubai. As its prospect database and inbound demand grew, the team needed a repeatable way to manage sales follow-ups without adding unnecessary manual work.
             </p>
@@ -341,16 +344,19 @@ export default function LotusManorCaseStudy({ faqs }: LotusManorProps) {
 
           {/* Key Features (3 cols) */}
           <div className="md:col-span-3">
-            <h4 style={{
-              fontSize: "11px",
-              fontWeight: 600,
-              color: "var(--color-text-muted)",
-              textTransform: "uppercase",
-              letterSpacing: "0.05em",
-              marginBottom: "12px"
-            }}>
+            <h2
+              className="sp-preserve-font"
+              style={{
+                fontSize: "11px",
+                fontWeight: 600,
+                color: "var(--color-text-muted)",
+                textTransform: "uppercase",
+                letterSpacing: "0.05em",
+                marginBottom: "12px"
+              }}
+            >
               Key Focus Areas
-            </h4>
+            </h2>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
               <Link
                 href="/solutions/real-estate-workflow-automation"

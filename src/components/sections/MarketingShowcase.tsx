@@ -493,14 +493,14 @@ export const MarketingShowcase = memo(() => {
                   marginBottom: "8px"
                 }}>
                   {feat.icon}
-                  <h4 style={{ 
+                  <h3 style={{ 
                     fontSize: "14px", 
                     fontWeight: 700, 
                     color: C.txtBright,
                     margin: 0 
                   }}>
                     {feat.title}
-                  </h4>
+                  </h3>
                 </div>
                 <p style={{ 
                   fontSize: "12px", 

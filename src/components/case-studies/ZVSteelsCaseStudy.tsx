@@ -204,16 +204,19 @@ export default function ZVSteelsCaseStudy({ faqs }: ZVSteelsProps) {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
             {/* About (6 cols) */}
             <div className="md:col-span-6">
-              <h4 style={{
-                fontSize: "11px",
-                fontWeight: 600,
-                color: "var(--color-text-muted)",
-                textTransform: "uppercase",
-                letterSpacing: "0.05em",
-                marginBottom: "8px"
-              }}>
+              <h2
+                className="sp-preserve-font"
+                style={{
+                  fontSize: "11px",
+                  fontWeight: 600,
+                  color: "var(--color-text-muted)",
+                  textTransform: "uppercase",
+                  letterSpacing: "0.05em",
+                  marginBottom: "8px"
+                }}
+              >
                 About
-              </h4>
+              </h2>
               <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.5, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                 ZV Steels & Alco Steel Processors is a prominent, four-generation manufacturing leader in flat steel products (HR Coils, CRCA, HRPO, GP, GPSP) and coated steel profiles (PPGL) based in Mumbai, India.
               </p>
@@ -251,16 +254,19 @@ export default function ZVSteelsCaseStudy({ faqs }: ZVSteelsProps) {
 
             {/* Key Features (3 cols) */}
             <div className="md:col-span-3">
-              <h4 style={{
-                fontSize: "11px",
-                fontWeight: 600,
-                color: "var(--color-text-muted)",
-                textTransform: "uppercase",
-                letterSpacing: "0.05em",
-                marginBottom: "12px"
-              }}>
+              <h2
+                className="sp-preserve-font"
+                style={{
+                  fontSize: "11px",
+                  fontWeight: 600,
+                  color: "var(--color-text-muted)",
+                  textTransform: "uppercase",
+                  letterSpacing: "0.05em",
+                  marginBottom: "12px"
+                }}
+              >
                 Key features
-              </h4>
+              </h2>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
                 {["Hot Rolled", "Cold Rolled", "Galvanized", "PPGL Coils", "Steel Processing"].map((tag) => (
                   <span

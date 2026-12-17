@@ -834,18 +834,20 @@ export function FAQ() {
                 border: isOpen ? "1px solid var(--color-blue-mid)" : "1px solid var(--color-border)",
                 borderRadius: "12px", overflow: "hidden", transition: "all 0.3s ease"
               }}>
-                <button
-                  onClick={() => setOpenIndex(isOpen ? null : i)}
-                  style={{
-                    width: "100%", background: "transparent", border: "none",
-                    padding: isMobile ? "16px 18px" : "20px 24px", display: "flex", alignItems: "center", justifyContent: "space-between",
-                    cursor: "pointer", color: C.blueMid,
-                    fontFamily: F.inter, fontSize: isMobile ? "15px" : "16px", fontWeight: isOpen ? 500 : 400, textAlign: "left",
-                  }}
-                >
-                  <span>{item.q}</span>
-                  {isOpen ? <ChevronUp style={{ width: "20px", height: "20px", opacity: 0.8 }} /> : <ChevronDown style={{ width: "20px", height: "20px", opacity: 0.5, color: C.txtMuted }} />}
-                </button>
+                <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+                  <button
+                    onClick={() => setOpenIndex(isOpen ? null : i)}
+                    style={{
+                      width: "100%", background: "transparent", border: "none",
+                      padding: isMobile ? "16px 18px" : "20px 24px", display: "flex", alignItems: "center", justifyContent: "space-between",
+                      cursor: "pointer", color: C.blueMid,
+                      fontFamily: F.inter, fontSize: isMobile ? "15px" : "16px", fontWeight: isOpen ? 500 : 400, textAlign: "left",
+                    }}
+                  >
+                    <span>{item.q}</span>
+                    {isOpen ? <ChevronUp style={{ width: "20px", height: "20px", opacity: 0.8 }} /> : <ChevronDown style={{ width: "20px", height: "20px", opacity: 0.5, color: C.txtMuted }} />}
+                  </button>
+                </h3>
                 <AnimatePresence>
                   {isOpen && (
                     <motion.div

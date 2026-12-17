@@ -81,7 +81,7 @@ export default function Testimonials() {
                     {testimonial.avatar}
                   </div>
                   <div>
-                    <h4 className="text-lg font-semibold text-white">{testimonial.name}</h4>
+                    <h3 className="text-lg font-semibold text-white">{testimonial.name}</h3>
                     <p className="text-text-light">{testimonial.title}</p>
                   </div>
                 </div>

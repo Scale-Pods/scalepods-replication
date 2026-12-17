@@ -363,7 +363,8 @@ export const ImmersiveFeatures = memo(() => {
             </span>
           </motion.div>
 
-          <h1
+          <h2
+            className="sp-preserve-font"
             style={{
               fontFamily: F.inter,
               fontSize: "clamp(26px, 3.2vw, 38px)",
@@ -380,7 +381,7 @@ export const ImmersiveFeatures = memo(() => {
             <span style={{ fontFamily: F.accent, fontStyle: "italic", color: C.green, fontWeight: 400 }}>
               Scalepods Workflow Automation
             </span>
-          </h1>
+          </h2>
 
           <p
             style={{
@@ -447,7 +448,7 @@ export const ImmersiveFeatures = memo(() => {
                     {feat.icon}
                   </div>
                   <div style={{ textAlign: "left" }}>
-                    <h4 style={{ color: C.txtBright, fontSize: "13px", fontWeight: 600, margin: 0 }}>{feat.title}</h4>
+                    <h3 style={{ color: C.txtBright, fontSize: "13px", fontWeight: 600, margin: 0 }}>{feat.title}</h3>
                     <p style={{ color: C.green, fontSize: "9px", fontWeight: 700, textTransform: "uppercase", marginTop: "1px" }}>{feat.outcome}</p>
                   </div>
                 </div>

@@ -175,7 +175,7 @@ export const FloatingPreviewCarouselWrapper = memo(({
 
             {/* Caption */}
             <div style={{ textAlign: "center" }}>
-              <h4 style={{
+              <h3 style={{
                 margin: "0 0 4px",
                 fontSize: isMobile ? "15px" : "18px",
                 fontWeight: 700,
@@ -183,7 +183,7 @@ export const FloatingPreviewCarouselWrapper = memo(({
                 letterSpacing: "-0.02em",
               }}>
                 {expandedItem.heading ?? expandedItem.title}
-              </h4>
+              </h3>
               <p style={{
                 margin: 0, fontSize: isMobile ? "12px" : "13.5px",
                 color: isDark ? "rgba(255,255,255,0.58)" : "#475467",

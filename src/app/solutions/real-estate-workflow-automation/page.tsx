@@ -540,17 +540,18 @@ export default function RealEstateWorkflowAutomationPage() {
                   >
                     <CheckCircle2 style={{ width: "24px", height: "24px", color: "var(--sp-accent)" }} />
                   </div>
-                  <h3 
-                    style={{ 
-                      fontFamily: "var(--font-sans), sans-serif", 
-                      fontSize: "18px", 
-                      fontWeight: 700, 
-                      color: "var(--color-text-bright)", 
+                  <h2
+                    className="sp-preserve-font"
+                    style={{
+                      fontFamily: "var(--font-sans), sans-serif",
+                      fontSize: "18px",
+                      fontWeight: 700,
+                      color: "var(--color-text-bright)",
                       marginBottom: "12px"
                     }}
                   >
                     Workflow Audit Scheduled
-                  </h3>
+                  </h2>
                   <p 
                     style={{ 
                       fontSize: "13.5px", 
@@ -1352,40 +1353,40 @@ export default function RealEstateWorkflowAutomationPage() {
 
         <div className="sp-advantage-grid">
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Pipeline Performance Center
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Track deal progress, buyer interest, and conversion rates across active developments. Monitor your real estate sales pipeline in real time.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Dynamic CRM Synchronization
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Connect with platforms such as Salesforce, HubSpot, Zoho, and Property Finder. Custom MLS systems can also be connected through secure integrations, supporting your real estate CRM workflow.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Automated Drip Campaigns
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Keep potential buyers engaged with relevant market reports, updated property images, and price changes. Structured follow-ups help maintain communication with prospects.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Agentic Automation Systems
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Use{" "}
               <Link href="/resources/blog/ai-employees-digital-workforce-guide" style={{ color: "var(--sp-accent)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
@@ -1406,50 +1407,50 @@ export default function RealEstateWorkflowAutomationPage() {
 
         <div className="sp-advantage-grid">
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               End-to-End Platform
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Bring sales outreach, property listings, and event lead capture into one connected system. Reduce the need to manage separate tools.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Custom-Mapped Operations
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               We build workflows around your agency&apos;s processes. These can cover everything from initial site-visit bookings to buyer document verification.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               30-Day Go-Live
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Our systems can be deployed within weeks, without interrupting your ongoing broker operations.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Human + AI Precision
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Our operations teams work alongside automated agents. They help verify buyer qualifications and coordinate viewing schedules.
             </p>
           </div>
 
           <div className="sp-advantage-card">
-            <h4 className="sp-advantage-title">
+            <h3 className="sp-advantage-title">
               <CheckCircle2 size={16} className="text-[var(--sp-accent)]" />
               Flexible Modular Pods
-            </h4>
+            </h3>
             <p className="sp-advantage-desc">
               Start with the pods your business needs. Add more as your property portfolio and sales teams grow.
             </p>
@@ -1533,26 +1534,28 @@ export default function RealEstateWorkflowAutomationPage() {
             const isExpanded = expandedFaq === idx;
             return (
               <div key={idx} className="sp-faq-item">
-                <button
-                  className="sp-faq-question-btn"
-                  onClick={() => setExpandedFaq(isExpanded ? null : idx)}
-                >
-                  <span className="sp-faq-question-text">{faq.q}</span>
-                  <svg
-                    className="sp-faq-icon"
-                    width="18"
-                    height="18"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.5"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    style={{ transform: isExpanded ? "rotate(180deg)" : "rotate(0deg)" }}
+                <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+                  <button
+                    className="sp-faq-question-btn"
+                    onClick={() => setExpandedFaq(isExpanded ? null : idx)}
                   >
-                    <polyline points="6 9 12 15 18 9" />
-                  </svg>
-                </button>
+                    <span className="sp-faq-question-text">{faq.q}</span>
+                    <svg
+                      className="sp-faq-icon"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      style={{ transform: isExpanded ? "rotate(180deg)" : "rotate(0deg)" }}
+                    >
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </button>
+                </h3>
                 <div
                   className="sp-faq-answer-wrapper"
                   style={{

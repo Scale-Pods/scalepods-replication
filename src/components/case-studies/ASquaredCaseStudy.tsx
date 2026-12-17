@@ -204,16 +204,19 @@ export default function ASquaredCaseStudy({ faqs }: ASquaredProps) {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
             {/* About (6 cols) */}
             <div className="md:col-span-6">
-              <h4 style={{
-                fontSize: "11px",
-                fontWeight: 600,
-                color: "var(--color-text-muted)",
-                textTransform: "uppercase",
-                letterSpacing: "0.05em",
-                marginBottom: "8px"
-              }}>
+              <h2
+                className="sp-preserve-font"
+                style={{
+                  fontSize: "11px",
+                  fontWeight: 600,
+                  color: "var(--color-text-muted)",
+                  textTransform: "uppercase",
+                  letterSpacing: "0.05em",
+                  marginBottom: "8px"
+                }}
+              >
                 About
-              </h4>
+              </h2>
               <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.5, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                 A Squared Real Estate is a Dubai-based property investment consultancy that has been operating since 2001. We specialise in off-plan properties, property investment, buying, selling, renting, and property management across the UAE.
               </p>
@@ -251,16 +254,19 @@ export default function ASquaredCaseStudy({ faqs }: ASquaredProps) {
 
             {/* Key Features (3 cols) */}
             <div className="md:col-span-3">
-              <h4 style={{
-                fontSize: "11px",
-                fontWeight: 600,
-                color: "var(--color-text-muted)",
-                textTransform: "uppercase",
-                letterSpacing: "0.05em",
-                marginBottom: "12px"
-              }}>
+              <h2
+                className="sp-preserve-font"
+                style={{
+                  fontSize: "11px",
+                  fontWeight: 600,
+                  color: "var(--color-text-muted)",
+                  textTransform: "uppercase",
+                  letterSpacing: "0.05em",
+                  marginBottom: "12px"
+                }}
+              >
                 Key features
-              </h4>
+              </h2>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
                 {["Off-Plan Properties", "Property Investment", "UAE Real Estate", "Property Management", "Buying & Selling"].map((tag) => (
                   <span

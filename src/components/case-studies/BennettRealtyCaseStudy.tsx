@@ -345,7 +345,8 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
           {/* Company Info Footer */}
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
             <div className="md:col-span-6">
-              <h4
+              <h2
+                className="sp-preserve-font"
                 style={{
                   fontSize: "11px",
                   fontWeight: 600,
@@ -356,7 +357,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 }}
               >
                 Client Overview
-              </h4>
+              </h2>
               <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
                 Bennett Realty Solutions is a full-service real estate firm working across Maryland, Washington, D.C., and Virginia, led by Gregory Bennett.
               </p>
@@ -392,7 +393,8 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
             </div>
 
             <div className="md:col-span-3">
-              <h4
+              <h2
+                className="sp-preserve-font"
                 style={{
                   fontSize: "11px",
                   fontWeight: 600,
@@ -403,7 +405,7 @@ export default function BennettRealtyCaseStudy({ faqs }: BennettRealtyProps) {
                 }}
               >
                 Key Focus Areas
-              </h4>
+              </h2>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
                 <Link
                   href="/solutions/real-estate-workflow-automation"

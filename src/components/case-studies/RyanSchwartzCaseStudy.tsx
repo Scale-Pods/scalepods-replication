@@ -286,7 +286,8 @@ export default function RyanSchwartzCaseStudy({ faqs }: RyanSchwartzProps) {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
             {/* Overview Narrative (6 cols) */}
             <div className="md:col-span-6">
-              <h3
+              <h2
+                className="sp-preserve-font"
                 style={{
                   fontSize: "18px",
                   fontWeight: 700,
@@ -295,7 +296,7 @@ export default function RyanSchwartzCaseStudy({ faqs }: RyanSchwartzProps) {
                 }}
               >
                 About the Client &amp; Engagement
-              </h3>
+              </h2>
               <p
                 style={{
                   fontSize: "14px",
@@ -390,7 +391,7 @@ export default function RyanSchwartzCaseStudy({ faqs }: RyanSchwartzProps) {
 
             {/* Key Features (3 cols) */}
             <div className="md:col-span-3">
-              <h4
+              <h3
                 style={{
                   fontSize: "11px",
                   fontWeight: 600,
@@ -401,7 +402,7 @@ export default function RyanSchwartzCaseStudy({ faqs }: RyanSchwartzProps) {
                 }}
               >
                 Key Focus Areas
-              </h4>
+              </h3>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
                 {[
                   "FUB CRM Automation",

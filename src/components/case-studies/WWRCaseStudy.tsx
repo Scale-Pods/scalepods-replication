@@ -444,7 +444,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
           {/* Company Info Footer */}
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
             <div className="md:col-span-6">
-              <h4
+              <h3
                 style={{
                   fontSize: "11px",
                   fontWeight: 600,
@@ -455,7 +455,7 @@ export default function WWRCaseStudy({ faqs }: WWRCaseStudyProps) {
                 }}
               >
                 Client Overview
-              </h4>
+              </h3>
               <p
                 style={{
                   fontSize: "13.5px",

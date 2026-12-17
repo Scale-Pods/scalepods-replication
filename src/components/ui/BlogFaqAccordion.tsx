@@ -43,33 +43,35 @@ export default function BlogFaqAccordion({ faqData }: BlogFaqAccordionProps) {
               transition: "all 0.3s ease",
             }}
           >
-            <button
-              onClick={() => setOpenIndex(isOpen ? null : i)}
-              style={{
-                width: "100%",
-                background: "transparent",
-                border: "none",
-                padding: "20px 24px",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "space-between",
-                cursor: "pointer",
-                color: C.blueMid,
-                fontFamily: F.inter,
-                fontSize: "15px",
-                fontWeight: isOpen ? 500 : 400,
-                textAlign: "left",
-              }}
-            >
-              <span style={{ color: "var(--color-text-bright)", fontWeight: isOpen ? 600 : 500 }}>
-                {item.q}
-              </span>
-              {isOpen ? (
-                <ChevronUp style={{ width: "20px", height: "20px", opacity: 0.8, flexShrink: 0, color: "var(--color-blue-mid)" }} />
-              ) : (
-                <ChevronDown style={{ width: "20px", height: "20px", opacity: 0.5, color: C.txtMuted, flexShrink: 0 }} />
-              )}
-            </button>
+            <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit", lineHeight: "inherit" }}>
+              <button
+                onClick={() => setOpenIndex(isOpen ? null : i)}
+                style={{
+                  width: "100%",
+                  background: "transparent",
+                  border: "none",
+                  padding: "20px 24px",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  cursor: "pointer",
+                  color: C.blueMid,
+                  fontFamily: F.inter,
+                  fontSize: "15px",
+                  fontWeight: isOpen ? 500 : 400,
+                  textAlign: "left",
+                }}
+              >
+                <span style={{ color: "var(--color-text-bright)", fontWeight: isOpen ? 600 : 500 }}>
+                  {item.q}
+                </span>
+                {isOpen ? (
+                  <ChevronUp style={{ width: "20px", height: "20px", opacity: 0.8, flexShrink: 0, color: "var(--color-blue-mid)" }} />
+                ) : (
+                  <ChevronDown style={{ width: "20px", height: "20px", opacity: 0.5, color: C.txtMuted, flexShrink: 0 }} />
+                )}
+              </button>
+            </h3>
             <AnimatePresence>
               {isOpen && (
                 <motion.div

@@ -563,8 +563,8 @@ img, video, canvas, svg {
     overflow-x: auto !important;
   }
 
-  /* ── H2 headings ── */
-  h2 { font-size: clamp(28px, 7vw, 42px) !important; }
+  /* ── H2 headings (skip intentional small UI headings) ── */
+  h2:not(.sp-preserve-font) { font-size: clamp(28px, 7vw, 42px) !important; }
 
   /* ── Blog cards ── */
   .blog-card { margin-bottom: 16px; }

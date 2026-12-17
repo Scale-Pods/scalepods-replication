@@ -402,9 +402,9 @@ export default function ContactPage() {
                     }}>
                       <Mail style={{ width: "18px", height: "18px", color: C.txtBright }} />
                     </div>
-                    <h3 style={{ fontFamily: F.inter, fontSize: "16px", fontWeight: 600, color: C.txtBright, margin: 0 }}>
+                    <h2 className="sp-preserve-font" style={{ fontFamily: F.inter, fontSize: "16px", fontWeight: 600, color: C.txtBright, margin: 0 }}>
                       Email Us
-                    </h3>
+                    </h2>
                   </div>
                   <p style={{ fontFamily: F.inter, fontSize: "13px", color: C.txtMuted, lineHeight: 1.5, marginBottom: "12px" }}>
                     Facing technical challenges or product concerns? We&apos;re here to assist
@@ -437,9 +437,9 @@ export default function ContactPage() {
                     }}>
                       <Users style={{ width: "18px", height: "18px", color: C.txtBright }} />
                     </div>
-                    <h3 style={{ fontFamily: F.inter, fontSize: "16px", fontWeight: 600, color: C.txtBright, margin: 0 }}>
+                    <h2 className="sp-preserve-font" style={{ fontFamily: F.inter, fontSize: "16px", fontWeight: 600, color: C.txtBright, margin: 0 }}>
                       Contact Sales
-                    </h3>
+                    </h2>
                   </div>
                   <p style={{ fontFamily: F.inter, fontSize: "13px", color: C.txtMuted, lineHeight: 1.5, marginBottom: "12px" }}>
                     Let&apos;s collaborate on custom solutions or discuss product insights

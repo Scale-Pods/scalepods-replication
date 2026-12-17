@@ -362,7 +362,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
         {/* Company Metadata Footer */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           <div className="md:col-span-6">
-            <h4
+            <h3
               style={{
                 fontSize: "11px",
                 fontWeight: 600,
@@ -373,7 +373,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               }}
             >
               Client Profile
-            </h4>
+            </h3>
             <p style={{ fontSize: "13.5px", color: "var(--color-text-muted)", lineHeight: 1.55, margin: 0, textAlign: "justify", textJustify: "inter-word" }}>
               Based in Dubai, UAE, the Lootah Group of Companies is a multi-sector organization across construction, procurement, real estate, and industrial trading—requiring structured handling of supplier pricing, materials, purchase orders, and automated procurement oversight.
             </p>
@@ -409,7 +409,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
           </div>
 
           <div className="md:col-span-3">
-            <h4
+            <h3
               style={{
                 fontSize: "11px",
                 fontWeight: 600,
@@ -420,7 +420,7 @@ export default function LootahCaseStudy({ faqs }: LootahProps) {
               }}
             >
               Core Capabilities
-            </h4>
+            </h3>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
               {["PO Automation", "Smart PO Import", "Price Variance Tracking", "Spend Dashboard", "RBAC", "AI Audit Trail"].map((tag) => (
                 <span

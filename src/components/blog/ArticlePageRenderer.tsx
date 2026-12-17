@@ -438,16 +438,19 @@ export default async function ArticlePageRenderer({
 
             {!isCustomCaseStudy && relatedPosts.length > 0 && (
               <div style={{ marginTop: "70px", marginBottom: "30px" }}>
-                <h3 style={{
-                  fontFamily: "var(--font-inter), sans-serif",
-                  fontSize: "22px",
-                  fontWeight: 700,
-                  color: "var(--color-text-bright)",
-                  marginBottom: "20px",
-                  letterSpacing: "-0.02em"
-                }}>
+                <h2
+                  className="sp-preserve-font"
+                  style={{
+                    fontFamily: "var(--font-inter), sans-serif",
+                    fontSize: "22px",
+                    fontWeight: 700,
+                    color: "var(--color-text-bright)",
+                    marginBottom: "20px",
+                    letterSpacing: "-0.02em"
+                  }}
+                >
                   Related Insights &amp; Guides
-                </h3>
+                </h2>
                 <div style={{
                   display: "grid",
                   gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))",
@@ -472,7 +475,7 @@ export default async function ArticlePageRenderer({
                       <span style={{ fontSize: "11px", fontWeight: 700, color: "var(--color-green-text)", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "8px" }}>
                         {rp.category}
                       </span>
-                      <h4 style={{
+                      <h3 style={{
                         fontSize: "15px",
                         fontWeight: 700,
                         color: "var(--color-text-bright)",
@@ -480,7 +483,7 @@ export default async function ArticlePageRenderer({
                         margin: 0
                       }}>
                         {rp.title}
-                      </h4>
+                      </h3>
                     </Link>
                   ))}
                 </div>

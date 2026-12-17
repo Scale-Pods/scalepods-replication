@@ -435,9 +435,9 @@ export default function GlobalPage() {
             <h1 className="hero-title-accent">
               Plug-and-Play Pods
             </h1>
-            <h3 className="hero-subtitle">
+            <h2 className="hero-subtitle sp-preserve-font">
               for Growing Businesses.
-            </h3>
+            </h2>
             <p className="hero-desc">
               Automated Workflows That{" "}
               <Link
