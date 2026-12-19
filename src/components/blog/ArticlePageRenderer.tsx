@@ -381,12 +381,14 @@ export default async function ArticlePageRenderer({
                   {displayData.title}
                 </h1>
 
-                <p style={{
-                  fontFamily: "var(--font-inter), sans-serif", fontSize: "18px", color: "var(--color-text-muted)",
-                  lineHeight: 1.6, marginBottom: "40px",
-                }}>
-                  {displayData.excerpt}
-                </p>
+                {displayData.excerpt && slug !== "best-sales-automation-software-2026" && (
+                  <p style={{
+                    fontFamily: "var(--font-inter), sans-serif", fontSize: "18px", color: "var(--color-text-muted)",
+                    lineHeight: 1.6, marginBottom: "40px",
+                  }}>
+                    {displayData.excerpt}
+                  </p>
+                )}
 
                 <div style={{ height: "1px", background: "var(--color-border)", marginBottom: "40px" }} />
 
