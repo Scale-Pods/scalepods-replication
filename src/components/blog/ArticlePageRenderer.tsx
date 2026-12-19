@@ -381,7 +381,7 @@ export default async function ArticlePageRenderer({
                   {displayData.title}
                 </h1>
 
-                {displayData.excerpt && slug !== "best-sales-automation-software-2026" && (
+                {displayData.excerpt && slug !== "best-sales-automation-software-2026" && slug !== "how-ai-is-reshaping-marketing-in-2026" && (
                   <p style={{
                     fontFamily: "var(--font-inter), sans-serif", fontSize: "18px", color: "var(--color-text-muted)",
                     lineHeight: 1.6, marginBottom: "40px",
