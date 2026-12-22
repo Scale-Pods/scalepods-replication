@@ -397,6 +397,7 @@ export default async function ArticlePageRenderer({
                   imageDark={displayData.imageDark}
                   imageLight={displayData.imageLight}
                   title={displayData.title}
+                  imageAlt={displayData.imageAlt}
                 />
               </>
             )}

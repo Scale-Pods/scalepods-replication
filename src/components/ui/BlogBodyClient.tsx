@@ -23,6 +23,11 @@ interface BlogSection {
   imageLight?: string;
   imageDark?: string;
   imageCaption?: string;
+  imageAlt?: string;
+  comparisonTable?: {
+    headers: string[];
+    rows: string[][];
+  };
   accordionItems?: AccordionItem[];
   // Overrides the auto-detected accordionItems tag word ("STEP"/"STAGE"/etc, still auto-numbered
   // 01/02/...). Three states: key absent -> old behavior (auto-detect from heading keywords,
@@ -540,12 +545,14 @@ export function BlogHeroImage({
   image,
   imageDark,
   imageLight,
-  title
+  title,
+  imageAlt
 }: {
   image: string;
   imageDark?: string;
   imageLight?: string;
   title: string;
+  imageAlt?: string;
 }) {
   const { resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
@@ -565,7 +572,7 @@ export function BlogHeroImage({
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src}
-        alt={title}
+        alt={imageAlt || title}
         style={{ width: "100%", maxWidth: "100%", height: "auto", display: "block" }}
       />
     </div>
@@ -3673,7 +3680,7 @@ export default function BlogBodyClient({
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={section.image ? section.image : (resolvedTheme === "dark" ? section.imageDark : section.imageLight)}
-                    alt={section.imageCaption || section.heading}
+                    alt={section.imageAlt || section.imageCaption || section.heading}
                     style={{ width: "100%", height: "auto", objectFit: "cover", display: "block" }}
                   />
                 </div>
@@ -3688,7 +3695,73 @@ export default function BlogBodyClient({
               </div>
             )}
 
-            {renderBodyContent(section.body, !!(section.image || section.cta || section.accordionItems || section.visual))}
+            {renderBodyContent(section.body, !!(section.image || section.cta || section.accordionItems || section.visual || section.comparisonTable))}
+
+            {section.comparisonTable && section.comparisonTable.headers.length > 0 && (
+              <div style={{
+                width: "100%",
+                overflowX: "auto",
+                marginBottom: "24px",
+                borderRadius: "12px",
+                border: "1px solid var(--color-border)",
+                background: resolvedTheme === "dark" ? "var(--color-bg-card-alt)" : "#ffffff",
+                boxShadow: resolvedTheme === "dark" ? "0 4px 20px rgba(0,0,0,0.18)" : "0 4px 20px rgba(15,23,42,0.04)",
+              }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", minWidth: "520px", fontFamily: "var(--font-inter), sans-serif" }}>
+                  <thead>
+                    <tr style={{
+                      background: resolvedTheme === "dark" ? "rgba(59,130,246,0.14)" : "rgba(15,23,42,0.04)",
+                      borderBottom: "1px solid var(--color-border)",
+                    }}>
+                      {section.comparisonTable.headers.map((header, hIdx) => (
+                        <th
+                          key={hIdx}
+                          scope="col"
+                          style={{
+                            textAlign: "left",
+                            padding: "14px 18px",
+                            fontSize: "14px",
+                            fontWeight: 700,
+                            color: "var(--color-text-bright)",
+                            width: `${100 / section.comparisonTable!.headers.length}%`,
+                          }}
+                        >
+                          {header}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.comparisonTable.rows.map((row, rIdx) => (
+                      <tr
+                        key={rIdx}
+                        style={{
+                          borderBottom: rIdx < section.comparisonTable!.rows.length - 1 ? "1px solid var(--color-border)" : "none",
+                          background: rIdx % 2 === 1
+                            ? (resolvedTheme === "dark" ? "rgba(255,255,255,0.02)" : "rgba(15,23,42,0.015)")
+                            : "transparent",
+                        }}
+                      >
+                        {row.map((cell, cIdx) => (
+                          <td
+                            key={cIdx}
+                            style={{
+                              padding: "14px 18px",
+                              fontSize: "15px",
+                              lineHeight: 1.6,
+                              color: "var(--color-text-body)",
+                              verticalAlign: "top",
+                            }}
+                          >
+                            {parseMarkdownInline(cell)}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
 
             {section.visual === "ai-always-on-workflow" && renderAlwaysOnWorkflow()}
             {section.visual === "ai-revenue-model" && renderRevenueModelComparison()}
@@ -3811,7 +3884,7 @@ export default function BlogBodyClient({
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={section.image ? section.image : (resolvedTheme === "dark" ? section.imageDark : section.imageLight)}
-                    alt={section.imageCaption || section.heading}
+                    alt={section.imageAlt || section.imageCaption || section.heading}
                     style={{ width: "100%", height: "auto", objectFit: "cover", display: "block" }}
                   />
                 </div>

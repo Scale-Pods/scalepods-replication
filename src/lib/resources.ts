@@ -39,6 +39,9 @@ const caseStudyCoverImages: Record<string, string> = {
 };
 
 const staticArticleWhitelist = new Set([
+  "ai-sales-rep-automate-sales-outreach",
+  "automate-business-operations-ai-system",
+  "sales-call-automation-ai-voice-agents",
   "hr-operations-automation-10-repetitive-tasks",
   "business-process-automation-ai-replace-manual-workflows",
   "advertising-automation-ai-campaigns-budget-performance",

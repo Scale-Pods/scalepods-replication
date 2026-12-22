@@ -71,6 +71,9 @@ export default async function BlogPage() {
     .filter(post => 
       post.category !== "Case Study" && (
         !post.date.includes("2026") || 
+        post.slug === "ai-sales-rep-automate-sales-outreach" ||
+        post.slug === "automate-business-operations-ai-system" ||
+        post.slug === "sales-call-automation-ai-voice-agents" ||
         post.slug === "hr-operations-automation-10-repetitive-tasks" ||
         post.slug === "business-process-automation-ai-replace-manual-workflows" ||
         post.slug === "advertising-automation-ai-campaigns-budget-performance" ||
