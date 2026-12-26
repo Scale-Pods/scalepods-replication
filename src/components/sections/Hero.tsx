@@ -14,29 +14,39 @@ export default function Hero() {
   const hasUnmutedOnceRef = useRef(false);
   const isMutedRef = useRef(true);
   const [videoAttached, setVideoAttached] = useState(false);
-  const [showOnMobile, setShowOnMobile] = useState(false);
+  const [isMobile, setIsMobile] = useState<boolean | null>(null);
   const [isMuted, setIsMuted] = useState(true);
 
-  // Localhost experiment: attach WebM (VP9 + Opus) + faststart MP4 (H.264 + AAC)
-  // immediately after first paint on desktop (>= 768px) while keeping mobile instant until toggled.
+  // Detect mobile vs desktop viewport and attach the matching WebM (VP9+Opus) + faststart MP4 (H.264+AAC)
+  // right after first paint so neither viewport downloads the other's video asset.
   useEffect(() => {
     if (typeof window === "undefined") return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    if (window.innerWidth >= 768) {
-      const raf = requestAnimationFrame(() => setVideoAttached(true));
-      return () => cancelAnimationFrame(raf);
+    const mq = window.matchMedia("(max-width: 767px)");
+    setIsMobile(mq.matches);
+
+    const handleChange = (e: MediaQueryListEvent) => setIsMobile(e.matches);
+    mq.addEventListener("change", handleChange);
+
+    let raf: number | undefined;
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      raf = requestAnimationFrame(() => setVideoAttached(true));
     }
+
+    return () => {
+      mq.removeEventListener("change", handleChange);
+      if (raf !== undefined) cancelAnimationFrame(raf);
+    };
   }, []);
 
-  // Load and start playback whenever sources attach
+  // Load and start playback whenever sources attach or viewport crosses the mobile/desktop breakpoint
   useEffect(() => {
     const video = videoRef.current;
-    if (!video || !videoAttached) return;
+    if (!video || !videoAttached || isMobile === null) return;
     video.load();
     video.muted = isMutedRef.current;
     void video.play().catch(() => {});
-  }, [videoAttached]);
+  }, [videoAttached, isMobile]);
 
   // Imperatively sync muted state (React JSX muted prop alone can desync DOM state)
   useEffect(() => {
@@ -74,7 +84,7 @@ export default function Hero() {
     const nextMuted = !isMuted;
     if (!videoAttached) {
       hasUnmutedOnceRef.current = true;
-      setShowOnMobile(true);
+      setIsMobile(window.innerWidth < 768);
       setVideoAttached(true);
       setIsMuted(false);
       if (videoRef.current) {
@@ -115,6 +125,10 @@ export default function Hero() {
   };
 
   const isDark = resolvedTheme === "dark";
+  const posterSrc = isMobile ? "/videos/hero-mobile-poster.webp" : "/videos/hero-updated-poster.webp";
+  const webmSrc = isMobile ? "/videos/hero-mobile.webm" : "/videos/hero-updated.webm";
+  const mp4Src = isMobile ? "/videos/hero-mobile.mp4" : "/videos/hero-updated.mp4";
+  const sourceKey = isMobile ? "mobile" : "desktop";
 
   return (
     <section
@@ -123,10 +137,10 @@ export default function Hero() {
       className="relative min-h-[100svh] flex flex-col items-center justify-center overflow-hidden"
       style={{ background: "var(--color-bg-page)" }}
     >
-      {/* ── MOBILE BACKDROP (pure CSS gradient until user opts into video/audio) ── */}
-      {!showOnMobile && (
+      {/* ── INSTANT FALLBACK BACKDROP (pure CSS gradient shown before poster/video loads) ── */}
+      {!videoAttached && (
         <div
-          className="md:hidden absolute inset-0 w-full h-full z-0 pointer-events-none"
+          className="absolute inset-0 w-full h-full z-0 pointer-events-none"
           style={{
             background: isDark
               ? "radial-gradient(ellipse 85% 60% at 50% 35%, rgba(16, 40, 78, 0.55) 0%, rgba(4, 7, 13, 0.96) 72%, #04070D 100%)"
@@ -135,8 +149,8 @@ export default function Hero() {
         />
       )}
 
-      {/* ── BACKGROUND STREAMING VIDEO (WebM VP9+Opus first, H.264+AAC faststart MP4 fallback) ── */}
-      <div className={`${showOnMobile ? "block" : "hidden md:block"} absolute inset-0 w-full h-full z-0 pointer-events-none`}>
+      {/* ── BACKGROUND STREAMING VIDEO (breakpoint-matched WebM VP9+Opus first, H.264+AAC faststart MP4 fallback) ── */}
+      <div className="block absolute inset-0 w-full h-full z-0 pointer-events-none">
         <video
           ref={videoRef}
           autoPlay
@@ -144,7 +158,7 @@ export default function Hero() {
           muted={isMuted}
           playsInline
           preload={videoAttached ? "metadata" : "none"}
-          poster="/videos/hero-updated-poster.webp"
+          poster={isMobile === null ? undefined : posterSrc}
           onCanPlay={() => {
             const video = videoRef.current;
             if (video && !isMuted && video.paused) {
@@ -165,10 +179,10 @@ export default function Hero() {
             pointerEvents: "none",
           }}
         >
-          {videoAttached && (
+          {videoAttached && isMobile !== null && (
             <>
-              <source src="/videos/hero-updated.webm" type="video/webm" />
-              <source src="/videos/hero-updated.mp4" type="video/mp4" />
+              <source key={`${sourceKey}-webm`} src={webmSrc} type="video/webm" />
+              <source key={`${sourceKey}-mp4`} src={mp4Src} type="video/mp4" />
             </>
           )}
         </video>
@@ -181,7 +195,7 @@ export default function Hero() {
 
       {/* Gradient readability scrim */}
       <div
-        className={`${showOnMobile ? "block" : "hidden md:block"} absolute inset-0 z-[2] pointer-events-none`}
+        className="block absolute inset-0 z-[2] pointer-events-none"
         style={{
           background: isDark
             ? isMuted
